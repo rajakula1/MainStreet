@@ -16,7 +16,13 @@ type Phase = "idle" | "running" | "partial" | "complete" | "error";
 type LaneUi = "waiting" | "working" | "ok" | "partial" | "failed";
 
 type TraceItem = { id: string; message: string };
-type Health = { anthropic: boolean; tavily: boolean; modelId: string; workspace: boolean };
+type Health = {
+  anthropic: boolean;
+  tavily: boolean;
+  modelId: string;
+  workspace: boolean;
+  tavilyFeatures?: string;
+};
 
 const EMPTY_LANES: Record<LaneName, LaneUi> = {
   compliance: "waiting",
@@ -201,7 +207,10 @@ export function CopilotApp() {
           </p>
         </div>
         {health && (
-          <p className="text-xs text-stone-500">Model {health.modelId}</p>
+          <div className="text-right text-xs leading-5 text-stone-500">
+            <p>Model {health.modelId}</p>
+            <p>Tavily {health.tavilyFeatures ?? "search, extract"}</p>
+          </div>
         )}
       </header>
 

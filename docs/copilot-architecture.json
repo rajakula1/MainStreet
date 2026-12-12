@@ -72,6 +72,7 @@
       "type": "external",
       "label": "Tavily",
       "sublabel": "Search and extract",
+      "tag": "search · extract",
       "pos": [840, 80],
       "size": [200, 72]
     },

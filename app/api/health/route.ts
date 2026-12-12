@@ -10,6 +10,7 @@ export async function GET() {
     tavily: Boolean(process.env.TAVILY_API_KEY),
     workspace: Boolean(config.workspaceId),
     modelId: config.modelId,
+    tavilyFeatures: config.tavilyFeatures,
     demoCache: config.demoCache,
     cacheEntries: entries,
   });
