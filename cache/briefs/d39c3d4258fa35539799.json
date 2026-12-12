@@ -1,0 +1,665 @@
+{
+  "savedAt": "2026-12-12T19:08:51.024Z",
+  "requestKey": "d39c3d4258fa35539799",
+  "brief": {
+    "id": "0e3cbae4-2ada-449e-ba99-6cdb34fd5e8a",
+    "generatedAt": "2026-12-12T19:08:35.144Z",
+    "fromCache": false,
+    "profile": {
+      "businessCategory": "Food truck",
+      "businessDescription": "Food truck business planning to open in the Deep Ellum neighborhood of Dallas, Texas",
+      "neighborhood": "Deep Ellum",
+      "city": "Dallas",
+      "county": "Dallas County",
+      "state": "TX",
+      "stage": "opening",
+      "confidence": "high"
+    },
+    "compliance": [
+      {
+        "order": 1,
+        "agency": "State of Texas / business formation (e.g., Texas LLC filing)",
+        "requirement": "Form business entity and choose a name",
+        "fee": "~$300 for Texas LLC filing",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "order": 2,
+        "agency": "Texas Comptroller",
+        "requirement": "Register for Texas Sales and Use Tax Permit",
+        "fee": "Free",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "order": 3,
+        "agency": "Licensed commercial kitchen / commissary",
+        "requirement": "Sign commissary (central preparation facility) agreement",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "order": 4,
+        "agency": "Dallas Fire Marshal",
+        "requirement": "Install Type I hood with fire suppression if cooking; fire marshal inspection",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "order": 5,
+        "agency": "Texas DSHS",
+        "requirement": "Statewide mobile food vendor license per vehicle (Type I/II/III) with pre-licensing inspection; replaces city/county mobile-food health permit from",
+        "fee": "Type III (cooking trucks): $876 application + $500 inspection",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s4",
+          "s5",
+          "s1"
+        ]
+      },
+      {
+        "order": 6,
+        "agency": "Certified Food Manager / food safety certification",
+        "requirement": "Certified Food Manager on staff for TCS foods",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "order": 7,
+        "agency": "City of Dallas",
+        "requirement": "Confirm vending approval, location rules, zoning, and any Mobile Food Unit permit; sources conflict on whether a city permit is required",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "order": 8,
+        "agency": "City of Dallas (Consumer Health Division) - CBD",
+        "requirement": "CBD Concession License only if vending in downtown CBD; full-size motorized trucks may be restricted, so confirm with city first (Deep Ellum applicability not confirmed)",
+        "fee": "$600/yr public property; $150/yr private property",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s4",
+          "s1"
+        ]
+      },
+      {
+        "order": 9,
+        "agency": "Private property owner / City of Dallas",
+        "requirement": "Secure vending spots: written owner permission on private property (confirm zoning) or city-approved public location",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      }
+    ],
+    "complianceMessage": "Could not confirm official requirements. These notes are general and not confirmed.",
+    "competitors": [],
+    "observedGaps": [],
+    "competitorMessage": "Limited public data for this neighborhood. Showing businesses with their own sites.",
+    "demand": [
+      {
+        "item": "Texas DSHS took over statewide mobile food vendor licensing; city/county health permits no longer suffice. New applicants must pass a pre-licensing inspection before operating, adding cost ($309-$1,376 fees) and lead time for a new truck.",
+        "effect": "unknown",
+        "sourceIds": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "item": "Downtown CBD concession license costs $600/yr (public property) or $150/yr (private property), but CBD guidelines may require a non-motorized vending vehicle; a full-size truck may be barred from CBD sites. Deep Ellum is outside the CBD, so this likely does not apply directly but signals strict downtown vending rules.",
+        "effect": "unknown",
+        "sourceIds": [
+          "s4",
+          "s1"
+        ]
+      },
+      {
+        "item": "Dallas still controls vending locations, zoning, fire and special-event rules despite the state license change, so spot approval (private-lot owner permission) remains a local hurdle for a Deep Ellum truck.",
+        "effect": "unknown",
+        "sourceIds": [
+          "s4",
+          "s1"
+        ]
+      },
+      {
+        "item": "Sources conflict on local permitting: one says a City Mobile Food Unit permit ($450-$650/yr) is required, another says Dallas no longer issues a mobile-food health license after. Confirm with the city.",
+        "effect": "unknown",
+        "sourceIds": [
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "item": "Recurring compliance costs (fire marshal inspection and Ansul service about $400-$800/yr, city business license about $50-$100/yr) add ongoing operating expense.",
+        "effect": "unknown",
+        "sourceIds": [
+          "s6"
+        ]
+      }
+    ],
+    "gap": {
+      "text": "Partially supported: Sources conflict on whether Dallas still requires its own Mobile Food Unit permit alongside the new Texas DSHS statewide license, and Deep Ellum-specific vending, zoning and CBD rules are not confirmed.",
+      "sourceIds": [
+        "s2",
+        "s4",
+        "s1"
+      ]
+    },
+    "actions": [
+      {
+        "action": "Partially supported: Call the City of Dallas to confirm whether a Mobile Food Unit permit is still required and what zoning and location rules apply in Deep Ellum",
+        "because": "One source lists a $450-$650/yr city permit while another says Dallas no longer issues a mobile-food health license; Dallas still controls vending locations and zoning.",
+        "sourceIds": [
+          "s2",
+          "s4",
+          "s1"
+        ]
+      },
+      {
+        "action": "Pick your DSHS license type (Type III if cooking made-to-order) and budget the application plus pre-licensing inspection fees",
+        "because": "Type III runs $876 application + $500 inspection; Type I is $309; Type II is $618 + $400, and a pre-licensing inspection is required before operating.",
+        "sourceIds": [
+          "s5",
+          "s4"
+        ]
+      },
+      {
+        "action": "Sign a commissary (CPF) agreement and confirm with DSHS it fits your truck's category before committing",
+        "because": "Most Type II and III units need a licensed CPF; commissary costs run roughly $300-$2,500/month depending on type.",
+        "sourceIds": [
+          "s5",
+          "s1",
+          "s6"
+        ]
+      },
+      {
+        "action": "Secure written permission from a private lot owner in Deep Ellum before relying on any vending spot",
+        "because": "Dallas controls where trucks vend through zoning and city rules, and owner permission is needed on private property; avoid assuming a parking lot allows vending.",
+        "sourceIds": [
+          "s1",
+          "s4",
+          "s6"
+        ]
+      },
+      {
+        "action": "Partially supported: Form the LLC, get a free Texas sales tax permit, and plan fire suppression inspection and a Certified Food Manager",
+        "because": "These are baseline steps listed for a new truck, with fire marshal/Ansul service around $300-$800 and Type I hood required if cooking.",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s6"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mobilefoodmath.com/guides/dallas-food-truck-permits",
+        "title": "Dallas Food Truck Permits 2026: Licenses, Fees & Rules",
+        "host": "mobilefoodmath.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "| Commissary Type | Monthly Cost | Features |\n---\n| Basic storage + water | $300 – $600 | Storage, water fill, grey-water dump |\n| Shared prep kitchen | $600 – $1,200 | Prep space, dishwashing, storage |\n| Dedicated / full commissary | $1,000 – $2,500 | Private prep, storage, office, parking |\n| Church / community kitchen | $200 – $500 | Lower-cost prep, limited hours |\n\nConfirm with DSHS that the proposed kitchen and servicing agreement meet the needs of your vehicle category before signing. Check access hours, water, wastewater, cleaning, storage, and parking.\n\n## Parking, zoning, and where you are allowed to vend\n\nDallas controls where food trucks operate through zoning and city vending rules. The basic rules of thumb: [...] ## Best business models for Dallas\n\n| Model | Startup Cost | Best For |\n---\n| Food Truck | $50K – $95K | Full menu, year-round operation |\n| Food Trailer | $25K – $55K | Events, breweries, lower entry cost |\n| Food Cart | $10K – $25K | Downtown lunch, festivals, CBD |\n\nModel the calendar using booked sites, tested lunch demand, summer heat, closures, and equipment downtime. A warm climate alone does not establish year-round sales.\n\n## Calculate Your Dallas Startup Cost\n\nLoad an editable truck, trailer, or cart example; you can enter your own Dallas fees and individual costs.\n\nCalculate Your Budget\n\n## Frequently asked questions\n\n### How much does a Dallas food truck permit cost in 2026? [...] ### How much does a Dallas food truck permit cost in 2026?\n\nThe table uses about $625–$2,700 for license, review, local vending, fire, and certification allowances. These are planning inputs, not observed operator spending. Confirm current DSHS fees for your category and which Dallas approvals still apply.\n\n### What permits do you need for a food truck in Dallas?",
+        "id": "s1"
+      },
+      {
+        "url": "https://americanrightsguide.com/business-compliance/dallas-tx/food-truck",
+        "title": "Food truck Licensing in Dallas | AmericanRightsGuide | AmericanRightsGuide",
+        "host": "americanrightsguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "## Total Cost Breakdown\n\nYour first-year food truck startup costs in Dallas include multiple licenses and inspections. The Mobile Food Unit Permit costs $450–$650 (annual, non-refundable). The Texas Food Service License costs $350–$550 (biennial, prorated for first year). Dallas business license costs $0–$50 depending on your business structure.\n\nCertifications and training add $75–$200: Food Handler Certification (ServSafe) is $75–$150, and Advanced Food Protection Manager Certification (recommended) is $150–$250. Pre-operational health inspection of your food truck costs $100–$200. You must also secure general liability insurance ($1 million minimum), which costs $400–$800 annually depending on coverage limits and truck size. [...] Commissary kitchen rental varies widely but typically costs $300–$800 monthly depending on Dallas location and usage rights (refrigeration, storage, prep tables). For a conservative first-year estimate, budget: permits ($550), licenses ($300), certifications ($150), insurance ($600), commissary (4 months minimum = $1,200–$3,200), and vehicle safety inspection/registration ($150–$300). Total realistic first-year range: $3,550–$5,400, with ongoing annual costs (excluding commissary) of $1,400–$2,000 for renewals.\n\n## Licence Renewal [...] AmericanRightsGuide\n\n# Food truck License Requirements in Dallas, TX\n\nLast reviewed: June 2026\n\nQuick Answer\n\nYou need a Mobile Food Unit Permit from the City of Dallas, a Food Service License from the Texas Department of State Health Services, a Food Handler Certification, and a Dallas business license. The issuing agencies are the Dallas Planning and Zoning Department (mobile permit), Texas DSHS (health license), and the Dallas Office of Business Licensing (business registration). Processing typically takes 4–8 weeks total.\n\nKey Facts\n\n## State Licence Requirements\n\nLicence name\n\nFood Service License (Mobile Food Unit)\n\nIssued by\n\nTexas Department of State Health Services (Food and Drug Division)\n\nCost\n\n$350–$550\n\nProcessing time\n\n6–8 weeks\n\nHow to apply",
+        "id": "s2"
+      },
+      {
+        "url": "https://ortholo.com/guides/dallas-business-license-requirements",
+        "title": "Dallas Business License Requirements: What Your LLC Actually Needs | Ortholo",
+        "host": "ortholo.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "It depends on your business type. Common Dallas permits include a Certificate of Occupancy for commercial spaces, a food establishment permit from Dallas County Health and Human Services for food businesses, a TABC permit for alcohol sales, and sign permits for exterior signage. Home-based businesses with customers or employees may need a Home Occupation Permit.\n\n### What state filings does a Dallas LLC need?\n\nAll Texas LLCs must file a franchise tax report and Public Information Report with the Texas Comptroller by May 15 each year — even with zero revenue. If you sell taxable goods or services, you also need a free Texas Sales Tax Permit. See our Texas LLC compliance checklist for the full list.\n\n### What happens if I open my Dallas business without required permits? [...] Operating without required permits can result in fines from the City of Dallas, a stop-work order, or forced closure. Food businesses operating without a health permit face immediate shutdown by Dallas County Health inspectors. For commercial spaces, missing a Certificate of Occupancy can result in city enforcement action and potential lease complications.\n\nDisclaimer: This page is for general informational purposes only and does not constitute legal or tax advice. Permit requirements change — always verify current requirements directly with the City of Dallas, Dallas County Health, and the Texas Comptroller before acting.\n\n## Not sure what else your Texas LLC owes? [...] ## Step 3: Check industry-specific Dallas and Dallas County permits\n\nDallas has no general business license, but specific industries require permits from the City of Dallas or Dallas County:\n\nFood and beverage businesses:\n\nAlcohol sales:\n\nContractors and trades:\n\nSigns and exterior improvements:\n\nCommon mistake: Assuming your Texas state license (TABC, TDLR) covers Dallas city requirements. Contractors still need to register with Dallas Development Services and pull individual city permits for each project. State licensing and city permitting are separate processes.\n\n## Step 4: Register employer accounts if you have employees\n\nIf your Dallas LLC hires W-2 employees, two additional state-level obligations apply:",
+        "id": "s3"
+      },
+      {
+        "url": "https://businesslicenseguide.com/dallas-tx-mobile-food-license-guide",
+        "title": "Dallas, TX Mobile Food License Guide (2026)",
+        "host": "businesslicenseguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "### Prepackaged ice-cream vehicle\n\nA qualifying low-risk operation may fit Type I, but Dallas location restrictions still apply. Map the school-distance rule, and ask DSHS about reclassification before adding unpackaged or TCS foods.\n\n### Motorized food truck downtown\n\nDallas’s CBD page requires a concession license but its operational guidelines specify a non-motorized vending vehicle. Get a city answer for the exact motorized truck and site before paying or committing.\n\n### Food truck at a Dallas special event\n\nKeep the DSHS license as the health layer, then follow the event’s Dallas authorization route. A temporary booth is not automatically the same legal category as an FVV.\n\n## Verified 2026 costs you can plan for [...] The current city page lists $600 annually for a public-property CBD concession license and $150 annually for a private-property license. The application asks for a site map or photo, photo ID, Texas Tax ID certificate, applicable mobile-food authorization, and notarized owner permission for private property.\n\nA conventional food truck has an extra problem: the current CBD operational guidelines say a concession vendor must use a non-motorized vending vehicle subject to size limits. Do not assume a full-size motorized truck can simply buy the CBD license and use a downtown vending site. Get a city answer for the exact vehicle and location before paying. [...] ## Verified 2026 costs you can plan for\n\nThese are separate fees for separate approvals. Do not add them together and call the total a “Dallas food truck license fee.” Your actual cost depends on the DSHS type and where you vend.",
+        "id": "s4"
+      },
+      {
+        "url": "https://texasfoodtruckpermits.com/dallas.html",
+        "title": "Dallas Food Truck Permit 2026: County Permit Out, Fire Stays",
+        "host": "texasfoodtruckpermits.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "Still shopping for a truck or trailer? Pick a builder who knows the DSHS code before you buy. Dallas–Fort Worth food truck builders we recommend →\n\nNew to the state license? HB 2844: the complete guide →\n\nRather get licensed on your own?\n\nThe Texas Food Truck Success Kit puts the whole process in one place: Type I, II and III, Category 1 vs. 2, commissary (CPF) guidance, the 28-point inspection checklist and a printable document organizer. English and Spanish, instant download.\n\nWant help later? The full $29.99 counts toward the $99 review.\n\n## Dallas Food Trucks Now Need a State DSHS License. [...] ### Type I — Prepackaged\n\nSells prepackaged food only. $309 DSHS application fee. No pre-licensing inspection fee. Examples: packaged snacks, bottled drinks, prepackaged meals.\n\n### Type II — Limited Prep\n\nMinimal food prep or ROP items. $618 application + $400 inspection = $1,018 in government fees. Examples: snow cones, hot dogs, deli items.\n\n### Type III — Full Kitchen\n\nCooks and serves made-to-order food. $876 application + $500 inspection = $1,376 in government fees. Examples: taco trucks, burger rigs, BBQ trailers.\n\n### CPF / Commissary in Dallas County\n\nCPF (commissary) rules are DSHS rules — the same statewide. Most Type II and III units need a licensed CPF or must qualify for the exemption. Read the CPF requirements →\n\n## The Dallas Rules Your DSHS License Doesn't Cover. [...] ## Dallas Food Truck Permit Questions, Answered.\n\nNot sure which level you need? Call (512) 814-1350 and describe your truck — we'll tell you straight which one fits, or if you don't need us at all.\n\n## Talk to an Operator Before You Spend a Dollar.\n\nEvery confirmed client so far called first. Tell us what you run, where in Dallas you park, and what the city has told you — we'll tell you exactly what applies, in English or Spanish.\n\n## Stay Licensed. Stay Open. Dallas.\n\nA failed inspection or an unlicensed operation can shut your Dallas truck down. We make sure that doesn't happen.\n\nServing food truck operators across all of Texas\n\nOfficial sources: Texas Health & Safety Code Ch. 437B · HB 2844 (89th Legislature) · DSHS Mobile Food Vendors.",
+        "id": "s5"
+      },
+      {
+        "url": "https://streetlegal.io/blog/texas/dallas-food-truck-permit-guide",
+        "title": "Dallas Food Truck Permit 2026: MFE Fees & Requirements",
+        "host": "streetlegal.io",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.471Z",
+        "text": "Your commissary must:\n\n### DFW Commissary Cost Ranges\n\n| Type | Monthly Cost |\n --- |\n| Basic storage + water access | $300–$600/mo |\n| Shared prep kitchen (4–6 hrs/day) | $600–$1,200/mo |\n| Dedicated commissary agreement | $1,000–$2,500/mo |\n| Church/community kitchen (informal) | $200–$500/mo (rare; must be health-permitted) |\n\n## Where Can You Actually Park?\n\nThis is the biggest challenge for DFW food truck operators. Dallas has nuanced rules about where you can vend:\n\nAvoid this mistake: Don't assume a parking lot means free vending. Many strip mall leases prohibit food trucks due to pressure from anchor restaurants. Always get written permission from the property manager, not just a verbal OK from a security guard.\n\n## Operating in DFW Suburbs [...] | San Antonio | Low-Medium | Tourist zones, family events, military bases | Tex-Mex or festival-ready truck | Tourism demand, military base access, lower competition than Houston |\n| Austin | High | Food truck parks, private lots, festival circuits | Unique concept truck or trailer park anchor | Most competitive Texas market, premium pricing potential, strong trailer park culture | [...] ## Full DFW Food Truck Cost Breakdown\n\n| Item | Low | High |\n --- \n| Dallas MFE or Fort Worth MFU Permit | $275 | $450 |\n| 2nd City Permit (suburbs) | $150 | $275 |\n| County health permit | $225 | $250 |\n| Fire suppression inspection | $300 | $800 |\n| City business license | $50 | $100 |\n| Texas LLC registration | $300 | $300 |\n| Texas Food Manager cert (ServSafe) | $150 | $180 |\n| Food Handler certs (per employee, avg 3) | $45 | $90 |\n| Commissary kitchen (annual) | $3,600 | $14,400 |\n| General liability insurance (annual) | $1,200 | $2,500 |\n| Vehicle registration / tags | $150 | $400 |\n| TOTAL (first year) | $6,445 | $19,745 |\n\nCosts vary significantly by commissary type and how many municipalities you operate in.\n\n## DFW Permitting Timeline",
+        "id": "s6"
+      },
+      {
+        "url": "https://www.deepellumtexas.com/event/bleood",
+        "title": "bleood – Deep Ellum Texas",
+        "host": "deepellumtexas.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Fri, 13 Nov 2026 00:00:00 GMT",
+        "text": "The Bomb Factory is a state of the art 50,000 square foot music venue and event space located in the heart of historic Deep Ellum in Dallas, Texas.",
+        "id": "s7"
+      },
+      {
+        "url": "https://www.facebook.com/specialdeliverypresents/posts/dallas-special-delivery-brings-taiki-nulights-full-circle-tour-to-deep-ellum-art/1710993003917910",
+        "title": "Dallas! Special Delivery brings Taiki Nulight's Full Circle Tour to Deep ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Dallas! Special Delivery brings Taiki Nulight's Full Circle Tour to Deep Ellum Art Co on January 23rd 🎟️ UK bass house with support from Nash RLY. 18+,.",
+        "id": "s8"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/uan2Ma3LC7jO",
+        "title": "Deep Ellum Arts Festival",
+        "host": "tavily.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Deep Ellum Arts Festival\nID: uan2Ma3LC7jO\nWebsite: www.deepellumartsfestival.com\nHeadquarters: Dallas, Texas, United States\nLinkedIn: www.linkedin.com/company/deep-ellum-arts-festival · 4 followers\nIndustry codes: SIC 73, 731, NAICS 54, 541\nCompany type: Private\nSocial profiles: www.facebook.com/pages/deep-ellum-arts-festival/58386887662, www.twitter.com/deepellumarts\n\n## Products and services\nKeywords: - -\n## Headcount\n- Now: 1 · 0 quarterly · 0 monthly [...] \n\n## Financials\n- Annual revenue: 1.07M USD\n## Web traffic\n- Monthly visits: 0\n- Pages per visit: 0\n- Average visit duration: 0 seconds\n- Bounce rate: 0%\n- Global rank: 0\n- Country rank: 0\n- Category rank: 0\n## Reputation\n- Open roles: 0",
+        "id": "s9"
+      },
+      {
+        "url": "https://do214.com/deepellumtexas",
+        "title": "Deep Ellum Texas",
+        "host": "do214.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Wed, 09 Dec 2026 19:00:00 GMT",
+        "text": "Events 334 upcoming · Happy Hour at Backyard · KARAOKE (every Tuesday, no cover) · DJ LZRPRK (every Wednesday, no cover) · Happy Hour at Angry Dog · Thursday Karaoke",
+        "id": "s10"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/FbJk0Rj4xG2M",
+        "title": "Deep Ellum Brewing Company (DEBC)",
+        "host": "tavily.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Deep Ellum Brewing Company (DEBC)\nID: FbJk0Rj4xG2M\nWebsite: www.deepellumbrewing.com\nHeadquarters: Dallas, TX, United States\nLinkedIn: www.linkedin.com/company/deep-ellum-brewing-company-debc- · 1,805 followers\nIndustry: Food and Beverage Services\nIndustry codes: SIC 20, 208, NAICS 31, 312\nCompany type: Privately Held\nParent company: CANarchy (www.canarchy.beer/)\nFounded: 2011 [...] \nSocial profiles: www.facebook.com/deepellumbrewing, www.twitter.com/deepellumbrewco, www.crunchbase.com/organization/deep-ellum-brewing, www.instagram.com/deepellumbrewing, www.youtube.com/channel/uc4v2bnynnavjhpsrhroby7q\nPhone: 214-888-3322\nDescription: Deep Ellum Texas is a craft beer company that makes craft beer for adventurous drinkers across Texas and beyond. They have become well known for their exceptional quality and disdain for the status quo. [...] \n\n## Products and services\nKeywords: craft beer, food and beverage, food_and_drink/beverages, beverage, brewing, beer garden, taproom, adventurous drinkers, status quo, texas, exceptional quality, food-beverage",
+        "id": "s11"
+      },
+      {
+        "url": "https://www.deepellumtexas.com/event/josh-lidawer-live",
+        "title": "Josh Lidawer, Live! - Dallas",
+        "host": "deepellumtexas.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "text": "Dallas Comedy Club presents Josh Lidawer, Live! on Saturday, November 28 2026 at 7:00pm, Club Theater | Dallas Comedy Club, Dallas, TX.",
+        "id": "s12"
+      },
+      {
+        "url": "https://www.facebook.com/johnjaymyers/posts/deep-ellum-gets-its-own-police-forceconstruction-for-the-most-part-has-been-pret/10238178202695183",
+        "title": "Deep Ellum gets it's own police force. Construction for the most part has ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Boom Times ahead for Deep Ellum and East Dallas. ... Unfortunately, it's one of the businesses really suffering because of the increased street closures.",
+        "id": "s13"
+      },
+      {
+        "url": "https://www.facebook.com/williamlion27/posts/my-east-dallas-archnemesis-is-backthe-city-of-dallas-will-begin-closing-roads-at/10166925647456934",
+        "title": "MY EAST DALLAS ARCHNEMESIS IS BACK The city of Dallas will begin ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "The city of Dallas will begin closing roads at 7 a.m. on Dec. 9 and reopen them at 6 a.m. on Dec. 14. Road Closures throughout Downtown Dallas and Deep Ellum",
+        "id": "s14"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgqBlNcDLh-",
+        "title": "Already dreaming up your New Year's Eve plans? ✨ OnesToWatch ...",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Co-owner Dan Murry blamed \"crime, street closures, it will permanently close its Deep Ellum location after five years. eight businesses have closed in the",
+        "id": "s15"
+      },
+      {
+        "url": "https://www.yelp.com/biz/the-silo-in-deep-ellum-dallas",
+        "title": "THE SILO IN DEEP ELLUM - 3800 Main St, Dallas, Texas",
+        "host": "yelp.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sat, 12 Dec 2026 03:00:00 GMT",
+        "text": "Yelpers report this location has closed. 3800 Main St Ste C Dallas, TX 75226 East Dallas Directions (740) 675-2269 Call now. Ellum's newest studio location",
+        "id": "s16"
+      },
+      {
+        "url": "https://courtexconstruction.com/locations/dallas/pickleball-court-construction-dallas",
+        "title": "Pickleball Court Construction in Dallas-Fort Worth | CourTex",
+        "host": "courtexconstruction.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sat, 12 Dec 2026 10:00:00 GMT",
+        "text": "# Backyard Courts\nEvery quote names each of these on its own line, so you can compare it with any other bid you have.\n\nWhere courts fail\n\nMost problems we get called to fix go back to one of these. Each one is cheaper to prevent than to repair.\n\nDallas clay swells and shrinks with the weather, and a plain slab cracks as it moves. We pour post-tensioned concrete so the slab moves as one piece.\n\nWater sits on a dead-level court. We slope ours 1 inch for every 10 feet. [...] We build pickleball courts in:\n\nWho you are hiring\n\nCourTex has built courts for 15 years. In Dallas that includes the 58 new courts at Brookhaven Country Club ahead of the 2023 National Pickleball Championships, the color-blocked courts in Deep Ellum and indoor courts at The Grove and Pickler Universe in Carrollton.\n\nWe have won 5 ASBA Distinguished Facility awards and the USTA National Facility of the Year Award. [...] The Blackland Prairie clay under most of DFW swells after rain and shrinks in a drought, and a slab that was not built for it moves with the ground. Those cracks show up through the color.\n\nWe build on a compacted base graded to drain and pour a post-tensioned slab, which is squeezed together by stretched steel tendons so it holds as the clay moves. The slab comparison above shows how it stacks up against rebar and asphalt.",
+        "id": "s17"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/video/medical-ethics-expert-weighs-in-on-dallas-organ-donation-dispute/",
+        "title": "Medical ethics expert weighs in on Dallas organ donation dispute - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sun, 22 Nov 2026 05:40:00 GMT",
+        "text": "# Medical ethics expert weighs in on Dallas organ donation dispute. A medical ethics expert says Baylor University Medical Center may have little choice in a legal dispute over organ donation from a 38-year-old brain-dead woman. The woman's family opposes the donation, prompting a lawsuit and an emergency request for a Dallas County court to intervene. ### North Texas Food Bank helps feed 1,000 families ahead of Thanksgiving. ### Thanksgiving meal help offered for North Texas families. ### More cold fronts in the cards soon for North Texas. ### New whiskey house opens in Deep Ellum amid concerns about area's future. ### Texas Senator Ted Cruz discusses the blue wave, Save Texas initiative, and his dispute with Cornyn. ### CBS News New York. CBS News Los Angeles Weekend 11pm. ### CBS News Texas. CBS News Texas Weekend 10pm. ### CBS News Philadelphia. CBS News Philadelphia Weekend 11pm. ### CBS News Bay Area. ### CBS News Detroit. CBS News Detroit Weekend 11pm.",
+        "id": "s18"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/video/holiday-travel-rush-slowed-by-delta-outage/",
+        "title": "Holiday travel rush slowed by Delta outage - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sun, 22 Nov 2026 23:38:00 GMT",
+        "text": "### North Texas tracks chance of snow ahead of beautiful Thanksgiving. ### Cold fronts in store for North Texas this week. ### Aaron Reitz investigates Democratic lawmakers and what is Ted Cruz’s ‘Saving Texas’ initiative. ### Medical ethics expert weighs in on Dallas organ donation dispute. ### North Texas Food Bank helps feed 1,000 families ahead of Thanksgiving. ### Thanksgiving meal help offered for North Texas families. ### More cold fronts in the cards soon for North Texas. ### North Texas families get holiday meal helping hand. ### New whiskey house opens in Deep Ellum amid concerns about area's future. ### CBS News New York. ### CBS News Los Angeles. ### CBS News Chicago. ### CBS News Texas. ### CBS News Philadelphia. CBS Philadelphia at 6:30pm. ### CBS News Bay Area. ### CBS News Boston. ### CBS News Detroit. CBS News Detroit Weekend 6:30pm. ### CBS News Colorado. CBS News Colorado Weekend 5pm. CBS News Miami 6:30pm.",
+        "id": "s19"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/video/texas-high-school-football-playoffs-heat-up-in-area-round/",
+        "title": "Texas high school football playoffs heat up in area round - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sat, 21 Nov 2026 04:49:00 GMT",
+        "text": "# Texas high school football playoffs heat up in area round. The Texas high school football playoffs continued Friday night with teams battling for spots in the regional semifinals. Big plays and first-half touchdowns highlighted the action as North Texas teams fought to keep their seasons alive. ### New whiskey house opens in Deep Ellum amid concerns about area's future. ### Colin Allred on Returning to Washington and the Priorities He Wants to Tackle. ### Texas Senator Ted Cruz discusses the blue wave, Save Texas initiative, and his dispute with Cornyn. ### Angel White to headline Deep Ellum Block Party this weekend. ### Cold fronts to bring Thanksgiving temperatures into the 50s in DFW. ### Temperatures in the 70s before cold air moves back into North Texas next week. ### CBS News New York. ### CBS News Los Angeles. ### CBS News Chicago. ### CBS News Texas. ### CBS News Philadelphia. ### CBS News Bay Area. CBS News Bay Area Primetime Edition.",
+        "id": "s20"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/news/deep-ellum-businesses-struggle-halloween-shootings-safety-block-party-november-2026/",
+        "title": "Deep Ellum businesses struggle after deadly Halloween shootings: \"It's been a ghost town\" - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Thu, 19 Nov 2026 04:26:00 GMT",
+        "text": "# Deep Ellum businesses struggle after deadly Halloween shootings: \"It's been a ghost town\". \"We don't even know how we're going to make payroll,\" said Ron Wilson, co-owner of Louie Louie's Dueling Piano Bar. It's been a ghost town. \"That's sad for the neighborhood, and we're sad to see Armoury go because those guys have been around here about as long as we have.\". \"The big groups of kids that are hanging out in the parking lot, and that is where all of the gang activity breaks out because somebody has a skirmish over this or that,\" said Joey Hamende, co-owner of Louie Louie's Dueling Piano Bar. In response to the recent violence, the Deep Ellum Foundation recently hosted two town halls to hear concerns and discuss solutions. The Deep Ellum Foundation says that since the beginning of the year, eight businesses have closed, nine have opened and four more are on the way. #### Deep Ellum businesses see slowdown after deadly Halloween shootings.",
+        "id": "s21"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/news/dallas-police-department-arrest-deep-ellum-halloween-shooting/",
+        "title": "Dallas police to announce arrest in deadly Deep Ellum Halloween shooting - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Thu, 12 Nov 2026 19:51:00 GMT",
+        "text": "# 18-year-old suspect arrested in Deep Ellum triple homicide during Halloween weekend shootings. Steven Rosenbaum is a digital producer for CBS Texas. A versatile journalist, Steven writes, edits and produces content for the CBS Texas digital platforms. Digital Content Producer, CBS Texas. S.E. Jenkins is a digital content producer for CBS Texas and the South region. The Dallas Police Department announced that it arrested a suspect in a triple homicide shooting that took place in Deep Ellum in the early hours of Nov. 1. Police identified the suspect as 18-year-old Justin Murdock. The triple homicide was the last in a series of three shootings that happened in Deep Ellum as crowds of people were out celebrating Halloween. Just after 1 a.m. a gunman fired into a crowd of people outside of a convenience store on Main Street, leaving seven people injured. Last week, police announced the arrest of Yancy for that shooting. Murdock is the second person arrested in the Nov. 1 shootings. ## \"Operation Deep Cover\" announced after Deep Ellum shootings.",
+        "id": "s22"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/news/dallas-state-of-the-city-address-12-8-2026/",
+        "title": "Dallas mayor delivering 2026 State of the City address Tuesday morning - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Tue, 08 Dec 2026 12:41:01 GMT",
+        "text": "# Dallas mayor delivering 2026 State of the City address Tuesday morning. Dallas Mayor Eric Johnson is sharing updates about the city's growth during his eighth annual State of the City address on Tuesday. The address comes just a week after Dallas leaders announced plans for a $3.2 billion multipurpose development in Downtown Dallas anchored by a new Dallas Mavericks arena. Council members voted 15-0 to approve the plan, which includes a new $2 billion NBA basketball arena and an entertainment district near the Kay Bailey Hutchison Convention Center and Dallas City Hall. The development also includes a luxury hotel, additional parking, and a new Mavericks headquarters and practice facility south of City Hall. Last week's announcement marked a shift from plans the Mavericks announced in June to build an arena and entertainment district at the former Valley View Mall site near Interstate 635 and Preston Road in North Dallas. #### Dallas Mayor Eric Johnson to deliver state of the city address at City Hall.",
+        "id": "s23"
+      },
+      {
+        "url": "https://www.theinfatuation.com/dallas/reviews/easy-slider",
+        "title": "Easy Slider - Review - Deep Ellum - Dallas - The Infatuation",
+        "host": "theinfatuation.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Easy Slider\n2701 Main St, Dallas-Fort Worth, Dallas 75226\n\n$$$$\n\nBurgers\n\nDeep Ellum\n\nDirectionsSaveBeen Here(469) 917-7111\n\nDALReview\n\n$$$$\n\nBurgers\n\nDeep Ellum\n\n2701 Main St, Dallas-Fort Worth, Dallas 75226\n\nThe Easy Slider food truck with picnic tables and chairs\n\nphoto credit: Nancy Farrar\n\nThis spot is Permanently Closed.\n\nEmily Smith\n\nEmily Smith\n\nSeptember 21, 2023\n\nDirectionsSaveBeen Here(469) 917-7111\n\nPerfect for:\n\nCheap EatsLunch [...] \n\nThis food truck with a brick-and-mortar location in Deep Ellum has just over a dozen different sliders on its menu, plus snacks like chili cheese tots and homemade pork rinds. You can mix and match two sliders for around $12, give or take a few extras—the Sweet & Lowdown with bacon, goat cheese, and strawberry jam pairs surprisingly well with the Roadside that’s topped with jalapeños, fried onions, and BBQ sauce. \n\n## Location\n\n2701 Main St, Dallas-Fort Worth, Dallas 75226 [...] \n### Shells & Tails 2 Geaux\nDeSoto\n\nThis creole and cajun food truck has a small menu that includes boiled crawfish, snow crabs, and shrimp, plus seafood nachos, rum cake, and pralines.\n\nJimmy’s Food Store image\n\n### Jimmy’s Food Store\n\nItalianDeli\n\nEast Dallas\n\nHead to Jimmy's Food Store in East Dallas for made-to-order Italian sandwiches.\n\nThe backyard of The Rustic in Dallas, with picnic tables\n\n### The Rustic\n\nBar Food\n\nUptown",
+        "id": "s24"
+      },
+      {
+        "url": "https://www.dallasobserver.com/location/cowtown-dogs-17105530",
+        "title": "Cowtown Dogs | Downtown/Deep Ellum | Food Trucks, Hot Dogs",
+        "host": "dallasobserver.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Cowtown Dogs\nCuisine: Food Trucks\n\nNeighborhood: Downtown/Deep Ellum\n\n234 S. Riverfront Blvd, TX, 75207  Map It    \n469-553-2265\n\nINFO@COWTOWNDOGS.COM\n\nWebsite\n\nFirst a sad bit of news, this food truck is only opened on Thursdays (they mostly do catering gigs). But great news! Now there’s something to look forward to on Thursday! [...] Then work your way into any of the fancier dogs after that. If we had to pick we’d go with The Original Texas Style with a slice of marinated grilled jalapeno cradling the frank, topped with house-made Sloppy Eddie Chili, Raye’s Mustard, jalapenos and the Dublin sweet onions. Or if you like a little more kick there’s hot and spicy onion and pepper mix.   \n  \n But the real winner on the Showcase Showdown here is the Eddie Mac: mac and cheese topped with the Sloppy Eddie Chili. It’s killer. [...] It’s served in a rectangular deep dish tray and is kind of like a baked lasagna. This menagerie of pasta, cheese and chili is enough to induce a food coma for one; or for sharing with the family – or not sharing but hiding in the back of the fridge for later (easily reheat it in the same container). A nostalgic Frito Pie is similarly dressed with a hefty scoop of chili, cheese, diced onions and jalapenos.\n\nBest Of Dallas Observer® Awards",
+        "id": "s25"
+      },
+      {
+        "url": "https://dallas.culturemap.com/news/restaurants-bars/03-14-17-easy-slider-food-truck-deep-ellum-burgers",
+        "title": "Dallas food truck slides out burgers at new restaurant in Deep Ellum - CultureMap Dallas",
+        "host": "dallas.culturemap.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Dallas food truck slides out burgers at new restaurant in Deep Ellum\n## Food Truck Files\n\nGeorge Lewis\n\nMar 14, 2017 | 2:27 pm\n\nEasy Slider hits the restaurant big-time.\n\nEasy Slider Truck/Facebook\n\nDallas food truck Easy Slider, which specializes in basic little burgers, has graduated to the restaurant world with a newly opened brick-and-mortar location in Deep Ellum. The new restaurant opened at 2701 Main St. on March 13 with a cool urban vibe, large patio, and slightly expanded menu. [...] The restaurant comes from Miley Holmes and Caroline Perini, who launched their first food truck in 2011. Food trucks have been very good to them: They now have three Easy Slider trucks, plus two other mobile concepts — one with a bar theme and the other shaved ice. [...] Making the jump to a restaurant was a dream the team had all along, made even better by the fact that they secured an address in Deep Ellum. They're across from Pecan Lodge, in a renovated vintage brick building complex called the Golden Eagle that also houses Rocket Fizz candy store and High & Tight Barbershop.",
+        "id": "s26"
+      },
+      {
+        "url": "https://discover.texasrealfood.com/best-of-texas/top-10-texas-food-trucks-in-dallas",
+        "title": "Flavor on Wheels: The Top 10 Texas Food Trucks in Dallas",
+        "host": "discover.texasrealfood.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Top 10 Texas Food Trucks in Dallas\n## 4) Easy Slider\nFor those looking to find Easy Slider, they've got a stationary location at Deep Ellum, providing a consistent spot to enjoy their delicious creations.\n\nContact Information:\n- Phone: 214.668.1910\n- Website: Easy Slider\n- Address: 2701 Main St., Suite 110, Dallas, TX 75226",
+        "id": "s27"
+      },
+      {
+        "url": "https://deepellum.com/restaurants/easy-slider-r",
+        "title": "Easy Slider Dallas, Texas | Live Easy. Eat Sliders. - Deep Ellum",
+        "host": "deepellum.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "#### Easy Slider Deep Ellum: Live Easy. Eat Sliders\n\nFoodies Caroline Perini and Miley Holmes are the brains behind Easy Slider. The influence of Easy Slider’s menu is the Texas roots of Caroline and Miley’s love of Southern food. The business has grown massively from a single food truck. To date, they have three food trucks and a brick and mortar shop catering to the hungry community of Deep Ellum. [...] And no doubt, their delicious, creative mini burger concept is a huge hit in Dallas. In fact, it gained them numerous awards, including the Best Food Truck in Dallas by the Dallas Voice and Dallas Observer. Their burger was also part of Zagat’s list of the 10 Best Burgers in Dallas. [...] The burger joint is open every Sunday to Wednesday between 11 am to 12 am. On the other hand, they operate from 11 am to 2 am every Thursday to Saturday. There are no reservation options here. However, they do consider special requests. \n\n#### An Amazing Day For Food Trucking\n\nThe Easy Slider Food Truck is the first gourmet slider of its kind in the DFW. It operates on a schedule, so make sure to check out their website on when and where you can find it.",
+        "id": "s28"
+      },
+      {
+        "url": "https://www.dmagazine.com/food-drink/2015/06/easy-slider-food-truck-to-open-a-brick-and-mortar-restaurant-in-deep-ellum",
+        "title": "Easy Slider Food Truck to Open a Brick-and-Mortar Restaurant in Deep Ellum - D Magazine",
+        "host": "dmagazine.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Skip to content\n\nWhere Dallas Meets the World\n\n D Magazine - World Cup\n\nThursday, June 4, 2026 Jun 4, 2026\n\n 83° F  Dallas, TX\n\nImage \n\n### One brand, four magazines.\n\nEnjoy unlimited access to all of our incredible journalism, in print and digital.\n\n Subscribe Now\n\nRestaurants & Bars\n\n# Easy Slider Food Truck to Open a Brick-and-Mortar Restaurant in Deep Ellum\n\nThere they grow again. Easy Slider food truck is opening a brick and mortar restaurant in Deep Ellum.\n\nBy George Lewis |\n\nShare [...] Image\n\nThere they grow again.  Easy Slider food truck  is opening a brick and mortar restaurant in Deep Ellum.  Owner/chef Caroline Perini told me about it in early March when they were working on the lease deal, but asked for confidentiality.  Yesterday, they posted an Instagram picture of their “Leased” sign.  H/T to Central/Track who picked up on it.  Easy Slider will be at 2701 Main St. which is just down from Pecan Lodge. [...] Easy Slider joins a number of food trucks that have opened up physical locations, including Nammi, SoCal Tacos, Lee’s Grilled Cheese, Green House, and Cajun Tailgators.  With summer truck temperatures near 120 degrees inside of the hot box truck and the problems associated with rain, engines and transmissions, the brick’n’mortar looks immensely appealing to those who have established a solid brand.",
+        "id": "s29"
+      },
+      {
+        "url": "https://deepellumbrewing.com/event/debc-12th-anniversary-2023-11-10",
+        "title": "DEBC 12th Anniversary! | Deep Ellum Texas",
+        "host": "deepellumbrewing.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# DEBC 12th Anniversary!\nOn Sunday, the celebration continues as Deep Ellum hosts Paws in the City, donating 100% of the brewery’s dog toy merch as well as $1 from every beer sold between from 12pm and 4pm. The good vibes continue starting at 5pm, when they’ll be working with Can’d Aid to assemble art kits for children in foster care in the Dallas area. You can register here. Food trucks on Sunday include Carlos the Taco Man (12pm to 4pm) and Ruthie’s (5pm to 8pm).",
+        "id": "s30"
+      },
+      {
+        "url": "https://roaminghunger.com/blog/19632/dallas-food-truck-rentals?share=email",
+        "title": "Food Truck Rental Options in Dallas | Roaming Hunger",
+        "host": "roaminghunger.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Roaming Hunger\n\n# Food Truck Rental Options in Dallas\n\nDallas’s diverse food scene has made food trucks a fixture in Deep Ellum street festivals and Klyde Warren Park lunch crowds citywide. For local businesses and event planners leveraging this mobile dining trend, three primary rental options exist:\n\nFood Truck Catering Rentals\n\nFood Truck Equipment Rentals\n\nBranded Food Truck Rentals\n\nThis guide explores each option within the context of Dallas.",
+        "id": "s31"
+      },
+      {
+        "url": "https://www.ubereats.com/store/twisted-root-deep-ellum/xqBNj8MeQNiEjC7NzECjRA",
+        "title": "Order Twisted Root (Deep Ellum) - Menu & Prices - Dallas Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Uber Eats Home\nTwisted Root (Deep Ellum)\n\n# Twisted Root (Deep Ellum)\n\n4.4 x (1,000+) • $11.99 Delivery Fee • Burgers • American • Comfort Food • $\n\nx Delivery unavailable\n\n2615 Commerce Street, Dallas, TX 75226\n\nTue 11:00 AM – 8:45 PM\n\nTwisted Root (Deep Ellum)\nTwisted Root (Deep Ellum)\n\n$11.99 Delivery Fee\n\nOther fees x\n\nto see delivery time\n\n### Featured items\n\n# 4.4\n\n1000+ Ratings [...] \"The best burger in the city of Dallas? They have homemade burgers and fries. I've traveled the world with the military and this is the best place I've found anywhere.\"\n\n### To Go Utensils/Condiments\n\n### Limited Time Offer\n\n### Burgers and More\n\n### Salads\n\n### Sides\n\n### Dipping Sauce\n\n### Kids\n\n### Shakes\n\n### Beverage\n\n4.4\n\n1000+ Ratings • \n\n22 Reviews\n\nGreat [...] \n## Frequently asked questions\n### Where can I find Twisted Root (Deep Ellum) online menu prices?\nView upfront pricing information for the various items offered by Twisted Root (Deep Ellum) here on this page.\n\n### How do I get free delivery on my Twisted Root (Deep Ellum) order?\n\nTo save money on the delivery, consider getting an Uber One membership, if available in your area, as one of its perks is a $0 Delivery Fee on select orders.",
+        "id": "s32"
+      },
+      {
+        "url": "https://www.doordash.com/en/store/now-here-deep-ellum-dallas-27910847",
+        "title": "Order Now Here Deep ellum - Dallas, TX Menu Delivery [Menu & Prices] | Dallas - DoorDash",
+        "host": "doordash.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "DoorDash\n\nHome\n\n/\n\nDallas\n\n/\n\nCajun\n\n/\n\nNow Here Deep ellum\n\n# Now Here Deep ellum\n\nDashPass•\n\nAmerican\n\n•\n\nStore Info\n\nDashPass\n\n$$•American\n\nDinner\n\n11:00 am - 7:40 pm\n\n## Dinner - Starters\n\n$0 delivery fee, first order\n\npricing & fees\n\nto see delivery time\n\n## Dinner - Starters\n\n## Dinner - Salads\n\n## Dinner - Fried\n\n## Dinner - Sandwiches\n\n## Dinner - Entrées\n\n## Dinner -Sides\n\n## Dinner -Sweets\n\n## Late Night\n\nPrices on this menu are set directly by the Merchant. [...] Checking if the site connection is secured...",
+        "id": "s33"
+      },
+      {
+        "url": "https://www.ubereats.com/store/hibiki-sushi-deep-ellum/tu5O25DPXk2dy9Or7HHv_g",
+        "title": "Order Hibiki Sushi- Deep Ellum - Menu & Prices - Dallas Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Uber Eats Home\nHibiki Sushi- Deep Ellum\n\n# Hibiki Sushi- Deep Ellum\n\n4.7 x (800+) • $4.99 Delivery Fee • Japanese • Sushi • Asian • Info\n\nx Delivery unavailable\n\n2651 Commerce St\nSte 120, Dallas, TX 75226\n\n### Rating and reviews\n\n# 4.7\n\n800+ Ratings\n\n\"i’m gluten free and they labeled everything in my order for me and my group to say whether it was gluten free or not— super little thing but made my night thank you :))\" [...] \"Omg the fried rice was amazing, the California roll with snow crab was okay, I should’ve got the regular one. The beef teriyaki is amazing !!!\"\n\n$4.99 Delivery Fee\n\nOther fees x\n\nEnter address\n\nto see delivery time\n\n2651 Commerce St\nSte 120\n\nDallas, TX\n\nToo far to deliver\n\nAvailable at 4:30 PM\n\n12:00 PM - 9:30 PM • Menu\n\n4:30 PM - 9:30 PM • Menu\n\n12:00 PM - 2:00 PM • LUNCH MENU\n\n12:00 PM - 11:00 PM • Menu\n\n12:00 PM - 11:00 PM • Menu [...] \n## Frequently asked questions\n### Where can I find Hibiki Sushi- Deep Ellum online menu prices?\nView upfront pricing information for the various items offered by Hibiki Sushi- Deep Ellum here on this page.\n\n### How do I get free delivery on my Hibiki Sushi- Deep Ellum order?\n\nTo save money on the delivery, consider getting an Uber One membership, if available in your area, as one of its perks is a $0 Delivery Fee on select orders.",
+        "id": "s34"
+      },
+      {
+        "url": "https://www.dallasobserver.com/uncategorized/deep-ellum-tacos-brings-budget-homemade-mexican-food-late-into-the-night-15147779",
+        "title": "Deep Ellum Tacos Brings Budget Homemade Mexican Food Late into the Night",
+        "host": "dallasobserver.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "# Deep Ellum Tacos Brings Budget Homemade Mexican Food Late into the Night\n## GET MORE COVERAGE LIKE THIS\n### Editor's Picks\nThe menu at Deep Ellum Tacos El Habanero includes street tacos, nachos, tortas and burritos, but it also offers some more traditional bites like tlayuda from the state of Oaxaca in Mexico. These are large, thin fried tortillas topped with refried beans and sometimes chapulines, which are also on the menu here (fried grasshoppers, $7 for a side order). They’re a popular Oaxacan snack, especially when spiced. (Could be the protein of the future.) [...] We started with an order of Nachos de la Casa ($14.50). A to-go box was filled with homemade tortilla chips, cheddar cheese, chicken and refried beans along with the usual accompaniments. We could barely put a dent in these and weren’t too insistent, considering we still had tacos and a burrito to work through. [...] \n### Related\nIn all, we got enough food for three (maybe four) full-grown adults for $40. So, $13 per person if three – that’s a humdinger of a deal. In all, it’s booze-soaking good food, with a homemade quality for a very reasonable price in the middle of an entertainment district.",
+        "id": "s35"
+      },
+      {
+        "url": "https://www.doordash.com/store/hibiki-sushi---deep-ellum-dallas-524538",
+        "title": "Order Hibiki Sushi - Deep ellum - Dallas, TX Menu Delivery [Menu & Prices] | Dallas - DoorDash",
+        "host": "doordash.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Hibiki Sushi - Deep ellum\nHibiki Sushi - Deep ellum\n\n# Hibiki Sushi - Deep ellum\n\n## Trending Restaurants\n\n## Top Dishes Near Me\n\n## Trending Categories\n\n## \n\n## Nearby Cities\n\n## Get to Know Us\n\n## Let Us Help You\n\n## Doing Business\n\n## Featured Items\n\n## Featured Items\n\n## Most Ordered\n\nThe most commonly ordered items and dishes from this store [...] \n\n## Non-Alcoholic\n## Appetizers\n\n## Salads\n\n## Entrees\n\n## Noodle & Rice\n\n## Boat Selections\n\n## Side Orders\n\n## Gluten Free Kitchen\n\n## Vegan Vegetarian For Kitchen\n\n## Sushi\n\n## Sashimi\n\n## Classic Roll\n\n## Hand Roll\n\n## Specialty Roll\n\n## Baked Special\n\n## Deep Fried Special\n\n## Shooters\n\n## Sushi, Sashimi Combo & Real Crab\n\n## Gluten Free Sushi\n\n## Vegan Or Vegeterian\n\n## Utensils\n\n## Soy Sauce\n\n## Ginger\\Wasabi\n\nPrices on this menu are set directly by the Merchant.",
+        "id": "s36"
+      },
+      {
+        "url": "https://diningout.com/dallas/best-restaurants-in-deep-ellum-where-to-eat-and-drink-in-dallas-historic-entertainment-district",
+        "title": "Best Restaurants in Deep Ellum: Where to Eat and Drink in Dallas’ Historic Entertainment District - DiningOut",
+        "host": "diningout.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "You may no longer need to “put your money in your shoe,” but this neighborhood has preserved its character, and today is home not only to a slew of live music venues, but to some of Dallas’s top restaurants and bars. Deep Ellum offers everything from steakhouses and barbecue to Lebanese cuisine and gastropub fare. Some restaurants offer live music, and others offer award-winning tacos, the crispiest fried chicken, and renowned cocktail programs. [...] \n# LOCAL\nHaving more-than-survived nearly 30 years so far in Deep Ellum, this chef-owned unassuming spot was one of the first to truly use farm-to-table sensibilities in menu planning. Chef Tracy Miller’s tasting menu is always a recommended choice, but if $150 per person is a bit too steep, you can’t go wrong ordering from the exceptional a la carte menu. Just don’t skip dessert. If it’s too hard to pick one, there’s a sampler-style dessert option, along with curated dessert wines. [...] \n# Revolver Taco Lounge and Purépecha\nThat menu is ever-changing, but think handmade heirloom-corn tortillas, rich moles, and every protein from seabass to rabbit. 2646 Elm St., Dallas, revolvertacolounge.com/gastro-cantina-deep-ellum",
+        "id": "s37"
+      },
+      {
+        "url": "https://app.foodtruckclub.com/food-truck-catering/dallas-tx/all-trucks",
+        "title": "Dallas Food Truck Catering & Rentals",
+        "host": "app.foodtruckclub.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "text": "Browse DFW trucks from Deep Ellum to Frisco, compare menus & book online. Browse menus, compare per-person pricing, and book online in minutes.",
+        "id": "s38"
+      },
+      {
+        "url": "https://dallas.culturemap.com/news/restaurants-bars/twin-peaks-bankruptcy/",
+        "title": "North Texas-based breastaurant chain Twin Peaks files for bankruptcy - dallas.culturemap.com",
+        "host": "dallas.culturemap.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Wed, 28 Jan 2026 15:15:14 GMT",
+        "text": "Lewisville-based Twin Hospitality Group, the parent company of the Twin Peaks restaurant chain, is filing Chapter 11 bankruptcy. The news comes at a time of reckoning for \"breastaurants.” Last year, the leading name in the industry, Hooters, announced a major brand shift away from its skimpy model. # Longtime craft beer bar in Dallas' Deep Ellum to close after 10 years. # Longtime craft beer bar in Dallas' Deep Ellum to close after 10 years. A venerable craft beer bar and restaurant in Dallas' Deep Ellum is closing: **Dot's Hop House & Cocktail Courtyard**, which had been open at 2645 Commerce St. for a decade, will turn out the lights on Sunday, February 1. In a post announcing the closure, the owners said it had been \"a fun run for the last 10 years,\" but that their \"time in Deep Ellum is coming to an end.\". The neighborhood has changed significantly in the past decade, with other craft beer purveyors such as Braindead Brewing and Deep Ellum Brewing having closed.",
+        "id": "s39"
+      },
+      {
+        "url": "https://www.hospitalitynet.org/appointment/79031999/anna-contreras",
+        "title": "Anna Contreras has been appointed as General Manager at The Kimpton Pittman Hotel - Hospitality Net",
+        "host": "hospitalitynet.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Thu, 16 Apr 2026 08:34:00 GMT",
+        "text": "# Anna Contreras has been appointed as General Manager at The Kimpton Pittman Hotel. The Kimpton Pittman Hotel, the 165-room boutique landmark at the edge of Downtown Dallas and the Deep Ellum Cultural District, is pleased to announce the appointment of Anna Contreras as General Manager. A 15-year industry veteran known for transforming hospitality spaces and fostering high-performance teams, Contreras joins the Pittman with a focus on strengthening local partnerships and delivering guest experiences that feel distinctly Deep Ellum. Contreras joins the Pittman following tenure as General Manager of Kimpton Angler’s Hotel South Beach, where her leadership was defined by a people-first culture that prioritized professional development alongside operational efficiency. The hotel’s food and beverage venues, Elm & Good and Deep End, remain go-to destinations for culinary experiences, and under Contreras’ direction, they will continue to evolve with creative, dynamic offerings that further put Dallas cuisine on the map.",
+        "id": "s40"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/news/deep-ellum-safety-plan-dallas/",
+        "title": "Dallas unveils new safety plan for Deep Ellum after rise in violent crime - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sat, 21 Mar 2026 05:14:19 GMT",
+        "text": "# Dallas unveils new safety plan for Deep Ellum after rise in violent crime. After an uptick in crime last year, city leaders and the Deep Ellum Foundation spent nine months putting together a new safety plan set to launch this spring. Hetzel said that when it comes to safety and security, their number one priority is to minimize and reduce violent crime. \"Thankfully, due to a combination of factors, such as the shutting down of Rodeo and increased DPD presence and some of the Deep Ellum Foundation's efforts, we were able to see a significant decrease,\" he said. One of the biggest proposed changes is a new entertainment permit requirement for late‑night venues, setting consistent safety standards across the district. \"So this is about let's make the rules the same for everybody, so everybody is operating at a high standard of safety with things like security plans, sound impact plans… things like that that help make sure their patrons, their visitors, their employees are all really safe,\" Deep Ellum Foundation Executive Director Stephanie Keller Hudiburg said.",
+        "id": "s41"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/video/calls-for-safety-rise-after-2-separate-shootings-in-deep-ellum-on-cinco-de-mayo-leave-1-dead/",
+        "title": "Calls for safety rise after 2 separate shootings in Deep Ellum on Cinco de Mayo leave 1 dead - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Thu, 07 May 2026 11:52:00 GMT",
+        "text": "# Calls for safety rise after 2 separate shootings in Deep Ellum on Cinco de Mayo leave 1 dead. The family of a security guard killed in an overnight shooting at a Deep Ellum restaurant and club is sharing their grief as Dallas police continue investigating.",
+        "id": "s42"
+      },
+      {
+        "url": "https://www.fsrmagazine.com/industry-news/bad-daddys-releases-new-ballpark-burger/",
+        "title": "Bad Daddy’s Releases New Ballpark Burger - FSR magazine",
+        "host": "fsrmagazine.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Thu, 26 Mar 2026 14:44:51 GMT",
+        "text": "Layered with pickled jalapeños for a tangy kick and crunchy seasoned tortilla chips for added texture, the Ballpark Burger is finished with Bad Daddy’s housemade jalapeño cheddar cheese sauce, plus classic ketchup and mustard — delivering a full game-day experience in every bite for guests. Casual Dining, Chain Restaurants, Food, Industry News, Marketing & Promotions, Menu Innovations, Bad Daddy's Burger Bar. Available from April 3-5 at participating U.S. locations, guests can enjoy Fridays’ Easter Cocktail – a Fridays Long Beach Tea featuring a floating Peep for an extra fun, festive […]. LUNA ROJA BRINGS BOLD MEXICAN FLAVORS TO DOWNTOWN DALLAS Luna Roja, a new modern Mexican restaurant, is set to open in the heart of Downtown Dallas on Thursday, April 2. Cheeni Indian Food Emporium, the newest restaurant opened by two-time James Beard award semifinalist Preeti Waas, will launch a six-course dinner service inspired by an abundant family table beginning Wednesday, April 1, at its new location in Research Triangle Park (RTP).",
+        "id": "s43"
+      },
+      {
+        "url": "https://www.dallasnews.com/food/restaurant-news/article/hot-list-where-to-eat-april-2026-dallas-fort-worth-22165368.php",
+        "title": "Hot List: 16 great restaurants to visit in Dallas-Fort Worth right now - Dallas News",
+        "host": "dallasnews.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Wed, 01 Apr 2026 10:02:20 GMT",
+        "text": "# Hot List: 16 great restaurants to visit in Dallas-Fort Worth right now. Some of the bigger restaurant openings include Caffe Lucca in Dallas, co-owned by a former Dallas Cowboys coach; Meraki in Fort Worth, the 20th restaurant from prolific chef Tim Love; a new bakery, The Bread Club, next to Dallas Michelin-starred restaurant Mamani; and the triumphant return of Cosmic Cafe and Pangea, two local favorites. If there’s one restaurant on this list worth a reservation ASAP, it’s former Dallas Cowboys football player and coach Jason Garrett’s new spot, Caffe Lucca. Hickory House is among Dallas’ oldest restaurants, around since the 1950s. Shorty’s feels simple and accessible, two things we need more of at restaurants in Dallas-Fort Worth. Sarah Blaskovich reports on restaurants, bars and culture in Dallas-Fort Worth. Hot List: 16 great restaurants to visit in Dallas-Fort Worth right now. Craft, a 2-story rooftop restaurant, just opened in Dallas. Hot List: 16 great restaurants to visit in Dallas-Fort Worth right now.",
+        "id": "s44"
+      },
+      {
+        "url": "https://www.dallasnews.com/food/restaurant-news/2026/01/21/why-palmers-hot-chicken-closing-dallas-move-to-catering-delivery-state-fair-food-truck/",
+        "title": "As hot chicken restaurant closes in East Dallas, owner said it’s a ‘huge relief’ - dallasnews.com",
+        "host": "dallasnews.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Wed, 21 Jan 2026 17:55:09 GMT",
+        "text": "# As hot chicken restaurant closes in East Dallas, owner said it’s a ‘huge relief’. After five years serving Southern food in Dallas’ Lakewood neighborhood, Palmer’s Hot Chicken will close at Mockingbird Lane and Abrams Road and move to a delivery, catering and food truck business. The news may come as a surprise for Dallasites who watched owner Palmer Fortune and his hot chicken shop featured on Food Network show *Diners, Drive-Ins and Dives* with Guy Fieri in 2024. The owner told *The Dallas Morning News* his East Dallas restaurant was not profitable — but that selling hot chicken in other ways in Dallas could be. Within a few days after the restaurant closure, Palmer’s Hot Chicken’s menu is expected to become available via DoorDash and Uber Eats delivery. Later this year, Palmer’s will sell its Nashville hot chicken at the Houston Livestock Show and Rodeo and the State Fair of Texas. ### Commenting Experience Feedback.",
+        "id": "s45"
+      },
+      {
+        "url": "https://www.cbsnews.com/texas/video/dallas-artist-unveils-messi-mural-in-deep-ellum/",
+        "title": "Dallas artist unveils Messi mural in Deep Ellum - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:08:26.472Z",
+        "publishedDate": "Sun, 21 Jun 2026 04:22:00 GMT",
+        "text": "# Dallas artist unveils Messi mural in Deep Ellum. A new Lionel Messi mural is drawing fans to Deep Ellum, where Dallas artist Jose “Joe Skilz\" May spent a week painting the tribute ahead of Argentina’s World Cup match in North Texas. The piece features Messi’s profile and the phrase “With all your strength.” May says he’s honored to welcome visiting fans and teams. The mural is one of several artworks created for World Cup teams playing in the region.",
+        "id": "s46"
+      }
+    ],
+    "laneStatus": {
+      "compliance": "partial",
+      "competitor": "partial",
+      "demand": "ok"
+    },
+    "verification": {
+      "confirmed": 0,
+      "unconfirmed": 17,
+      "removed": 0,
+      "conflicts": [
+        "s2 says a City of Dallas Mobile Food Unit permit ($450-$650/yr) is required, while s5 says Dallas food trucks now need a state DSHS license, implying the city health permit is replaced.",
+        "s2 lists a Texas Food Service License of $350-$550 while s5 lists DSHS fees of $309-$1,376 by type.",
+        "s2 gives a Mobile Food Unit permit of $450-$650 while s6 lists a Dallas MFE permit of $275-$450."
+      ]
+    },
+    "headline": "Deep Ellum food truck: lock the state license and a legal vending spot first, and verify city rules before spending"
+  }
+}

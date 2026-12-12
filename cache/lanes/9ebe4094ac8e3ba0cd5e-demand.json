@@ -1,0 +1,68 @@
+{
+  "savedAt": "2026-12-12T19:19:49.909Z",
+  "profileKey": "9ebe4094ac8e3ba0cd5e",
+  "lane": "demand",
+  "status": "ok",
+  "data": [
+    {
+      "item": "Wonder food hall planned near the H-E-B Plus on Hero Way; 20+ restaurants incl. Indian, so a direct competitor to a new Indian restaurant, though it could also draw foot traffic to the area",
+      "effect": "unknown",
+      "sourceIds": [
+        "s31"
+      ]
+    },
+    {
+      "item": "Weslynn 584-acre, ~700-home community at 15000 Hero Way West; home sales not expected until late 2027, so it adds future nearby customers but no near-term demand",
+      "effect": "unknown",
+      "sourceIds": [
+        "s45"
+      ]
+    },
+    {
+      "item": "Northline 116-acre new downtown development near 183-A tollway with retail and restaurant space in the works; potential future customer draw and competition, timing unconfirmed",
+      "effect": "unknown",
+      "sourceIds": [
+        "s45"
+      ]
+    },
+    {
+      "item": "Leander Road widening to four lanes (Southwest Bypass to Norwood Dr, Georgetown); TxDOT construction to begin next October, possible access disruption though outside Leander proper",
+      "effect": "unknown",
+      "sourceIds": [
+        "s40"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://communityimpact.com/leander-liberty-hill/business/wonder-food-hall-to-open-along-hero-way-in-leander",
+      "title": "Wonder food hall to open along Hero Way in Leander | Leander - Liberty Hill | Community Impact",
+      "host": "communityimpact.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:19:42.206Z",
+      "publishedDate": "Wed, 18 Nov 2026 21:00:00 GMT",
+      "text": "A food hall, Wonder, plans to open a new location near the H-E-B Plus in Leander.\n\n## What it offers\n\nThe business allows customers to choose dishes from different restaurants on its platform for dine-in, pick-up and delivery orders. Wonder does not charge delivery fees, according to the business's website.\n\nWonder features more than 20 restaurants that offer a variety of cuisines, including Texas-style barbecue, Mexican, Chinese, Mediterranean, Thai and Indian. [...] The business plans to expand to more than 100 locations across Texas, according to previous Community Impact reporting. Planned food hall locations include Allen, Richardson and Houston.",
+      "id": "s31"
+    },
+    {
+      "url": "https://communityimpact.com/northwest-austin/transportation/road-extensions-tolls-and-bridges-6-austin-metro-transportation-updates",
+      "title": "6 Austin metro transportation updates to know | Northwest Austin | Community Impact",
+      "host": "communityimpact.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:19:42.206Z",
+      "publishedDate": "Mon, 07 Dec 2026 20:05:00 GMT",
+      "text": "Check out the latest transportation project updates across the Austin metro.\n\n## Upcoming projects\n\nProject: The project will expand Leander Road, from Southwest Bypass to Norwood Drive in Georgetown, to four lanes.\n\nUpdate: As of September, all right of way has been acquired and utilities are continuing to be relocated. The Texas Department of Transportation will begin construction next October.",
+      "id": "s40"
+    },
+    {
+      "url": "https://www.statesman.com/business/real-estate/article/leander-homes-for-sale-weslynn-giddens-ranch-22535724.php",
+      "title": "New 700-home Leander neighborhood is being built around old oak trees",
+      "host": "statesman.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:19:42.206Z",
+      "publishedDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "text": "# The Giddens family ranch is becoming Weslynn, a 584-acre community planned around existing hills and live oaks.\nAdd Us\n\n%26utm_source%3Dfacebook.com%26utm_medium%3Dreferral)%26utm_source%3Dt.co%26utm_medium%3Dreferral&text=100-year-old%20Leander%20ranch%20becomes%20a%20700-home%20neighborhood%20%E2%80%94%20with%20one%20request%20from%20grandma&via=statesman)%26utm_source%3Dbsky.app%26utm_medium%3Dreferral)\n\nImage 1: Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027. [...] Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027.\n\nRandolph Texas Development\n\nWhen the Giddens family was clearing land for crops in what is now west Leander, the family’s grandmother drew a line at the trees around her house.\n\nImage 2\n\nVideo 1\n\nKeep Watching\n\n“Don’t touch my trees,” developer Randy Rollo said, recalling the story he was told about the ranch.\n\nAdvertisement [...] Today, Weslynn’s entrance at 15000 Hero Way West is about five miles from the 183-A tollway and Northline, the 116-acre development intended to give Leander a new downtown. Retail and restaurant space is in the works there, and the city says construction on a Rooms To Go showroom along the toll road is expected to start in January.",
+      "id": "s45"
+    }
+  ]
+}

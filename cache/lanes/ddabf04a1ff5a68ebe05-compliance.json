@@ -1,0 +1,56 @@
+{
+  "savedAt": "2026-12-12T19:21:12.548Z",
+  "profileKey": "ddabf04a1ff5a68ebe05",
+  "lane": "compliance",
+  "status": "ok",
+  "data": [
+    {
+      "order": 1,
+      "agency": "Texas DSHS / local health authority (NET Health fee schedule cited)",
+      "requirement": "Obtain a retail food establishment permit; use the Retail Food Establishment or Food Store Permit Application (initial licensure, renewal, or change of ownership). Restaurants are classed as retail food establishments. Which authority permits Leander/Williamson County is not confirmed.",
+      "status": "confirmed",
+      "sourceIds": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "order": 2,
+      "agency": "Texas DSHS / local health authority",
+      "requirement": "Submit the Food Establishment Inspection Application; inspection is part of permitting. Local Leander/Williamson County requirements not confirmed.",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s10"
+      ]
+    },
+    {
+      "order": 3,
+      "agency": "Texas DSHS",
+      "requirement": "Post food allergen awareness poster as required by S.B. 812 (88th Legislature); DSHS provides a sample poster.",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s10"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dshs.texas.gov/retail-food-establishments",
+      "title": "Retail Food Establishments | Texas DSHS",
+      "host": "dshs.texas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:21:08.895Z",
+      "text": "For descriptions of each food service establishment type and an overview of licensing options and associated fees.\n\n**Food safety is serious business in Texas.** We strive to prevent foodborne illness in the Lone Star State through personal and professional excellence. This endeavor requires the help of all public health regions, state and federal agencies, local and city health departments, private industry, and the public.\n\nThrough teamwork and diligent effort, we protect public health through the efficient operation of a comprehensive retail food protection program focusing on education, training, and oversight, which reduces the potential for foodborne illness in Texas.\n\n## Retail Food Establishments and Food Stores\n\nA **retail food establishment** is any place where food is prepared and intended for individual portion service. This includes the site at which individual portions are provided for consumption on or off the premises and regardless of whether there is a charge for the food.\n\nBed & breakfasts with more than 7 rooms, restaurants, bars, cafes, snack bars, hospitals that serve food to the general public, correctional facilities (jails) that contract with professional food management corporations for food preparation, and privately-owned correctional facilities are all considered retail food establishments.\n\n[Food Manufacturers, Wholesalers, and Warehouses.](https://www.dshs.texas.gov/foods)\n\nFor information about food manufacturing, warehousing, and wholesaling.\n\n[DSHS Online Licensing Services](https://vo.ras.dshs.state.tx.us/datamart/login.do)\n\nCheck the status of a license, search for a license, apply for a new license, renew your license, or print a replacement document.\n\n## Texas Retail Food Establishments Jurisdiction Interactive Map\n\nThe [Texas Retail Food Establishments Jurisdiction Map](https://txdshsea.maps.arcgis.com/apps/webappviewer/index.html?id=52506ccc6cfb4722b2d65860fa1387ab) is an online resource that enables visitors to quickly search health departments within the State of Texas.  \n\nDownload the full [User Guide](https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/Jurisdictional%20Map/texas-retail-food-establishments-jurisdiction-interactive-map-user-guide-updated-sept-2026.pdf).  \n\n## Additional Contact Information\n\nMailing Address\n\nDrugs & Food Safety Licensing Branch, MC 1987  \nTexas Department of State Health Services  \nP. O. Box 149347  \nAustin , TX 78714-9347  \nUnited States\n\nMailing Address\n\nRetail Food Safety Unit, MC 1987  \nTexas Department of State Health Services  \nP. O. Box 149347  \nAustin , TX 78714-9347  \nUnited States",
+      "id": "s9"
+    },
+    {
+      "url": "https://www.dshs.texas.gov/retail-food-establishments/forms-publications-retail-food-establishments",
+      "title": "Forms and Publications - Retail Food Establishments | Texas DSHS",
+      "host": "dshs.texas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:21:08.895Z",
+      "text": "# Forms and Publications - Retail Food Establishments\n\nPermit applications may be used for initial licensure, renewal, or change of ownership (including legal entity).\n\nIf you would like to apply for a variance, please submit all documentation to our Compliance Department.\n\n## Retail Food Operation or Food Store\n\n- Retail Food Establishment or Food Store Permit Application (01/25)\n- Food Establishment Inspection Application\n- Minor Amendment Change (Name, Address) for Retail Food Operation, Food Establishment, Food Store\n- DSHS Retail Food Establishment Inspection Report (2021)\n\n## Temporary Retail Food Establishments [...] ## Temporary Retail Food Establishments\n\n- Temporary Retail Food Establishment, Multiple Events\n- Temporary Retail Food Establishment, Single Event\n- Temporary Retail Food Establishment, Fact Sheet\n- Temporary Retail Food Establishment Checklist\n\n## MFV Inspection SOPs and Training\n\n## School Food Operations\n\n- School Food Establishment Inspection Application\n- Minor Amendment Change (Name, Address) for School Establishments\n\n## Allergen Awareness Poster\n\nRequired by S.B. 812 (88th Legislature). \n\nDSHS Sample Food Allergen Awareness Poster\n\nDSHS Sample Food Allergen Awareness Poster - Spanish\n\n## Regulatory Clarifications\n\nThese regulatory clarifications are the latest guidance and remain in effect until replaced in writing by the Public Sanitation and Retail Food Safety Unit. [...] This information is approved for attributed use or reproduction:\n\n## Guidance Publications",
+      "id": "s10"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "savedAt": "2026-12-12T19:08:34.228Z",
+  "profileKey": "0aa279787bf49434e301",
+  "lane": "compliance",
+  "status": "partial",
+  "data": [
+    {
+      "order": 1,
+      "agency": "State of Texas / business formation (e.g., Texas LLC filing)",
+      "requirement": "Form business entity and choose a name",
+      "fee": "~$300 for Texas LLC filing",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "order": 2,
+      "agency": "Texas Comptroller",
+      "requirement": "Register for Texas Sales and Use Tax Permit",
+      "fee": "Free",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "order": 3,
+      "agency": "Licensed commercial kitchen / commissary",
+      "requirement": "Sign commissary (central preparation facility) agreement",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "order": 4,
+      "agency": "Dallas Fire Marshal",
+      "requirement": "Install Type I hood with fire suppression if cooking; fire marshal inspection",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "order": 5,
+      "agency": "Texas DSHS",
+      "requirement": "Statewide mobile food vendor license per vehicle (Type I/II/III) with pre-licensing inspection; replaces city/county mobile-food health permit from",
+      "fee": "Type III (cooking trucks): $876 application + $500 inspection",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s4",
+        "s5",
+        "s1"
+      ]
+    },
+    {
+      "order": 6,
+      "agency": "Certified Food Manager / food safety certification",
+      "requirement": "Certified Food Manager on staff for TCS foods",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "order": 7,
+      "agency": "City of Dallas",
+      "requirement": "Confirm vending approval, location rules, zoning, and any Mobile Food Unit permit; sources conflict on whether a city permit is required",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "order": 8,
+      "agency": "City of Dallas (Consumer Health Division) - CBD",
+      "requirement": "CBD Concession License only if vending in downtown CBD; full-size motorized trucks may be restricted, so confirm with city first (Deep Ellum applicability not confirmed)",
+      "fee": "$600/yr public property; $150/yr private property",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s4",
+        "s1"
+      ]
+    },
+    {
+      "order": 9,
+      "agency": "Private property owner / City of Dallas",
+      "requirement": "Secure vending spots: written owner permission on private property (confirm zoning) or city-approved public location",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://mobilefoodmath.com/guides/dallas-food-truck-permits",
+      "title": "Dallas Food Truck Permits 2026: Licenses, Fees & Rules",
+      "host": "mobilefoodmath.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:08:26.471Z",
+      "text": "| Commissary Type | Monthly Cost | Features |\n---\n| Basic storage + water | $300 – $600 | Storage, water fill, grey-water dump |\n| Shared prep kitchen | $600 – $1,200 | Prep space, dishwashing, storage |\n| Dedicated / full commissary | $1,000 – $2,500 | Private prep, storage, office, parking |\n| Church / community kitchen | $200 – $500 | Lower-cost prep, limited hours |\n\nConfirm with DSHS that the proposed kitchen and servicing agreement meet the needs of your vehicle category before signing. Check access hours, water, wastewater, cleaning, storage, and parking.\n\n## Parking, zoning, and where you are allowed to vend\n\nDallas controls where food trucks operate through zoning and city vending rules. The basic rules of thumb: [...] ## Best business models for Dallas\n\n| Model | Startup Cost | Best For |\n---\n| Food Truck | $50K – $95K | Full menu, year-round operation |\n| Food Trailer | $25K – $55K | Events, breweries, lower entry cost |\n| Food Cart | $10K – $25K | Downtown lunch, festivals, CBD |\n\nModel the calendar using booked sites, tested lunch demand, summer heat, closures, and equipment downtime. A warm climate alone does not establish year-round sales.\n\n## Calculate Your Dallas Startup Cost\n\nLoad an editable truck, trailer, or cart example; you can enter your own Dallas fees and individual costs.\n\nCalculate Your Budget\n\n## Frequently asked questions\n\n### How much does a Dallas food truck permit cost in 2026? [...] ### How much does a Dallas food truck permit cost in 2026?\n\nThe table uses about $625–$2,700 for license, review, local vending, fire, and certification allowances. These are planning inputs, not observed operator spending. Confirm current DSHS fees for your category and which Dallas approvals still apply.\n\n### What permits do you need for a food truck in Dallas?",
+      "id": "s1"
+    },
+    {
+      "url": "https://americanrightsguide.com/business-compliance/dallas-tx/food-truck",
+      "title": "Food truck Licensing in Dallas | AmericanRightsGuide | AmericanRightsGuide",
+      "host": "americanrightsguide.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:08:26.471Z",
+      "text": "## Total Cost Breakdown\n\nYour first-year food truck startup costs in Dallas include multiple licenses and inspections. The Mobile Food Unit Permit costs $450–$650 (annual, non-refundable). The Texas Food Service License costs $350–$550 (biennial, prorated for first year). Dallas business license costs $0–$50 depending on your business structure.\n\nCertifications and training add $75–$200: Food Handler Certification (ServSafe) is $75–$150, and Advanced Food Protection Manager Certification (recommended) is $150–$250. Pre-operational health inspection of your food truck costs $100–$200. You must also secure general liability insurance ($1 million minimum), which costs $400–$800 annually depending on coverage limits and truck size. [...] Commissary kitchen rental varies widely but typically costs $300–$800 monthly depending on Dallas location and usage rights (refrigeration, storage, prep tables). For a conservative first-year estimate, budget: permits ($550), licenses ($300), certifications ($150), insurance ($600), commissary (4 months minimum = $1,200–$3,200), and vehicle safety inspection/registration ($150–$300). Total realistic first-year range: $3,550–$5,400, with ongoing annual costs (excluding commissary) of $1,400–$2,000 for renewals.\n\n## Licence Renewal [...] AmericanRightsGuide\n\n# Food truck License Requirements in Dallas, TX\n\nLast reviewed: June 2026\n\nQuick Answer\n\nYou need a Mobile Food Unit Permit from the City of Dallas, a Food Service License from the Texas Department of State Health Services, a Food Handler Certification, and a Dallas business license. The issuing agencies are the Dallas Planning and Zoning Department (mobile permit), Texas DSHS (health license), and the Dallas Office of Business Licensing (business registration). Processing typically takes 4–8 weeks total.\n\nKey Facts\n\n## State Licence Requirements\n\nLicence name\n\nFood Service License (Mobile Food Unit)\n\nIssued by\n\nTexas Department of State Health Services (Food and Drug Division)\n\nCost\n\n$350–$550\n\nProcessing time\n\n6–8 weeks\n\nHow to apply",
+      "id": "s2"
+    },
+    {
+      "url": "https://ortholo.com/guides/dallas-business-license-requirements",
+      "title": "Dallas Business License Requirements: What Your LLC Actually Needs | Ortholo",
+      "host": "ortholo.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:08:26.471Z",
+      "text": "It depends on your business type. Common Dallas permits include a Certificate of Occupancy for commercial spaces, a food establishment permit from Dallas County Health and Human Services for food businesses, a TABC permit for alcohol sales, and sign permits for exterior signage. Home-based businesses with customers or employees may need a Home Occupation Permit.\n\n### What state filings does a Dallas LLC need?\n\nAll Texas LLCs must file a franchise tax report and Public Information Report with the Texas Comptroller by May 15 each year — even with zero revenue. If you sell taxable goods or services, you also need a free Texas Sales Tax Permit. See our Texas LLC compliance checklist for the full list.\n\n### What happens if I open my Dallas business without required permits? [...] Operating without required permits can result in fines from the City of Dallas, a stop-work order, or forced closure. Food businesses operating without a health permit face immediate shutdown by Dallas County Health inspectors. For commercial spaces, missing a Certificate of Occupancy can result in city enforcement action and potential lease complications.\n\nDisclaimer: This page is for general informational purposes only and does not constitute legal or tax advice. Permit requirements change — always verify current requirements directly with the City of Dallas, Dallas County Health, and the Texas Comptroller before acting.\n\n## Not sure what else your Texas LLC owes? [...] ## Step 3: Check industry-specific Dallas and Dallas County permits\n\nDallas has no general business license, but specific industries require permits from the City of Dallas or Dallas County:\n\nFood and beverage businesses:\n\nAlcohol sales:\n\nContractors and trades:\n\nSigns and exterior improvements:\n\nCommon mistake: Assuming your Texas state license (TABC, TDLR) covers Dallas city requirements. Contractors still need to register with Dallas Development Services and pull individual city permits for each project. State licensing and city permitting are separate processes.\n\n## Step 4: Register employer accounts if you have employees\n\nIf your Dallas LLC hires W-2 employees, two additional state-level obligations apply:",
+      "id": "s3"
+    },
+    {
+      "url": "https://businesslicenseguide.com/dallas-tx-mobile-food-license-guide",
+      "title": "Dallas, TX Mobile Food License Guide (2026)",
+      "host": "businesslicenseguide.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:08:26.471Z",
+      "text": "### Prepackaged ice-cream vehicle\n\nA qualifying low-risk operation may fit Type I, but Dallas location restrictions still apply. Map the school-distance rule, and ask DSHS about reclassification before adding unpackaged or TCS foods.\n\n### Motorized food truck downtown\n\nDallas’s CBD page requires a concession license but its operational guidelines specify a non-motorized vending vehicle. Get a city answer for the exact motorized truck and site before paying or committing.\n\n### Food truck at a Dallas special event\n\nKeep the DSHS license as the health layer, then follow the event’s Dallas authorization route. A temporary booth is not automatically the same legal category as an FVV.\n\n## Verified 2026 costs you can plan for [...] The current city page lists $600 annually for a public-property CBD concession license and $150 annually for a private-property license. The application asks for a site map or photo, photo ID, Texas Tax ID certificate, applicable mobile-food authorization, and notarized owner permission for private property.\n\nA conventional food truck has an extra problem: the current CBD operational guidelines say a concession vendor must use a non-motorized vending vehicle subject to size limits. Do not assume a full-size motorized truck can simply buy the CBD license and use a downtown vending site. Get a city answer for the exact vehicle and location before paying. [...] ## Verified 2026 costs you can plan for\n\nThese are separate fees for separate approvals. Do not add them together and call the total a “Dallas food truck license fee.” Your actual cost depends on the DSHS type and where you vend.",
+      "id": "s4"
+    },
+    {
+      "url": "https://texasfoodtruckpermits.com/dallas.html",
+      "title": "Dallas Food Truck Permit 2026: County Permit Out, Fire Stays",
+      "host": "texasfoodtruckpermits.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:08:26.471Z",
+      "text": "Still shopping for a truck or trailer? Pick a builder who knows the DSHS code before you buy. Dallas–Fort Worth food truck builders we recommend →\n\nNew to the state license? HB 2844: the complete guide →\n\nRather get licensed on your own?\n\nThe Texas Food Truck Success Kit puts the whole process in one place: Type I, II and III, Category 1 vs. 2, commissary (CPF) guidance, the 28-point inspection checklist and a printable document organizer. English and Spanish, instant download.\n\nWant help later? The full $29.99 counts toward the $99 review.\n\n## Dallas Food Trucks Now Need a State DSHS License. [...] ### Type I — Prepackaged\n\nSells prepackaged food only. $309 DSHS application fee. No pre-licensing inspection fee. Examples: packaged snacks, bottled drinks, prepackaged meals.\n\n### Type II — Limited Prep\n\nMinimal food prep or ROP items. $618 application + $400 inspection = $1,018 in government fees. Examples: snow cones, hot dogs, deli items.\n\n### Type III — Full Kitchen\n\nCooks and serves made-to-order food. $876 application + $500 inspection = $1,376 in government fees. Examples: taco trucks, burger rigs, BBQ trailers.\n\n### CPF / Commissary in Dallas County\n\nCPF (commissary) rules are DSHS rules — the same statewide. Most Type II and III units need a licensed CPF or must qualify for the exemption. Read the CPF requirements →\n\n## The Dallas Rules Your DSHS License Doesn't Cover. [...] ## Dallas Food Truck Permit Questions, Answered.\n\nNot sure which level you need? Call (512) 814-1350 and describe your truck — we'll tell you straight which one fits, or if you don't need us at all.\n\n## Talk to an Operator Before You Spend a Dollar.\n\nEvery confirmed client so far called first. Tell us what you run, where in Dallas you park, and what the city has told you — we'll tell you exactly what applies, in English or Spanish.\n\n## Stay Licensed. Stay Open. Dallas.\n\nA failed inspection or an unlicensed operation can shut your Dallas truck down. We make sure that doesn't happen.\n\nServing food truck operators across all of Texas\n\nOfficial sources: Texas Health & Safety Code Ch. 437B · HB 2844 (89th Legislature) · DSHS Mobile Food Vendors.",
+      "id": "s5"
+    }
+  ],
+  "message": "Could not confirm official requirements. These notes are general and not confirmed."
+}

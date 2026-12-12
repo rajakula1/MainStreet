@@ -1,0 +1,128 @@
+{
+  "savedAt": "2026-12-12T19:06:32.641Z",
+  "profileKey": "738f0b8f93a04f85f4b9",
+  "lane": "compliance",
+  "status": "partial",
+  "data": [
+    {
+      "order": 1,
+      "agency": "Texas Secretary of State / Comptroller (entity setup and franchise tax)",
+      "requirement": "No general Texas business license; LLCs must file annual franchise tax report and Public Information Report",
+      "timing": "By May 15 each year",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "order": 2,
+      "agency": "Texas Comptroller",
+      "requirement": "Sales tax permit if selling taxable goods or services (free)",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "order": 3,
+      "agency": "City of Austin Development Services",
+      "requirement": "Certificate of Occupancy for commercial space before opening to customers",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "order": 4,
+      "agency": "Austin Public Health",
+      "requirement": "Fixed food establishment plan review and pre-opening inspection",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "order": 5,
+      "agency": "Austin Public Health",
+      "requirement": "Food establishment operating permit, renewed annually",
+      "fee": "$309 (annual gross sales $0-$49,999; effective Oct 1 2025)",
+      "timing": "Expires 1 year from issuance; renewal notice mailed 45 days prior",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "order": 6,
+      "agency": "Texas Alcoholic Beverage Commission",
+      "requirement": "TABC permit only if serving beer, wine, or spirits",
+      "link": "tabc.texas.gov",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5",
+        "s2"
+      ]
+    },
+    {
+      "order": 7,
+      "agency": "City of Austin Right of Way Management",
+      "requirement": "Sidewalk Cafe/Outdoor Seating permit only if using public sidewalk or street for seating",
+      "timing": "About 6 to 12 weeks review",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s3",
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://businesslicenseguide.com/austin-tx-business-license-guide",
+      "title": "Austin, TX Business License Guide",
+      "host": "businesslicenseguide.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:06:25.115Z",
+      "text": "| Business activity | Austin office or check | Why it matters |\n---\n| Restaurant, cafe, food shop, or food processor | Austin Public Health fixed food establishments | Food businesses may need plan review, a pre-opening inspection, an operating permit, and annual renewal. |\n| Food truck, trailer, or pushcart | Texas DSHS statewide mobile food license; Austin Fire and local land-use offices when applicable | Since July 1, 2026, a DSHS license and prelicensing inspection apply statewide. A stationary stand, booth, or kiosk may fall under a different food category. Local fire, location, parking, event, restroom, and other operating rules can still apply. | [...] ## Phone and email scripts\n\nUse these short scripts when you contact an agency. Replace the brackets with your facts.\n\nAustin Development Services script\n\nHello. I plan to operate a \\[business type] at \\[address]. Before I sign a lease or open, can you tell me whether the current zoning and Certificate of Occupancy allow this use? Should I check change of use, site plan, building, sign, trade, or other permits?\n\nAustin Public Health food script\n\nHello. I plan to operate a \\[restaurant, cafe, food shop, temporary booth, farmers market booth, or other fixed or temporary food activity] at \\[location]. Which Austin Public Health application, plan review, inspection, fee schedule, food manager, or other step should I complete before I operate?\n\nTexas DSHS mobile food script [...] ### Mobile food vendors: the July 2026 state system\n\nAustin Public Health stopped issuing mobile food vendor permits after June 30, 2026. Texas DSHS now uses three mobile-food license types. Type I is for lower-risk operations such as prepackaged snacks or ice cream; Type II covers limited time-and-temperature-controlled food or prepared-to-order service; and Type III covers fuller cooking, holding, and service operations.\n\n- Type I: $309 application fee; no separate prelicensing inspection fee listed.\n- Type II: $618 application fee plus a $400 prelicensing inspection fee.\n- Type III: $876 application fee plus a $500 prelicensing inspection fee.",
+      "id": "s1"
+    },
+    {
+      "url": "https://www.avalara.com/us/en/learn/licenses/texas/austin.html",
+      "title": "Austin, TX, Business Licenses and Permits.",
+      "host": "avalara.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:06:25.115Z",
+      "text": "On top of your business license, you may need a food service license for your restaurant in Austin. These licenses are often issued by the health department in your area. After you’ve gotten your food service license in Austin, the health department will start making inspections of your business.\n\nIf your cafe or restaurant in Austin serves any kind of beer, wine, cider, or spirits, you’re likely going to need some type of beverage alcohol license. Your Austin cafe or restaurant may require a general license for all types of alcoholic beverages, or a license just for beer and wine. Decide what drinks your business plans to sell, and learn the licenses you need to maintain compliance. [...] Construction sites can be potentially dangerous places. Due to the inherent hazards that come with some jobs, there may be safety permits required to operate your construction business in Austin. Safe work permits are frequently required by OSHA in addition to any local construction permits in Austin.\n\nConsiderations when acquiring licenses/permits for restaurants in Austin.\n\nYou’ll likely need a business license to open a cafe or restaurant in Austin. This is in addition to any other local or state licenses that may be required in Austin. [...] Avalara License Filing, starting at $499 per location \n\nLet our business license experts prepare your applications for you.\n\nKnow why you need licenses and permits in Austin\n\nSome industries are highly regulated and can require many licenses. These regulations are often in place to help protect both your business and the community. Discover why licenses and permits are so important for these industries in Austin.\n\nConsiderations when acquiring licenses/permits for construction in Austin.",
+      "id": "s2"
+    },
+    {
+      "url": "https://credentialert.com/credentials/restaurants/texas/austin",
+      "title": "Restaurant Permits in Austin, TX: Full Requirements & Costs",
+      "host": "credentialert.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:06:25.115Z",
+      "text": "| Sidewalk Cafe and Outdoor Seating Permit (only with outdoor seating) | City | A right-of-way usage fee set by the square footage you occupy, plus a 4 percent technology surcharge, with the amounts on the FY 2025-26 right-of-way schedule; confirm with Right of Way Management at 512-978-0063. The permit also requires a right-of-way contractor license, a $10,000 performance bond, and liability insurance naming the city, including liquor liability if alcohol is served outside. | The temporary sidewalk cafe permit runs up to 5 years, then renews | [...] Fee\n\nA right-of-way usage fee set by the square footage you occupy, plus a 4 percent technology surcharge, with the amounts on the FY 2025-26 right-of-way schedule; confirm with Right of Way Management at 512-978-0063. The permit also requires a right-of-way contractor license, a $10,000 performance bond, and liability insurance naming the city, including liquor liability if alcohol is served outside.\n\nRenewal\n\nThe temporary sidewalk cafe permit runs up to 5 years, then renews\n\nProcessing\n\nAbout 6 to 12 weeks because several departments coordinate the review\n\n#### Sign Permit (only if you install exterior signage) [...] Issued by\n\nAustin Development Services, Zoning\n\nFee\n\nNo charge for a pre-development consultation at the Development Services Development Assistance Center. A formal Zoning Verification Letter carries a small fee; confirm with Development Services zoning. Austin eliminated minimum off-street parking citywide in November 2023, so no vehicle parking minimum applies, though ADA and bicycle parking still do.\n\nRenewal\n\nOne-time verification; compliance is ongoing\n\nProcessing\n\nA pre-development consultation is quick; a Zoning Verification Letter takes about 2 to 5 business days\n\n#### Sidewalk Cafe and Outdoor Seating Permit (only with outdoor seating)",
+      "id": "s3"
+    },
+    {
+      "url": "https://www.corporatelegalservices.com/business-licenses/texas/austin",
+      "title": "Austin, TX Business License — How to Apply, Fees & Requirements",
+      "host": "corporatelegalservices.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:06:25.115Z",
+      "text": "### Licensing Office\n\nAustin Development Services\n\n6310 Wilhelmina Delco Drive\n\nAustin, TX 78752\n\n(512) 978-4000 978-4000)\n\n(/cdn-cgi/l/email-protection#9bdfc8dfd3fef7ebdbfaeee8eff2f5effee3fae8b5fcf4ed)\n\nMon-Fri 7:45 AM – 4:45 PM (PDC public counter); Mon-Thu 8:00 AM – 4:00 PM (phone/chat; Fridays unavailable for phone and chat)\n\nInformation verified as of June 10, 2026\n\n### Quick Facts\n\n## Business Licensing in Austin\n\nAustin does not require a general business license, but most businesses need specific permits. Food establishments require Austin Public Health permits. Short-term rental (STR) regulations are among the strictest in Texas, requiring a specific operating license.\n\n## Important Dates & Deadlines\n\n### Renewal Due Date [...] ### Who Is Exempt from Austin Business Licensing?\n\nProfessional services from home without customer visits may not need permits. Online-only businesses may be exempt from CO.\n\n## Austin Business License Forms\n\n### Permits\n\n### Submit a public information request\n\n### Get Information or Assistance\n\n## Fee Schedule\n\n| Fee | Amount | Period |\n --- \n| Food establishment operating permit (City of Austin, effective Oct 1 2  Food establishment operating permit (City of Austin, effective Oct 1 2025): $309 (annual gross sales $0–$49,999) | Varies | varies |\n| Child care facility | $309 | annual |\n| Qualified high-quality childcare | Varies | annual |\n| Short-term rental new license — ( license fee | $836.3 | annual |\n| Short-term rental renewal — ( renewal fee | $385.3 | annual | [...] Food establishment operating permit (City of Austin, effective Oct 1 2\n\nFood establishment operating permit (City of Austin, effective Oct 1 2025): $309 (annual gross sales $0–$49,999)\n\nChild care facility\n\nQualified high-quality childcare\n\nShort-term rental new license — ( license fee\n\nShort-term rental renewal — ( renewal fee\n\n## How CLS Helps Businesses in Austin\n\nNavigating business licensing in Austin, TX doesn't have to be complicated. CLS provides end-to-end licensing support so you can focus on what matters—running your business.\n\n### License Research\n\nWe identify every license and permit required for your specific business in Austin.\n\n### Application Filing\n\nOur specialists prepare and submit all applications, ensuring accuracy to prevent delays.\n\n### Renewal Management",
+      "id": "s4"
+    },
+    {
+      "url": "https://ortholo.com/guides/austin-business-license-requirements",
+      "title": "Austin Business License Requirements: What Your LLC Actually Needs | Ortholo",
+      "host": "ortholo.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:06:25.115Z",
+      "text": "Food and beverage businesses:\n\n- A Food Enterprise Permit from Austin Public Health is required before operating any food establishment, food truck, or catering business within Austin city limits. Permit fees vary by business type and seating capacity.\n- All food businesses must pass a health inspection before opening and renew the permit annually.\n- Food trucks additionally need a Mobile Food Vendor Permit and must comply with Austin's commissary requirements.\n\nAlcohol sales:\n\n- Selling or serving alcohol requires a TABC permit from the Texas Alcoholic Beverage Commission — a state license applied for at tabc.texas.gov. The City of Austin does not issue a separate local liquor license.\n\nContractors and trades: [...] It depends on your business type. Common Austin permits include a Certificate of Occupancy for commercial spaces, a food establishment permit from Austin Public Health for food businesses, a TABC permit for alcohol sales, and sign permits for exterior signage. Home-based businesses with customers or employees may need a Home Occupation Permit.\n\n### What state filings does an Austin LLC need?\n\nAll Texas LLCs must file a franchise tax report and Public Information Report with the Texas Comptroller by May 15 each year — even with zero revenue. If you sell taxable goods or services, you also need a free Texas Sales Tax Permit. See our Texas LLC compliance checklist for the full list.\n\n### What happens if I open my Austin business without required permits? [...] Home-based businesses generally do not need a CO, but may need a Home Occupation Permit if customers visit the home, you employ people at the home, or the business generates significant vehicle traffic. Apply for a Home Occupation Permit through Austin Development Services.\n\nEstimated time: 2–6 weeks depending on permit type, inspection scheduling, and whether code corrections are needed.\n\n## Step 3: Check industry-specific Austin permits\n\nAustin has no general business license, but specific industries require permits from the City of Austin or Travis County:\n\nFood and beverage businesses:",
+      "id": "s5"
+    }
+  ],
+  "message": "Could not confirm official requirements. These notes are general and not confirmed."
+}

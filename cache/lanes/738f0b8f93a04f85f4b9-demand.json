@@ -1,0 +1,27 @@
+{
+  "savedAt": "2026-12-12T19:06:31.432Z",
+  "profileKey": "738f0b8f93a04f85f4b9",
+  "lane": "demand",
+  "status": "ok",
+  "data": [
+    {
+      "item": "St. James Missionary Baptist Church plans 85 apartments (about half income-restricted) with ground-floor commercial space and outdoor gathering areas near 3417 E. MLK Blvd; more residents and foot traffic long-term, but still at rezoning stage, so construction is likely years away and commercial space could also compete with a new cafe",
+      "effect": "unknown",
+      "sourceIds": [
+        "s16"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.statesman.com/business/real-estate/article/east-austin-church-housing-development-22568239.php",
+      "title": "East Austin church plans housing and affordable apartments",
+      "host": "statesman.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:06:25.128Z",
+      "publishedDate": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "text": "# East Austin church plans to convert unused land into affordable housing\nImage 1: City council member Natasha Harper-Madison stands during an in-car rally on Martin Luther King Jr. Day in the parking lot of St. James Missionary Baptist Church in Austin on Monday, Jan. 18, 2021. The church is a staple of East Austin and the proposed development would strengthen its place in the neighborhood, developers wrote in letters to the city. [...] St. James Missionary Baptist Church is planning a development that would bring a total of 85 apartments to two adjacent properties it owns, according to documents filed with the city of Austin. About half of the apartments would be reserved for lower-income residents. Plans also include ground-floor commercial spaces and outdoor gathering areas designed to serve the neighborhood.\n\nAdvertisement\n\nArticle continues below this ad\n\nGet Digital Access and Stay Informed With Trusted Local News. [...] The church has owned the properties since 2000 and 1995, respectively, according to Travis County deed records. St. James itself occupies half of the site at 3417 E. Martin Luther King Blvd., while the E. M. Franklin Avenue property is located across the street from the church.\n\nAustin-based developer BOZ Enterprises Unlimited is spearheading the development on behalf of the church, according to documents submitted to the city as part of its rezoning application.",
+      "id": "s16"
+    }
+  ]
+}

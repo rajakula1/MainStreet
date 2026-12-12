@@ -1,0 +1,650 @@
+{
+  "savedAt": "2026-12-12T19:15:36.982Z",
+  "requestKey": "d44f8b99681e31cf91dc",
+  "brief": {
+    "id": "22be79ce-b2d5-4a02-8560-0ea179e3cf65",
+    "generatedAt": "2026-12-12T19:15:27.208Z",
+    "fromCache": false,
+    "profile": {
+      "businessCategory": "Retail",
+      "businessDescription": "Boutique retail",
+      "neighborhood": "East Austin",
+      "city": "Austin",
+      "county": "Travis County",
+      "state": "TX",
+      "stage": "opening",
+      "confidence": "high"
+    },
+    "compliance": [
+      {
+        "order": 1,
+        "agency": "Austin Development Services (AB+C Portal)",
+        "requirement": "Sign permit for outdoor signage (awning, freestanding, projecting, roof, wall), if boutique will have exterior signs",
+        "status": "confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "order": 2,
+        "agency": "Austin Development Services",
+        "requirement": "Mobile retail (non-food) permit only if operating from a movable vehicle/trailer; not needed for a fixed boutique",
+        "fee": "$81.90 (listed as Mobile Retail Permit in fee schedule)",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5",
+          "s6",
+          "s9"
+        ]
+      },
+      {
+        "order": 3,
+        "agency": "Austin Public Health, Environmental Health Services",
+        "requirement": "Retail food permit only if boutique sells food or beverages; fee varies by annual food sales volume",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s7",
+          "s8",
+          "s10"
+        ]
+      },
+      {
+        "order": 4,
+        "agency": "Not confirmed in sources",
+        "requirement": "Certificate of occupancy / zoning and building permits for East Austin boutique space; no source text confirms requirement",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "order": 5,
+        "agency": "Not confirmed in sources",
+        "requirement": "Texas sales tax permit (state) and business registration/DBA; not covered in provided sources",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Take Heart",
+        "offer": "Curated sustainable home goods, accessories and gifts",
+        "sourceIds": [
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "name": "The Paper + Craft Pantry",
+        "offer": "Paper goods and home wares",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "Charm School Vintage",
+        "offer": "Secondhand and vintage clothing",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "BLK Vinyl",
+        "offer": "Pre-loved vinyl records",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "Vintage Bookstore & Wine Bar",
+        "offer": "Books with in-store wine bar",
+        "sourceIds": [
+          "s12"
+        ]
+      }
+    ],
+    "observedGaps": [
+      {
+        "text": "East Austin boutiques cited skew to vintage, secondhand, paper goods and home goods; no new-clothing boutique named",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "text": "Sources note competition for uniqueness is high in East Austin, so a distinct niche is needed",
+        "sourceIds": [
+          "s11"
+        ]
+      }
+    ],
+    "demand": [
+      {
+        "item": "St. James Missionary Baptist Church plans 85 apartments (about half affordable) plus ground-floor commercial space on E. MLK Blvd; new residents and street-level retail could add foot traffic for a boutique, though timing is early (rezoning stage)",
+        "effect": "unknown",
+        "sourceIds": [
+          "s43"
+        ]
+      },
+      {
+        "item": "Birdie's in East Austin offers a $79/person prix-fixe fall menu; indicates an active dining destination drawing visitors to the neighborhood, with indirect spillover potential for nearby retail",
+        "effect": "unknown",
+        "sourceIds": [
+          "s22"
+        ]
+      }
+    ],
+    "gap": {
+      "text": "Partially supported: Cited East Austin boutiques skew vintage, secondhand, paper and home goods, with no new-clothing boutique named, and uniqueness competition is high, so a distinct niche is needed.",
+      "sourceIds": [
+        "s12",
+        "s13",
+        "s11"
+      ]
+    },
+    "actions": [
+      {
+        "action": "Apply for a sign permit in the AB+C Portal if the shop will have any exterior signage (awning, projecting, wall, etc.).",
+        "because": "Austin requires a sign permit for outdoor signage, applied for via the AB+C Portal.",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "action": "Ask Austin Development Services directly about certificate of occupancy, zoning and building permits for your specific East Austin space, plus Texas sales tax permit and DBA registration.",
+        "because": "The provided sources do not confirm any of these requirements, so they cannot be assumed or skipped.",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "action": "Skip the mobile retail permit if you are a fixed storefront; get a retail food permit only if you will sell food or drinks.",
+        "because": "The mobile retail permit applies to moveable vehicles/trailers; food permit fees are tiered by annual food sales ($309 to $927, pending amendment).",
+        "sourceIds": [
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s10"
+        ]
+      },
+      {
+        "action": "Partially supported: Position the boutique around a clear niche, such as new-clothing or curated apparel, rather than overlapping vintage, paper or home goods.",
+        "because": "Named competitors (Take Heart, Paper + Craft Pantry, Charm School Vintage, BLK Vinyl) cluster in those categories, and a source says competition for uniqueness is high.",
+        "sourceIds": [
+          "s12",
+          "s13",
+          "s11"
+        ]
+      },
+      {
+        "action": "Partially supported: Plan strong local marketing and watch nearby development for foot-traffic upside, without counting on it yet.",
+        "because": "East Austin offers lower entry costs but needs marketing to establish a presence; the St. James church housing plan with ground-floor commercial space is at an early stage.",
+        "sourceIds": [
+          "s11",
+          "s43"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://howtostartanllc.com/business-license/texas-business-license",
+        "title": "Texas Business License: Who Needs One & How to Apply (2026)",
+        "host": "howtostartanllc.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "### 1. Form a Business Structure & Obtain an EIN\n\nWe recommend formalizing your business before acquiring a business license in order to avoid potentially having to repeat this process again later down the line.\n\nThis also gives other benefits depending on the business model, such as:\n\nHow to Start an LLC Tip Icon\n\nRecommended Business Structure\n\nWe generally recommend almost all small business owners to form an LLC. This offers personal liability protection, is extremely affordable, and offers a ton of flexibility when it comes to how it can be taxed and managed.\n\nYou can use a formation service for just $29 (excluding the $300 state fee). [...] \\While this table is meant to give you a general idea, it’s by no means exhaustive. For all your licensing needs, we suggest either going with a professional licensing service or consulting with a business attorney.\n\nRecommended Solution\n\nFiguring out your licensing needs can be complicated and time-consuming, taking focus away from running and growing your business. We recommend using an affordable service instead for just $500.\n\n## How to Get a Business License in Texas\n\nThe process of obtaining a business license in Texas will depend on the permit in question, but generally involves completing the following steps:\n\n### 1. Form a Business Structure & Obtain an EIN [...] Keep in mind that you’ll need a NAICS code in order to apply. For more information on this, you can have a look at our Texas Sales Tax guide.\n\nTip: Your business does not need to pay sales and use tax when purchasing goods for resale. Have a look at the Texas Comptroller’s Sales and Use Tax Resale Certificate for more information.\n\n##### Texas Professional Licenses\n\nIf you’re interested in a professional license, you’ll need to head over to the relevant state commission, as this is not handled on a local level. We’ve provided the licensing boards of a few of the most common professions below to get you started:\n\nFor more information on how to go about getting licensed, you can have a look at StateRequirement’s in-depth licensing guides.\n\n##### Industry-Specific State Licenses",
+        "id": "s1"
+      },
+      {
+        "url": "https://citydeskaustin.com/business-professional/how-to-get-business-license-austin-2026",
+        "title": "Austin Business License Requirements 2026: Permit Guide",
+        "host": "citydeskaustin.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "A Certificate of Occupancy from Austin’s Development Services Department is required for any business occupying a commercial space, and for any change of use in an existing space. Converting a former retail storefront into a food-service operation? You need a CO for the new use even if the previous tenant had one. This is where Austin’s permitting process most reliably surprises people — and where landlords who should know better sometimes give you a dangerously optimistic picture of what you’re walking into. [...] Short-term rentals require a separate city permit. Given Austin’s ongoing litigation history around STR ordinances, anyone investing in short-term rental property in 2026 should verify current ordinance status and permitting requirements directly with the city before acquisition. For a broader look at what Austin’s short-term rental permit requirements entail in 2026, the rules in effect today may not be the rules in effect when you open.\n\n## A Realistic Timeline From LLC to Open Door\n\nFor a standard retail boutique with no food or alcohol — the simplest common case — here’s what a realistic Austin permitting timeline looks like starting from scratch. [...] TABC permits vary by license type. Mixed beverage permits and wine-and-beer retailer permits issued on two-year cycles with mid-year issuance dates cluster in June and July. Check your specific renewal date at tabc.texas.gov. If your license expires June 30 and you haven’t filed for renewal, you have no legal authority to serve alcohol on July 1. No grace period, no administrative extension.",
+        "id": "s2"
+      },
+      {
+        "url": "https://businesslicenseguide.com/austin-tx-business-license-guide",
+        "title": "Austin, TX Business License Guide",
+        "host": "businesslicenseguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "| Temporary event food booth | Austin Public Health temporary food events | A temporary food service permit is required when food or drinks are offered to the public at an event in Austin. |\n| Non-food mobile retail or mobile services | Mobile Retail Establishments | Austin requires a permit for mobile retail establishments selling non-food goods or services from a movable vehicle or trailer that changes locations. |\n| Outdoor business sign | Austin sign permits | Austin requires a sign permit for many outdoor signs. Sign district, drawings, fees, and electrical sign steps may apply. |\n| Special event or festival | Austin Center for Events | ACE coordinates special event permitting across city departments. | [...] For a deeper Texas state overview, use our Texas business license guide.\n\n## Austin city checks before you open\n\n### Check zoning before you sign a lease\n\nAustin zoning controls what uses are allowed on a property. The city’s zoning page explains that zoning rules guide what can be built and where. If your business will use a shop, warehouse, restaurant, clinic, studio, office, or yard, ask whether the use is allowed at the address before you sign a lease.\n\nA former retail shop may not be ready for a restaurant, and a warehouse may not be ready for customer visits.\n\n### Check change of use and certificate of occupancy [...] ### Example 3: Mobile boutique trailer\n\nA non-food mobile boutique may need Austin’s mobile retail permit, sales tax permit, trailer registration, an itinerary, and private property or right-of-way checks.\n\n### Example 4: Food trailer\n\nA new food trailer must get the correct Texas DSHS mobile food license and pass its prelicensing inspection before operating. It may also need a commissary or central preparation facility step, restroom agreement, Austin Fire inspection, sales tax permit, and approval for the location. A statewide food license does not give permission to park or operate anywhere you choose.\n\n## Common mistakes to avoid",
+        "id": "s3"
+      },
+      {
+        "url": "https://business-license-requirements-finde.vercel.app/states/texas",
+        "title": "Texas Business License Requirements | Business License Requirements Finder",
+        "host": "business-license-requirements-finde.vercel.app",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "Register for sales tax and resale documentation\n\nRetail sellers usually need a sales tax permit, resale certificate workflow, and filing calendar before opening or buying inventory tax-free. Official routing hint: state revenue department, sales tax permit portal.\n\n Usually required\n\nState tax registration\n\n## Renewals and ongoing filings\n\n1 item\n\nCreate a renewal calendar after registrations are approved\n\nBusiness entities, sales tax permits, local licenses, professional credentials, and industry permits can each renew on separate schedules. Record filing frequency and expiration dates from each official portal.\n\n May be required\n\nRenewal or annual report source [...] Complete local opening approvals before operating\n\nA storefront may need a local business license, zoning approval, certificate of occupancy, sign permit, fire inspection, and sometimes police or resale-specific registration. Official routing hint: city business license office, planning department, building department, fire marshal.\n\n Verify locally\n\nLocal license routing\n\n## Tax accounts\n\n2 items\n\nRegister for state tax accounts when selling taxable goods or hiring workers\n\nSales tax, employer withholding, unemployment, and industry tax accounts depend on activity, products, employees, and nexus.\n\n Usually required\n\nState tax registrationState employer registration\n\nRegister for sales tax and resale documentation [...] Restaurants, food trucks, caterers, packaged food makers, and shared-kitchen operators.Texas Home bakery\n\nCottage-food, home bakery, farmers market, and direct-to-consumer baked goods operations.Texas Salon or beauty\n\nHair, barbering, nails, esthetics, cosmetology, lash, brow, and booth-rental services.\n\nFAQs\n\n## Texas license questions\n\nUse these answers as routing guidance, then verify with the official sources above.\n\n### Does Texas have one statewide business license?\n\nUsually, no single answer covers every business. Texas entity filings, tax accounts, professional boards, and city or county licenses can each apply depending on structure, location, employees, and activity.\n\n### Where should I verify local licenses in Texas?",
+        "id": "s4"
+      },
+      {
+        "url": "https://www.austintexas.gov/development-services/small-business-permitting",
+        "title": "Small Business Permitting | Austin Development Services | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "# Small Business Permitting\n## Permit Types\n### Most common permit types\nEmail completed application toUST@austintexas.gov\n\nMobile Retail (Non-Food) Permit\n\nNameDescriptionHow to ApplyMobile Retail (Non-Food)Required for mobile retail establishments which sell non-food items and services to customers from a moveable vehicle or trailer that routinely changes locations.AB+C Portal\n\nSign Permit\n\nNameDescriptionHow to ApplySign (Awning, Freestanding, Projecting, Roof, Wall)Required for outdoor signage.AB+C Portal\n\nSite Plan Permit",
+        "id": "s5"
+      },
+      {
+        "url": "https://www.austintexas.gov/ne-np/development-services/mobile-retail-establishments",
+        "title": "Mobile Retail Establishments | Austin Development Services | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "Complete a Mobile Retail Vendor Permit Application (PDF). Submit online in the AB + C Portal. If you do not have an AB+C Portal account, please register for an AB+C account as a first-time user. If you need help, please call Austin 3-1-1 or refer to the AB+C Manual.  \n\nAB + C Portal\n\nAfter your permit application is approved, you must keep the Mobile Retail Vendor Log and the Restroom Agreement documents inside the mobile retail establishment.\n\nOnce a mobile retail establishment is in operation, Code Compliance handles code violations. Code Compliance may revoke an approved application if an operator commits repeated violations and endangers public health, safety, and welfare.\n\n## Appointments [...] Home\n\nAustin Development Services\n\nAustin Skyline and lake\n\n# Mobile Retail Establishments\n\nThe City of Austin requires a permit for mobile retail establishments that sell non-food items and services to customers from a movable vehicle or trailer that routinely changes locations. This is not limited to selling items from the vehicle or trailer, but also includes the selling of services (including personal services). Austin Development Services reviews and approves these permit applications. For mobile food vendors, please visit the mobile food vendors webpage.\n\nSection 25-2-818 of the City of Austin Land Development Code governs mobile retail establishments. Regulations about Mobile Retail Establishments can be viewed online in the Land Development Code Library.\n\n## How to Apply [...] ## Appointments\n\nAppointments are available with the Land Use Assistance (LUAssist) team to ask general questions about permits for mobile retail establishments that sell non-food items and services to customers from a movable vehicle or trailer that routinely changes locations.",
+        "id": "s6"
+      },
+      {
+        "url": "https://austintexas.gov/health/environmental-health-services-retail-program-changes",
+        "title": "Environmental Health Services Retail Program Changes | Austin Public Health | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "Please note the following:\n\n\\Also note: We are temporarily suspending the collection of renewal fees for all fixed food establishments pending current council activities and intent to amend them. For this reason, no fees will be assessed for renewal retail food permits from Wednesday, October 1st, 2025, until further notice.\n\nDuring this deferment:\n\n### Retail Food Permits\n\n| Category (based on Gross Annual Volume of Food Sales) | Fee |\n --- |\n| $0-49,999 | $309 |\n| $50,000 - $149,999 | $618 |\n| $150,000 + | $927 |\n\n(Fees above are pending amendment)\n\n| Category | Fee |\n --- |\n| Permit Late Fee | $120 |\n| Food Establishment Re-Inspections | $134 |\n\n### Temporary (Special Event) Food Permits [...] ### Temporary (Special Event) Food Permits\n\n| Category | Fee |\n --- |\n| 1-14 days per booth (single event) | $62 |\n| Temporary Event Late Permit Application Fee Per Booth | $120 |\n\n### Mobile Vending Units\n\n| Category | Fee |\n --- |\n| Mobile Food Vendor Restricted/Unrestricted Permit | $309 |\n| Mobile Food Vendor On-site Inspection Fee | $740 |\n| Mobile Food Establishment Re-Inspections | $134 |\n| Mobile Food Vendor On-site Re-inspections | $230 |\n\n| Fire Fees | Fee |\n --- |\n| Mobile Food Vendor AFD Fire Inspection \\Failed inspections will require another inspection fee | $222 |\n| Mobile Food Vendor AFD Fire On-site Inspection Fee | $592 |\n| Mobile Food Vendor AFD Fire On-site Subsequent Inspection Fee \\Assessed at a minimum of two hours ($148 per hour) | $296 | [...] Home\n\nAustin Public Health\n\nAustin Public Health content updates may be delayed due to reduced staff access to the website.\n\nBanner with two women smiling working at an Austin Public Health event\n\n# Environmental Health Services Retail Program Changes\n\n## Notice: New Fees and Permitting Changes\n\n### Permit Fee Changes\n\nNotification of upcoming changes to food permit fees with Austin Public Health (APH), Environmental Health Services (EHS). On August 14, 2025, Austin City Council approved new fees for mobile vending, temporary food permits, \\retail food permits, and mobile fire fees. All other fees will remain the same and can be found here.\n\nPlease review the updated list of fees below. All new fees will take effect on October 1, 2025.\n\nPlease note the following:",
+        "id": "s7"
+      },
+      {
+        "url": "https://www.austintexas.gov/page/environmental-health-services-retail-program-changes",
+        "title": "Environmental Health Services Retail Program Changes | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "# Environmental Health Services Retail Program Changes\n## Notice: New Fees and Permitting Changes\n#### Permit Fee Changes\n\nNotification of upcoming changes to food permit fees with Austin Public Health (APH), Environmental Health Services (EHS). On August 14, 2025, Austin City Council approved new fees for mobile vending, temporary food permits, \\retail food permits, and mobile fire fees. All other fees will remain the same and can be found here. [...] \nRetail Food Permits\n| Category (based on Gross Annual Volume of Food Sales) | Fee |\n| --- | --- |\n| $0-49,999 | $309 |\n| $50,000 - $149,999 | $618 |\n| $150,000 + | $927 | [...] \nTemporary (Special Event) Food Permits\n| Category | Fee |\n| --- | --- |\n| 1-14 days per booth (single event) | $62 |\n| Temporary Event Late Permit Application Fee Per Booth | $120 |",
+        "id": "s8"
+      },
+      {
+        "url": "https://www.austintexas.gov/sites/default/files/files/Development_Services/Fees_Other-Permits-and-Fees.pdf",
+        "title": "https://www.austintexas.gov/sites/default/files/files/Development_Services/Fees_Other-Permits-and-Fees.pdf",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "ft. and above $308.31 $308.31 Historic District $197.14 $197.14 $197.14 Multistory and non-perscriptive $616.62 $616.62 Billboard Relocation $371.70 $371.70 $371.70 Special Events Inspections City Outdoor Advertising (Sign) License base fee $56.44 $56.44 New/Annual Renewal $99.48 $99.48 $99.48 5,001 sq. ft. and above $56.44 $56.44 Temporary Use Permit $124.20 $124.20 per additional sq. ft. over 5,000 sq. ft.\n$0.0061 Private Parking Patio Permit (Annual) $144.00 $382.00 $526.00 Mobile Retail [...] Permit $81.90 $81.90 Alcoholic Beverage Waiver Fee $587.18 $195.73 $782.91 $5,304.60 $6,087.51 Site Plan ExemptionS $1,244.99 $1,244.99 $125.00 $200.00 $1,569.99 Fire Tap Plan Review $125.00 $125.00 Development Compliance Letter $481.62 $481.62 $481.62 ACH returns $30.00 $30.00 $30.00 Escrow Accounts (Establishment of Escrow Account) $75.00 $75.00 $75.00 Escrow Accounts monthly admin fee $15.00 $15.00 $15.00 Sound Permits Non-Peak Hour Concrete Installation $186.30 $186.30 Outdoor",
+        "id": "s9"
+      },
+      {
+        "url": "https://www.austintexas.gov/health/permit-fee-schedule",
+        "title": "Permit Fee Schedule | Austin Public Health | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.362Z",
+        "text": "# Permit Fee Schedule\n## Food Protection Fees\n### Food Enterprise Operating Permit Fees\nFood Service, Retail Food, Food Processing Plant or Warehouse\n| Risk & Gross Annual Volume of Sales | Permitting Fee |\n|---|---|\n| Risk 1A / $150,000 or more | $541 |\n| Risk 1B / $50,000 - $149,999 | $515 |\n| Risk 1C / $49,999 or less | $309 |\n| Risk 2A / $150,000 or more | $879 |\n| Risk 2B / $50,000 - $149,999 | $618 |\n| Risk 2C / $49,999 or less | $309 |\n| Risk 3A / $150,000 or more | $927 |\n| Risk 3B / $50,000 - $149,999 | $618 |\n| Risk 3C / $49,999 or less | $309 | [...] \n| Low Risk / Small (1-25 Employees) – 1C | $250 |\n| Low Risk / Medium (26-50 Employees) – 1B | $275 |\n| Low Risk / Large (&gt;50 Employees) – 1A | $300 |\n| Medium Risk / Small – 2C | $275 |\n| Medium Risk / Medium – 2B | $300 |\n| Medium Risk / Large – 2A | $300 |\n| High Risk / Small – 3C | $275 |\n| High Risk / Medium – 3B | $300 |\n| High Risk / Large – 3A | $300 | [...] \n### Temporary Food Events Fees\nCity of Austin and Inter-Local Fees\n| Permit Fee Type | Permitting Fee |\n|---|---|\n| 1-14 days per booth | $62 |\n| Late Permit Application Fee per Booth | $120 |",
+        "id": "s10"
+      },
+      {
+        "url": "https://www.bizben.com/blog/best-areas-in-austin-for-retail-business-growth",
+        "title": "Best Areas in Austin for Retail Business Growth",
+        "host": "bizben.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Best Areas in Austin for Retail Business Growth\n## What Defines a Great Area for Retail in Austin?\nBut demographics matter too: areas with higher-income households like Northwest Austin or The Domain are ideal for premium and luxury retail. Accessibility plays another role; if customers struggle with parking or transit, sales can be directly impacted. Finally, rental rates and vacancy trends often reveal whether an area is saturated or ripe for expansion. Emerging neighborhoods like Manor or East Austin offer lower entry costs but require strong marketing efforts to establish a presence. [...] \n## Top Retail Areas in Austin\n### Mueller & East Austin\nThe planned Mueller community offers one of Austin’s most predictable growth stories. With a mix of housing, offices, and retail, this area is appealing for small and mid-sized retailers looking to establish a long-term presence. East Austin, meanwhile, has built a reputation for its creativity—artisan shops, local boutiques, and food retailers thrive here. Both areas offer relatively lower rents and flexible opportunities compared to premium districts, but competition for uniqueness is high. [...] \n## How to Decide the Best Area for Your Retail Business\nChoosing the right area in Austin requires more than just checking rent prices. Match your product and price point with customer demographics; luxury brands thrive in The Domain, while creative shops find their place in East Austin. Consider your budget, not just for rent but also for marketing and staffing. Visit potential sites during weekdays, weekends, and evenings to observe real customer flow. Lastly, think about long-term growth potential; emerging districts may yield higher returns as A",
+        "id": "s11"
+      },
+      {
+        "url": "https://www.austintexas.org/austin-insider-blog/blog/post/austin-shopping-guide",
+        "title": "Austin, TX Shopping Guide | Boutiques, Malls & Local Finds",
+        "host": "austintexas.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Where to Go Shopping in Austin\n## Shopping Districts\n### East Austin\nFrom eclectic vintage shops and cozy independent bookstores and specialty home goods, East Austin has a wealth of local boutiques for you to spend all day exploring. Peruse a carefully curated selection of sustainable home goods, accessories and gifts at Take Heart. Stationary lovers will want to check out The Paper + Craft Pantry for cute paper goods and home wares. Shop secondhand at Charm School Vintage for unique clothing and BLK Vinyl for pre-loved vinyl records. [...] Get cozy in an armchair with your next great read and a glass of wine at Vintage Bookstore & Wine Bar.\n\nImage of two women walking down the sidewalk in from of Faherty at Domain NORTHSIDE.  \nCourtesy of Domain NORTHSIDE.\n\nImage of two women walking down the sidewalk in from of Faherty at Domain NORTHSIDE.",
+        "id": "s12"
+      },
+      {
+        "url": "https://www.austintexas.org/austin-insider-blog/post/austin-shopping-guide",
+        "title": "Where to Go Shopping in Austin | Visit Austin, TX",
+        "host": "austintexas.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Where to Go Shopping in Austin\n## East Austin\nFrom eclectic vintage shops and cozy independent bookstores and specialty home goods, East Austin has a wealth of local boutiques for you to shop 'til you drop. Peruse a carefully curated selection of sustainable home goods, accessories and gifts at Take Heart. Stationary lovers will want to check out The Paper + Craft Pantry for cute paper goods and home wares. Shop secondhand at Charm School Vintage for unique clothing and BLK Vinyl for pre-loved vinyl records.",
+        "id": "s13"
+      },
+      {
+        "url": "https://blog.aptamigo.com/austin-shopping-guide",
+        "title": "Austin Shopping Guide: Top Retail Destinations",
+        "host": "blog.aptamigo.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# The Best Austin Shopping Destinations\n## Downtown Austin Shopping\n- East Austin & North Loop – For those who love all things vintage and eclectic, venture just outside downtown. Austin’s North Loop neighborhood (centered on East North Loop Blvd.) is known for its “weird and wonderful” collection of vintage clothing shops and record stores (austintexas.org) – try Room Service Vintage or Blue Velvet for mid-century finds. Meanwhile, East Austin has blossomed with independent boutiques selling everything from handmade crafts (Take Heart) to sustainable home goods",
+        "id": "s14"
+      },
+      {
+        "url": "https://www.thestorefront.com/selections/small-retail-space-austin",
+        "title": "Small Retail Space for Rent in Austin | Storefront",
+        "host": "thestorefront.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Popular neighborhoods for small retail in Austin\nEast Austin has emerged as a hub for emerging artists and creative businesses. The neighborhood is known for street art, galleries, and experimental retail concepts. East Austin's lower commercial rents ($1,500 to $3,500 per month) and growing reputation make it attractive for art galleries, music-venue tie-ins, and underpriced pop-ups seeking emerging markets. [...] Rainey Street sits between Downtown and East Austin and is centered around live music venues and entertainment. This area attracts event-based retail and music-adjacent pop-ups. Average rent is $2,000 to $3,500 per month. [...] \n# Strategies for success in small retail Austin\nSmall retail in Austin rewards location intelligence and community connection. South Congress thrives on foot traffic; position your storefront for Instagram-worthiness and coordinate with adjacent venues for cross-promotion. East Austin's creative reputation attracts experimental shoppers; lean into artist collaborations and gallery-style presentation.",
+        "id": "s15"
+      },
+      {
+        "url": "https://www.loopnet.com/search/retail-space/east-austin-austin-tx/for-lease",
+        "title": "East Austin (Austin) Retail Spaces for Lease | LoopNet",
+        "host": "loopnet.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# 43 East Austin (Austin) Retail Spaces for Lease\n1,000 - 1,200 SF\n·\n2 Spaces\n\nRESOLUT RE\nRESOLUT RE\nRESOLUT RE\n\n1157 Chicon St, Austin, TX - Retail for Lease - Building Photo\n\nAustin, TX 78702\n\nRetail\n·\n$41.70 SF/YR\n\n1,150 SF\n·\n1 Space\n\nRESOLUT RE\nRESOLUT RE\nRESOLUT RE\n\n4700 Loyola Ln, Austin, TX - Retail for Lease - Building Photo\n\n4700 Loyola Ln, Austin, TX 78723\n\nRetail\n·\n$24.00 SF/YR\n\n1,265 - 2,500 SF\n·\n2 Spaces\n\nRESOLUT RE\nRESOLUT RE\nRESOLUT RE\n\n2213 Poquito St, Austin, TX - Retail for Lease - Primary Photo [...] 2213 Poquito St, Austin, TX 78722\n\nRetail\n·\n$40.00 SF/YR\n\n1,165 SF\n·\n1 Space\n\n5706 Manor Rd, Austin, TX - Retail for Lease - Primary Photo\n\nAustin, TX 78723\n\nRetail\n·\n$34.00 SF/YR\n\n760 - 8,277 SF\n·\n4 Spaces\n\nRESOLUT RE\nRESOLUT RE\nRESOLUT RE\n\n1138 Airport Blvd, Austin, TX - Retail for Lease - Primary Photo\n\nAustin, TX 78702\n\nRetail\n·\n$25.00 SF/YR\n\n3,900 SF\n·\n1 Space\n\nHarrison-Pearson Associates, Inc.\n\n4300 Airport Blvd, Austin, TX - Retail for Lease - Building Photo\n\nAustin, TX 78722 [...] 1138-1144 Airport Blvd, Austin, TX - Retail for Lease - Primary Photo\n\n1138-1144 Airport Blvd, Austin, TX 78702\n\nRetail\n·\n$24.00 - $44.00 SF/YR\n\n2,557 - 4,712 SF\n·\n2 Spaces\n\nMcAllister & Associates\n\n31 Navasota St, Austin, TX - Retail for Lease - Building Photo\n\n31 Navasota St, Austin, TX 78702\n\nRetail\n·\n$35.00 SF/YR\n\n1,684 SF\n·\n1 Space\n\nRESOLUT RE\nRESOLUT RE\nRESOLUT RE\n\n2331 E Cesar Chavez St, Austin, TX - Office/Retail for Lease - Primary Photo\n\nAustin, TX 78702\n\nOffice/Retail\n·\n$45.00 SF/YR",
+        "id": "s16"
+      },
+      {
+        "url": "https://www.colliers.com/en/properties/holly-commons-2400-east-cesar-chaves-st-austin-tx/usa-2400-east-cesar-chavez-street-austin-tx-78702/usa1040414",
+        "title": "Retail For Lease — 2400 East Cesar Chavez Street Austin, TX 78702 | United States | Colliers",
+        "host": "colliers.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# 2027 Global Investor Outlook\nHolly Commons | 2400 East Cesar Chaves St, Austin, TX\n\n2400 East Cesar Chavez Street Austin, TX 78702\n\nYour request has been sent.\n\nSomeone will contact you shortly.\n\n$35 - $37 / SF USD\n\nPrime Office and Retail Space in Vibrant East Austin\n\nWelcome to Holly Commons, a newly renovated commercial gem located at 2400 East Cesar Chavez Street in the heart of East Austin, Texas. This prime location offers a perfect blend of modern amenities and the unique charm that makes Austin so special. [...] Property Highlights:\n- 23,254 SF of Leasable Space: Ideal for both office and retail purposes, catering to a variety of businesses.\n- Renovated by Sanders Architecture: The same renowned firm behind East Austin favorites like Juniper and Uncle Nicky’s.\n- Creative Commercial Space: Designed with a distinctively creative appeal, perfect for innovative businesses. [...] \nExperience the Best of East Austin: Holly Commons is surrounded by a diverse collection of independent boutiques, vintage shops, bars, and restaurants, making it a coveted spot for locals and visitors alike. The Holly neighborhood is known for its walkable, tree-lined streets, vibrant cultural scene, and proximity to key Austin landmarks like Rainey Street, Downtown, and Lady Bird Lake.",
+        "id": "s17"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Shopping&find_loc=East+Austin%2C+Austin%2C+TX",
+        "title": "TOP 10 BEST Shopping near East Austin, Austin, TX - (2026 Guide)",
+        "host": "yelp.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "1. Take Heart 2. Charm School Vintage 3. Lovecraft 4. 2nd Street District 5. The Roommate Collective 6. The Little Gay Shop 7. Small World Goods 8. Kindred",
+        "id": "s18"
+      },
+      {
+        "url": "https://www.ubereats.com/store/east-austin-coffee/BH9UUyjURS-PWovCPICTLg",
+        "title": "Order East Austin Coffee - Menu & Prices - Austin Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# East Austin Coffee\n$9.00\n\n    Avocado, tomato, cucumber, spinach, alfalfa sprouts, cream cheese on a toasted everything bagel. Served with 100 percentage pant based.\n  + Chocolate Mini Donut (GF)\n$3.00\n\n    Served with 100 percentage pant based.\n\n    Gluten Free\n* ### Espresso Specialty\n  + Mocha\n$4.75\n\n    Rich and decadent coffee drink with a chocolatey twist.\n  + Nitro Cold Brew\n$4.50\n\n    Rich and smooth cold brew coffee infused with nitrogen.\n  + Cafe Latte [...] \n$4.00\n\n    Rich and velvety espresso drink made with steamed milk.\n  + Matcha\n$4.75\n\n    Creamy matcha latte made with finely ground green tea and steamed milk.\n  + Golden Milk\n$4.75\n\n    Warm and comforting drink with a hint of spice.\n  + Espresso\n$3.00\n\n    Rich and bold coffee shot.\n  + Cappuccino\n$4.00\n\n    Rich and smooth espresso drink with a layer of frothed milk.\n  + Americano\n$4.00\n\n    Rich espresso diluted with hot water for a smooth, robust cup.\n  + Macchiato [...] \n$3.75\n\n    Rich and bold espresso shot topped with a dollop of frothed milk.\n  + Drip\n$2.50\n\n    Classic hot drip coffee.\n  + Caramel\n$4.50\n\n    Rich, sweet, and velvety smooth.\n  + Chai\n$4.50\n\n    Spiced black tea, perfect for a warm pick-me-up.\n  + Vanilla\n$4.50\n\n    Rich and aromatic espresso infused with vanilla.\n  + [Lavender\n$4.50\n\n    Rich and aromatic espresso infused with lavender.](/store/east-austin-coffee/BH9UUyjURS-PWovCPICTLg?m",
+        "id": "s19"
+      },
+      {
+        "url": "https://theaustinnewsletter.com/resources/austin-restaurants",
+        "title": "The Austin restaurant directory — The Austin Newsletter",
+        "host": "theaustinnewsletter.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# 2,627 Austin restaurants, ranked into one list.\n## A sample of the full list\nSeaholm District · $30-90\n  \n  Our take on ATX Cocina →\n- Casa Garcia’s Mexican Restaurant & Cantina\nTowne Square Center\n- El Alma\nBouldin Creek · $$\n- Granny’s Tacos\nEast Austin · $10-20\n  \n  Our take on Granny’s Tacos →\n- Juan in a Million\nEast Austin · $10-20\n  \n  Our take on Juan in a Million →\n- Mama Betty’s Tex-Mex\nAvery Ranch-Lakeline · $20-30\n- Polvos South\nBouldin Creek · $10-30\n- Rosita’s Al Pastor\nRiverside · $10-20\n  \n  Our take on Rosita’s Al Pastor →\n- Tacodeli [...] \nZilker · $20-30\n  \n  Our take on Juliet Italian Kitchen →\n- Mandola’s Italian Kitchen\nSeveral locations · $10-20\n- Patrizi’s\nEast Austin · $20-30\n  \n  Our take on Patrizi’s →\n- Reale’s Italian Cafe\nAnderson Mill\n- Red Ash\nDowntown Austin · $50-100\n  \n  Our take on Red Ash →\n\nRead our Italian guide →\n\nJapanese & Sushi+\n- Kemuri Tatsu-Ya\nEast Austin · $30-80\n- Komé: Sushi Kitchen\nNorth Loop · $20-30\n  \n  Our take on Komé: Sushi Kitchen →\n- Lucky Robot Restaurant\nSouth River City · $$ [...] East Austin · $20-30\n  \n  Our take on Sour Duck Market →\n- The Little Darlin’\nSouth Austin\n  \n  Our take on The Little Darlin’ →\n- Vic and Al’s\nEast Austin · $20-30\n  \n  Our take on Vic and Al’s →\n\nRead our Austin restaurant guide →\n\nSteakhouse+\n- Bartlett’s\nNorth Shoal Creek · $20-70\n- CARVE American Grille\nOak Hill · $50-100\n- Casa do Brasil\nNorth Burnet-Gateway · $40-100\n- Dean’s Italian Steakhouse\nDowntown Austin · $100+\n  \n  Our take on Dean’s Italian Steakhouse →",
+        "id": "s20"
+      },
+      {
+        "url": "https://2for20deals.com/austin",
+        "title": "Best Meal Deals for Two in Austin Under $20 (2026) | 2for20deals.com",
+        "host": "2for20deals.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# 🤠 Local Austin Meal Deals\n## Pueblo Viejo\nAn East Austin taqueria (brick-and-mortar plus a trailer at Cosmic Coffee) — street tacos have climbed to $5.75, so the everyday build is breakfast tacos at $4.99: two each is $19.96 with no room for a drink. The real move is Taco Tuesday — $1.99 al pastor at all locations, straight off their own specials page — four each for $15.92.\n\n### Little Deli & Pizzeria\n\nJersey-Style Slices — from $3.85 [...] \n## Joe's Bakery & Coffee Shop\nAn East Austin institution run by the Avila family since 1962, now in the Michelin Guide — breakfast tacos with beans, eggs, bacon, and potato run about $2.75 each, plus a pork-chop taco and pan dulce. Two people eat a classic Austin breakfast for around $12. Closed Mondays.\n\n### Pupuseria Usuluteca\n\nPupusas — $2.49 — prices unconfirmed [...] \n## Juan in a Million\nEast Austin institution since 1980 — breakfast tacos now run $4.95 each, and the giant Don Juan taco ($9.75) is a meal in itself. Two Don Juans run $19.50 — a legendary Austin breakfast for two, still under $20.\n\n### Cuantos Tacos\n\nCDMX Mini Tacos — $2.75",
+        "id": "s21"
+      },
+      {
+        "url": "https://www.statesman.com/entertainment/dining/article/austin-restaurants-fall-menus-featuring-pumpkin-21127206.php",
+        "title": "Where to find the best fall menus in Austin right now",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Where to find fall flavors in Austin, from cozy soups to pumpkin lattes\n## Birdie's\nThe East Austin restaurant is offering a prix-fixe fall menu titled “Chapter 7: Autumn in Austin.” Priced at $79 per person, the menu is designed to be shared and served family style, with no à la carte options. The seasonal spread includes potato croquettes with cime di rapa and Parmesan fonduta; butternut squash soup with brown butter and pumpkin seeds; and sweet potatoes with roasted pears, apples and pecans in an apple cider vinaigrette.\n\nAdvertisement",
+        "id": "s22"
+      },
+      {
+        "url": "https://www.ubereats.com/store/lick-honest-ice-creams-east-austin/FBGBCwNpTqGCF1F-pjGU8w",
+        "title": "Order Lick Honest Ice Creams (East Austin) - Menu & Prices - Austin Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "Uber Eats Home\n\n# Lick Honest Ice Creams (East Austin)\n\n4.7 x (230+) • $11.99 Delivery Fee • Ice Cream & Frozen Yogurt • Desserts • $$\n\nx Delivery unavailable\n\n1905 Aldrich St Ste 150, Austin, TX 78723\n\n11:00 AM – 10:00 PM\n\nLick Honest Ice Creams (East Austin)\nLick Honest Ice Creams (East Austin)\n\n$11.99 Delivery Fee\n\nOther fees x\n\nto see delivery time\n\n# 4.7\n\n230+ Ratings\n\n\"The vegan options are so good.\"\n\n\"awesome service so fast\"\n\n\"Awesome\"\n\n### Pints\n\n### Half Pints\n\n### Merchandise\n\n4.7 [...] \n## Frequently asked questions\n### How do I order Lick Honest Ice Creams (East Austin) delivery online in Austin?\nThere are 2 ways to place an order on Uber Eats: on the app or online using the Uber Eats website. After you’ve looked over the Lick Honest Ice Creams (East Austin) menu, simply choose the items you’d like to order and add them to your cart. Next, you’ll be able to review, place, and track your order. [...] \n\n### Where can I find Lick Honest Ice Creams (East Austin) online menu prices?\nView upfront pricing information for the various items offered by Lick Honest Ice Creams (East Austin) here on this page.\n\n### How do I get free delivery on my Lick Honest Ice Creams (East Austin) order?\n\nTo save money on the delivery, consider getting an Uber One membership, if available in your area, as one of its perks is a $0 Delivery Fee on select orders.",
+        "id": "s23"
+      },
+      {
+        "url": "https://www.ubereats.com/store/the-kebab-shop-east-austin/qoKQYVwVTXKL3sQPuOs1wQ",
+        "title": "Order The Kebab Shop (East Austin) - Menu & Prices - Austin Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# 4.6\n1500+ Ratings\n\n4.6 x (1,500+) • $4.99 Delivery Fee • Mediterranean • Bowls • Wraps • ₴ • Info\n\nx Delivery unavailable\n\n1011 E 5th St, Austin, TX 78702\n\n\"Exceptional flavor! Lamb seasoned exceptionally well. Sauces, rice, salad, hummus all amazing! Some of the best I have had anywhere in the US.\"\n\n\"Delicious! GREENS BOWL With falafel, hummus, veggies & dill sauce! Hot sauce and citrus dressing on the side…amazing every time \"\n\n$4.99 Delivery Fee\n\nOther fees x\n\nEnter address [...] There are 2 ways to place an order on Uber Eats: on the app or online using the Uber Eats website. After you’ve looked over the The Kebab Shop (East Austin) menu, simply choose the items you’d like to order and add them to your cart. Next, you’ll be able to review, place, and track your order.\n\nView upfront pricing information for the various items offered by The Kebab Shop (East Austin) here on this page. [...] To save money on the delivery, consider getting an Uber One membership, if available in your area, as one of its perks is a $0 Delivery Fee on select orders.\n\nPayment is handled via your Uber Eats account.\n\nIf you’re in need of some suggestions for your The Kebab Shop (East Austin) order, check out the items showcased in “Picked for you” on this page.\n\nHere are some stores near The Kebab Shop (East Austin):",
+        "id": "s24"
+      },
+      {
+        "url": "https://www.traveltourister.com/articles/best-restaurants-in-austin",
+        "title": "50 Best Restaurants in Austin 2026: Complete Guide",
+        "host": "traveltourister.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "Published on : 16 Mar 2026\n| Category | Top Picks | Best Neighborhood | Cost Range (Per Person) |\n|---|---|---|---|\n| Central Texas BBQ | Franklin, La Barbecue, Micklethwait, Terry Black’s | East 11th St, South Congress, East Austin | $20–$45 |\n| Breakfast Tacos | Veracruz All Natural, Tacodeli, Juan in a Million | East Austin, South Austin, Mueller | $2–$12 |\n| Tex-Mex & Mexican | Matt’s El Rancho, Joe’s Bakery, Güero’s, Fonda San Miguel | South Austin, East Austin, Hyde Park | $15–$50 | [...] \n| Fine Dining | Uchi, Emmer & Rye, Lenoir, Odd Duck | South Lamar, East Austin, Bouldin Creek | $70–$180 |\n| East Austin Scene | Suerte, Qui, Fixe, Loro, 2nd Bar + Kitchen | East 6th St, Cesar Chavez, Manor Rd | $35–$100 |\n| Food Trailers & Casual | South Congress, South First, East Austin pods | South Congress, South First, East 6th | $5–$20 |",
+        "id": "s25"
+      },
+      {
+        "url": "https://austintexasthings.com/article/austin-restaurant-weeks-2026-guide",
+        "title": "Austin Restaurant Weeks 2026: What $50 Buys | ATX Things",
+        "host": "austintexasthings.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "# Austin Restaurant Weeks Starts Tomorrow: What $50 Buys at L'Oca d'Oro\n## The $25 and $75 versions, and where else to look\n| Restaurant | Neighborhood | Tier | What's notable |\n|---|---|---|---|\n| L'Oca d'Oro | Mueller | $50 dinner | Wagyu meatballs, bucatini Nerano |\n| Old Thousand | East Austin (E 11th St) | $50 dinner | Kung Pao Brussels, smoked lo mein |\n| Austin Daily Press | Upper Boggy Creek | $25, all day | Truffle hushpuppies, agua fresca | [...] \n| Uchiba | Central Austin | Menu on ARW site | Sushi-forward |\n| Bambino | East Austin | Menu on ARW site | Italian |\n| Carpenters Hall | East 6th | Menu on ARW site | Cocktails + New American |\n| BOA Steakhouse | Downtown | Participating | 50% of dessert sales to food bank |",
+        "id": "s26"
+      },
+      {
+        "url": "https://www.heartofaustin.com/blog/east-austins-fall-openings-moved-into-bungalows-and-back-rooms",
+        "title": "New Restaurants in East Austin: Fall 2026 Openings | Heart of Austin Homes",
+        "host": "heartofaustin.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Thu, 15 Oct 2026 00:00:00 GMT",
+        "text": "# 78704 News: South Austin Neighborhood Notes, November 2026\nFive places opened, or were set to open, east of I-35 in 78702 between Aug. 29 and Sept. 25, 2026. Two of them have published seat counts, and those counts are 22 and 14. A third is a coffee shop in a 520-square-foot bungalow. A fourth is a fried chicken counter in a restored 1920s house. This fall, East Austin's new places are opening in rooms you could fit inside a single house, and two of them are inside one. [...] The sources don't agree on El Tigre's street number. Hoodline lists 2909 E. 12th St., and The Infatuation's October roundup lists 2905. Either way, it's on East 12th, and you're looking for a bungalow, not a storefront. [...] The hours set it apart. Ben & Lynn's is listed as open 11:30 a.m. to midnight Sunday through Thursday and until 2 a.m. Friday and Saturday. The restaurant is named for Weissman's parents. The menu traces back to his South Texas-born mother's Sunday fried chicken. The Infatuation's Oct. 6 roundup of new Austin openings lists it as operating.\n\nEl Tigre Coffee Roasters shows what it takes to get a small business into a small house.",
+        "id": "s27"
+      },
+      {
+        "url": "https://whatnow.com/austin/restaurants/the-well-to-expand-to-east-austin-with-new-restaurant",
+        "title": "The Well to Expand to East Austin With New Restaurant",
+        "host": "whatnow.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "The Well in Austin, with a new East 12th Street restaurant expected to open in early 2027. The new restaurant is under construction at 1720 E. 12th St.",
+        "id": "s28"
+      },
+      {
+        "url": "https://www.theinfatuation.com/austin/guides/austin-new-restaurant-openings",
+        "title": "Austin’s New Restaurant & Bar Openings - Austin - The Infatuation",
+        "host": "theinfatuation.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Fri, 21 Jan 2022 00:01:35 GMT",
+        "text": "# Big Slick\nBig Slick is a “boutique steakhouse” in East Austin from the team behind NADC Burger, Shokunin, Sushi by Scratch, and Frank & Margie's. It’s tiny, with just 22 seats in the dining room, and has a menu built around dry-aged steaks, ducks, and tuna. Reservations are tough to come across—snag one if you’re lucky enough to find it in the wild, or pop into the walk-in-only bar to find out how 45-day dry-aged duck breast tastes. [...] \n# Thoroughfare\nMueller\n\nAustin might not have Erewhon—LA’s own ritzy grocery-store chain—but we do have Thoroughfare, a fancy (but not nearly as overpriced) grocery store that just opened its doors in Mueller. In addition to a curated selection of grocery items, Thoroughfare also has a bakery, deli, and café.\n\n## Diablo Hot Chicken\n\n2505 Webberville Rd, Austin, TX 78702\n\n$$$$\n\nFried Chicken\n\nEast Austin\n\nPerfect For:LunchCasual DinnersSitting Outside [...] \n# Iki Chicken Rice & Thai Food\nEast Austin\n\nIf the name sounds familiar, that’s probably because Poeta was one of our favorite new restaurants of 2025 before announcing they were closing their East Austin tasting menu restaurant in November. Now, they’re back in a new location (at the East Austin Hotel) with an a la carte menu. We can only hope the fresh space brings us more of the same great pasta.\n\nPoeta image\n\nphoto credit: Nicolai McCrary\n\n7.3\n\nRESERVE A TABLE WITH\n\nOpenTable Logo\n\n---",
+        "id": "s29"
+      },
+      {
+        "url": "https://www.austintexas.org/austin-insider-blog/blog/post/new-notable-in-austin",
+        "title": "What's New in Austin 2026 | Restaurants & Things to Do",
+        "host": "austintexas.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Tue, 02 Dec 2025 17:00:00 GMT",
+        "text": "# New & Notable in Austin\n## Arts & Attractions\nEast Austin’s historic Govalle neighborhood has been officially designated a Cultural District, spotlighting its vibrant mix of artists, makers and cultural institutions like The Museum of Human Achievement, the Canopy creative community space and the 979 Springdale business hub. Public art, special events and community-driven growth honor the area’s deep roots, diverse community and dynamic programs. [...] \n## Restaurants & Cafes\nInspired by old-school bait shops, Handsome Dan’s is a hybrid brewery-sandwich shop with a playful nod to the ’50s diner era. Come to the former warehouse in East Austin for the retro appeal, but stay for the fresh-made sammies and quality brewed-on-site beers on tap. Grab a barstool inside or post up on the patio.\n\nA man holding a plate of food and a cocktail at Siti.Siti. Credit to Mackenzie Smith.\n\nA man holding a plate of food and a cocktail at Siti. [...] Chef Laila Bazahm’s Siti is a Southeast Asia-inspired stunner in East Austin that highlights the influences of Singapore, Malaysia, Indonesia, Thailand and the Philippines. Beautifully plated dishes like satays, spicy sambal striped bass and 44 Farms’ beef cheeks complement the chic dining room. Siti will excite fans of Bazahm’s inventive approach to global cuisine (she’s also known for her Spanish restaurant El Raval in Austin).",
+        "id": "s30"
+      },
+      {
+        "url": "https://www.facebook.com/ComingSoonTexas/posts/austin-buddies-market-planning-118-million-ground-up-convenience-store-on-east-u/122282711630467505",
+        "title": "BUDDIE'S MARKET PLANNING $1.18 MILLION GROUND-UP ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "Construction on the new retail spot is scheduled to begin next spring on April 12, 2027, with an estimated 16-month construction timeline targeting completion",
+        "id": "s31"
+      },
+      {
+        "url": "https://communityimpact.com/round-rock/dining/new-restaurants-and-retail-check-out-these-21-round-rock-business-updates",
+        "title": "New restaurants and retail open in Round Rock | Round Rock | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Fri, 27 Nov 2026 16:00:00 GMT",
+        "text": "Read updates about new restaurants, milestone anniversaries and upcoming openings in Round Rock. [...] \n# Now open\nThe chain restaurant serves specialty hamburgers, chicken sandwiches, salads, french fries, onion rings and kids’ meals. This is the company’s fifth Round Rock location.\n- Opened Nov. 16\n- 1901 E. Palm Valley Blvd., Round Rock\n- www.whataburger.com\n<!--THE END-->\n1. ETS Performance [...] \nThe facility provides speed training, strength programs and athletic development for youth, collegiate and professional athletes. The company was founded in 2010 by Ryan and Heidi Englebert, and has expanded to more than 50 locations across the country.",
+        "id": "s32"
+      },
+      {
+        "url": "https://www.facebook.com/AustinCityParks/posts/free-east-austin-community-event-celebrating-the-holidays-with-food-games-craft-/1625041609664125",
+        "title": "Austin Parks and Recreation Department on Facebook: \"Free east Austin community event celebrating the holidays with food, games, craft activities and tak…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Tue, 08 Dec 2026 15:49:05 GMT",
+        "text": "# Austin Parks and Recreation Department on Facebook: \"Free east Austin community event celebrating the holidays with food, games, craft activities and tak…\"\n\nFree east Austin community event celebrating the holidays with food, games, craft activities and take-home treats. Bring the whole family!\n      \nSaturday, December 19, 2026\n10:00 a.m.–12:00 p.m.\nOswaldo AB Cantu \"Pan Am\" Recreation Center\n2100 E. 3rd St. 78702\n512-978-2425\n\n[Image: A family sits with Santa near a Christmas tree] [...] \n- Author: Austin Parks and Recreation Department\n- Posted: 2026-12-08T15:49:05+00:00\n- Shared link: \n- Links: \n- Reactions: 8\n- Comment count: 0\n- Shares: 4\n- Privacy: Public",
+        "id": "s33"
+      },
+      {
+        "url": "https://www.thelinehotel.com/austin/event/the-line-austin-x-fft-east-austin-studio-tour",
+        "title": "East Austin Studio Tour November 15, 2026 | The LINE Austin",
+        "host": "thelinehotel.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sun, 15 Nov 2026 00:00:00 GMT",
+        "text": "Loading Events\n\n# The LINE Austin x FFT: East Austin Studio Tour\n\nNovember 15 | 11:00 am - 1:00 pm\n\nThe LINE Austin opens its doors for a guided exploration of its dynamic art collection in celebration of Austin Studio Tour. [...] Join us for a 30-minute walking tour through the LINE Austin, highlighting both national and local works by artists like Shepard Fairey, Manik Raj Nakra, and more. After the tour, stick around for an optional mix and mingle at Cantero, the LINE Austin’s crafted sotol cocktail bar.\n\nThis tour is part of EMERGE, Future Front Texas’ annual partnership with the LINE Austin that has generated over $75,000 in support for independent women and LGBTQ+ artists since 2017. [...] Please Note  \nThis event is free and open to the public. Space is limited to 20 guests per session and RSVP is required to attend. Future Front members may provide their name at the door for entry. Each session runs 30 minutes.\n\nFree/Per Person",
+        "id": "s34"
+      },
+      {
+        "url": "https://www.austinites101.com/blog/post/where-to-host-holiday-parties-austin-event-venues",
+        "title": "30+ Places to Host Holiday Parties in Austin | Austinites101",
+        "host": "austinites101.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sun, 15 Nov 2026 00:00:00 GMT",
+        "text": "# 30+ Places to Host Holiday Parties in Austin\n## Banquet Halls\n### Canopy Austin\nSpace: Industrial-chic event space in East Austin\n\nLocated in East Austin’s art district, Canopy Projects is a repurposed warehouse with high ceilings, large windows, and polished concrete floors that create a sleek industrial vibe. The space includes an outdoor atrium and breezeway, perfect for bars, music, and vendors. Bring your own catering and drinks, and enjoy ADA-compliant amenities and free parking, ideal for holiday parties, corporate events, and more! [...] \n## Bars\n### Sign Bar\nSign Bar in East Austin combines vintage flair with modern design, featuring classic bar and restaurant signs from the city’s past. Perfect for private events, it offers a unique and memorable setting for corporate gatherings, birthday celebrations, or special occasions, blending Austin’s history with a contemporary vibe.\n\nMax Capacity: 600\n\nEast Austin | Directions\n\n### In Plain Sight\n\nSpace: Intimate Downtown bar for private gatherings [...] \n## Restaurants\n### Chalmers\nChalmers combines old Austin charm with modern comfort, offering spaces for groups of 50 to 1,000. With a covered front patio, indoor stage, and expansive backyard featuring a bar, stage, and fire pits, it’s perfect for any event. Enjoy Southwestern-inspired dishes and optional live music coordination for a memorable celebration.\n\nMax Capacity: 1,000\n\nEast Austin | Directions\n\n### SLAB BBQ & BEER\n\nSpace: BBQ bliss with indoor & outdoor charm",
+        "id": "s35"
+      },
+      {
+        "url": "https://www.austintexas.org/things-to-do/music",
+        "title": "Live Music, Concerts & Festivals in Austin | Venue Guide",
+        "host": "austintexas.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sat, 21 Nov 2026 03:00:00 GMT",
+        "text": "# Live Music in Austin\n## Concerts & Events\n### Mozart's Festival of Lights\n- Mozart's Coffee Roasters\n- Nov 28, 2026 - Jan 3, 2027\nMozart's Festival of Lights Peggy Stern Quartet Sue Foley // Holiday Show TMM Presents: Mike and Ian's Sidehustle Dumpstaphunk’s 5th Annual Phunksgiving w/ Uncle Roy & Spice Outlander in Concert The Peterson Brothers Live: Post-Thanksgiving Bash at The Continental Club Soulfiya, Kroywen, Sgt Remo, Krucial Rootz - Dancehall & Reggae [...] \n### Karaoke Sundays at Augustine\n- Augustine Bar\n- Nov 29, 2026 - Jan 3, 2027\nKaraoke Sundays at Augustine Project Pat w/ Hashi, Senjoo, Yoso & Derdy\n### Red Light Lit Austin\n- Something Cool Studios\nRed Light Lit Austin\n### Scarred Lips on 6th Street\n- Friends Bar\n- Nov 29, 2026 - Mar 7, 2027\nScarred Lips on 6th Street Leslie Odom, Jr. - The Christmas Tour w/ The Austin Symphony Orchestra Texas Poets Meet Texas Jazz\n### Jac With No K Live\n- Friends Bar\n- Nov 30, 2026 - Feb 1, 2027 [...] \n### Matt Hartman Tuesdays\n- The Watershed ATX\n- Dec 1, 2026 - Jan 1, 2027\nMatt Hartman Tuesdays Pretty Sick\n### Buena Vista Social Club\n- Bass Concert Hall at the University of Texas at Austin\n- Dec 1, 2026 - Dec 6, 2026\nBuena Vista Social Club The Strictly Hardly Marty Party\n### Tom Breton Live\n- Friends Bar\n- Dec 1, 2026 - Apr 6, 2027",
+        "id": "s36"
+      },
+      {
+        "url": "https://do512.com/events/today",
+        "title": "What to do in Austin Today",
+        "host": "do512.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "text": "Check out what to do today in Austin with Do512. Live Music Workshops + Classes. Dec 23 62nd Annual Trail of Lights, Powered b... Zilker Park 8:00PM. Up East End",
+        "id": "s37"
+      },
+      {
+        "url": "https://www.facebook.com/ChurchillSO/posts/highway-closure-both-travel-lanes-on-austin-highway-at-salt-wells-is-closed-to-a/1655036973322004",
+        "title": "Austin highway at Salt Wells closed to all traffic",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "Both travel lanes on Austin highway at Salt Wells is closed to all traffic until further notice. between 7:30PM-5:00AM due to ongoing road construction. Two-",
+        "id": "s38"
+      },
+      {
+        "url": "https://www.facebook.com/KTTCTV/posts/the-final-bridge-has-opened-in-the-i-90-construction-project-in-austinread-more-/1730266005728148",
+        "title": "The final bridge has opened in the I-90 construction project in Austin. Read ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "The eastbound Interstate 90 traffic lane and ramps reopened today, Dec. 21, in Austin as crews finished construction of a replacement bridge over the Cedar",
+        "id": "s39"
+      },
+      {
+        "url": "https://www.austintexas.gov/water/news/austin-water-announces-planned-maintenance-and-road-closure-longhorn-dam",
+        "title": "Austin Water Announces Planned Maintenance and Road Closure at Longhorn Dam | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Tue, 08 Dec 2026 21:00:00 GMT",
+        "text": "Photo collage containing images of Austin Water employees, construction workers, and water infrastructure including pipes and treatment facilities.\n\nDecember 8, 2026\n\n# Austin Water Announces Planned Maintenance and Road Closure at Longhorn Dam\n\nA view of the Longhorn Dam on Lady Bird Lake\n\nPleasant Valley Road to close Dec. 12-13 [...] AUSTIN — Austin Water will conduct planned maintenance at Longhorn Dam starting Saturday, Dec. 12, through Sunday, Dec. 13, requiring a full closure of Pleasant Valley Road, including all travel lanes and sidewalks at the dam.  \nDuring the maintenance period, crews will perform inspections and change the oil on the mechanisms that operate the flood gates. A crane will be positioned on Pleasant Valley Road to support the maintenance work. [...] Motorists, pedestrians and bicyclists should plan ahead and use alternate routes during the closure.Parks, Trails and Water Services Not Impacted\n- The planned work will not affect access to parks and trails or water levels at Lady Bird Lake.\n- Additionally, no impacts to drinking water or wastewater services for Austin Water customers are anticipated.\n- Lady Bird Lake is used for recreational purposes and is not a source of drinking water for Austin Water customers.",
+        "id": "s40"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgsnQ2nxnzV",
+        "title": "🏗️South Lamar is getting a major rebuild. Here's what Austin can ...",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "text": "The City of Austin has finalized plans to reconstruct South Lamar Boulevard between U.S. 290/Ben White Boulevard and Barton Springs Road. Lane closures,",
+        "id": "s41"
+      },
+      {
+        "url": "https://austinfreepress.org/routed-dozens",
+        "title": "Routed: Dozens of businesses brace for fallout from Project Connect disruptions | Austin Free Press",
+        "host": "austinfreepress.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Wed, 09 Dec 2026 16:00:57 GMT",
+        "text": "Getting your Trinity Audio player ready...\n\nFor some Austin businesses in Project Connect’s path, the biggest threat isn’t necessarily losing their property to light rail construction, but what happens if they can keep it.\n\nAlong South Congress Avenue, merchants are bracing for years of construction that could disrupt customer access, deliveries and parking without alleviating their monthly rent obligations. [...] Qadri said in an email to the Austin Free Press that his office has met several times with South Congress business leaders, often with Transit Partnership and city staff. “I’m committed to ensuring that businesses’ concerns are addressed by the project to the best of our ability, not only in the design process but in terms of construction phasing and mitigation. I’m ready to consider all meaningful ways to support businesses through construction.”\n\n‘Do I stay here?’ [...] “The last thing we need is for more drops in sales,” Calixto said. “Having to shut down that gas station would shut down our traffic footprint. We just don’t think that we would be able to make it to even the second year,” of construction.”\n\nIn a September meeting with Transit Partnership officials, JD’s representatives suggested a way to save its symbiotic supermarket-and-gas-station. Calixto said they had not received a response.",
+        "id": "s42"
+      },
+      {
+        "url": "https://www.statesman.com/business/real-estate/article/east-austin-church-housing-development-22568239.php",
+        "title": "East Austin church plans housing and affordable apartments",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Tue, 08 Dec 2026 20:00:00 GMT",
+        "text": "# East Austin church plans to convert unused land into affordable housing\nImage 1: City council member Natasha Harper-Madison stands during an in-car rally on Martin Luther King Jr. Day in the parking lot of St. James Missionary Baptist Church in Austin on Monday, Jan. 18, 2021. The church is a staple of East Austin and the proposed development would strengthen its place in the neighborhood, developers wrote in letters to the city. [...] St. James Missionary Baptist Church is planning a development that would bring a total of 85 apartments to two adjacent properties it owns, according to documents filed with the city of Austin. About half of the apartments would be reserved for lower-income residents. Plans also include ground-floor commercial spaces and outdoor gathering areas designed to serve the neighborhood.\n\nAdvertisement\n\nArticle continues below this ad\n\nGet Digital Access and Stay Informed With Trusted Local News. [...] The church has owned the properties since 2000 and 1995, respectively, according to Travis County deed records. St. James itself occupies half of the site at 3417 E. Martin Luther King Blvd., while the E. M. Franklin Avenue property is located across the street from the church.\n\nAustin-based developer BOZ Enterprises Unlimited is spearheading the development on behalf of the church, according to documents submitted to the city as part of its rezoning application.",
+        "id": "s43"
+      },
+      {
+        "url": "https://www.facebook.com/statesman/posts/the-proposed-st-james-development-would-include-43-income-restricted-apartments-/1635903491910665",
+        "title": "Austin American-Statesman on Facebook: \"The proposed St. James development would include 43 income-restricted apartments across two East Aus…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Tue, 08 Dec 2026 20:33:28 GMT",
+        "text": "# Austin American-Statesman on Facebook: \"The proposed St. James development would include 43 income-restricted apartments across two East Aus…\"\n\nThe proposed St. James development would include 43 income-restricted apartments across two East Austin properties. \n\n[Image: May be an image of car and text]\n- Author: Austin American-Statesman\n- Posted: 2026-12-08T20:33:28+00:00\n- Shared link: \n- Links: , \n- Reactions: 304\n- Comment count: 20\n- Shares: 32\n- Privacy: Public [...] \n# Comments\n- Russell Taylor: Excellent! Win-win: more much-needed affordable housing in a walkable & transit-rich environment, with no displacement.\n- Dianna Dean: New Day St.James has file for rezoning to develop more of the 26 acres. The community has respectfully sent emails to the agent for a meeting so we can learn more about the project. No response yet. With development in East Austin of that magnitude our voices need to be heard. [...] \n- DeeGee HardelyMe CK: ❤️\n- Bobbie Brown: 🙌praised god praying for you all it will come to pass\n- Dianna Dean: The agent has shared project information with Austin Moniter but not community why?\n- MLee Taylor: PTL\n- Bettina Bunton: Amazing!!!\n  - Khian Chissell-Martin: Dianna Dean who's the agent?",
+        "id": "s44"
+      },
+      {
+        "url": "https://www.austintexas.gov/housing/news/grand-re-opening-historic-affordable-housing-pathways-rosewood-courts",
+        "title": "Grand Re-opening for Historic Affordable Housing Pathways at Rosewood Courts | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sat, 14 Nov 2026 00:00:00 GMT",
+        "text": "# Grand Re-opening for Historic Affordable Housing Pathways at Rosewood Courts\nIn addition to new and rehabilitated homes, the redevelopment features dedicated park space, a visitor center and community areas designed to support education, resident engagement and shared public use, subject to final operational policies. The broader redevelopment also includes Prospect Heights, 12 affordable homeownership opportunities developed with Austin Habitat for Humanity, helping families establish lasting roots in East Austin. [...] “We are excited to welcome residents back to Pathways at Rosewood Courts. This redevelopment honors the history of the site while providing quality, affordable homes where families can put down roots and remain connected to the East Austin community,” says Deletta Dean, Director of Austin Housing. “Stable, affordable housing matters, especially in neighborhoods experiencing displacement. Our commitment is to make sure longtime residents can remain in the communities they call home. [...] Together, we’re preserving an important piece of Austin’s history while building a stronger future for this community.”\n\n##### Preserving and Reimagining Affordable Housing\n\nThe redevelopment of Pathways at Rosewood Courts preserves a historically significant affordable housing community while expanding long-term housing opportunities for current and future residents in East Austin.",
+        "id": "s45"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=p67XmueuFic",
+        "title": "Everything New and COMING SOON to Austin Texas In 2027, and BEYOND!",
+        "host": "youtube.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "text": "# Everything New and COMING SOON to Austin Texas In 2027, and BEYOND!\n## Transcript\nNow, two other large-scale developments that are ongoing right now in Austin are the Row and East Village. The Row is a 314 acre mixeduse project right along Highway 71 and 130. It's between the airport and Tesla. Based on that acreage, that makes it slightly bigger than the domain. The first apartment community there called Delvia, it opened in 2025. Retail is slated to open this year, and later phases include a hotel, more shops, and even a movie theater. [...] Due to its prime location right next to Tesla and the airport, this development will get more and more attention as time goes on. So stay tuned here as things develop into the future. Moving up north, the East Village development is up on Palmer Lane. It's right across from Samsung's Chip Land. At 425 acres, this is going to be bigger than the domain, too, by about 40%. The cost of this project is going to be about a billion dollars. [...] Now, we're comparing Austin's most popular mixed-use development, the domain, to four of Austin's largest ongoing mixeduse projects that are happening right now. Look at River Park, The Row, East Village, and the Dogs Head Development. By acreage, three of these projects are bigger than the domain. And one of them is nearly nine times bigger. Seeing it this way really gives you a good idea of the scale of these projects, and you can only imagine just how much they're going to impact the city.",
+        "id": "s46"
+      },
+      {
+        "url": "https://www.gilbaneco.com/location/austin-texas-2",
+        "title": "Austin, Texas | Gilbane Development Company",
+        "host": "gilbaneco.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:15:18.363Z",
+        "publishedDate": "Sat, 14 Nov 2026 00:00:00 GMT",
+        "text": "# Austin, Texas\nWe bring Gilbane’s financial strength and our expertise in developing dynamic Class A mixed-use communities in the market rate, affordable, and student housing sectors, with a goal of delivering high-quality, sustainable communities.\n\n20241114 Aer LAMAR EXTERIOR VIEW FINAL R1 [...] Anchored by the University of Texas and the Texas state capital, and dubbed Silicon Hills for all the tech employment, Austin attracts and retains top talent which continues to attract corporate relocations and expansions in the area creating a continued demand for housing. From site selection to lease-up and ongoing operations – and everything in between – we bring creativity and comprehensive capabilities to the heart of Texas with unparalleled amenities and our award-winning communities. [...] Gilbane Development is bringing Aer, a modern apartment community, to a 3.8-acre site in Austin’s growing South Lamar neighborhood. Located just two miles south of downtown Austin, Aer offers residents quick access to the city center, with convenient proximity to Ben White Blvd and Highway 71, one of Austin’s major East-West routes. Aer will offer 375 units, including 45 affordable apartments.\n\niStock 1160610871",
+        "id": "s47"
+      }
+    ],
+    "laneStatus": {
+      "compliance": "ok",
+      "competitor": "ok",
+      "demand": "ok"
+    },
+    "verification": {
+      "confirmed": 1,
+      "unconfirmed": 10,
+      "removed": 0,
+      "conflicts": []
+    },
+    "headline": "East Austin boutique opening: sign permit is the only confirmed requirement; confirm the rest before launch"
+  }
+}

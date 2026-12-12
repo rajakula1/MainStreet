@@ -1,0 +1,80 @@
+{
+  "savedAt": "2026-12-12T19:21:17.007Z",
+  "profileKey": "ddabf04a1ff5a68ebe05",
+  "lane": "competitor",
+  "status": "ok",
+  "data": {
+    "competitors": [
+      {
+        "name": "Taco Bell (11940 Hero Way West)",
+        "offer": "Fast-food Mexican: tacos, burritos, quesadillas, nachos; drive-thru, delivery, open late",
+        "sourceIds": [
+          "s13"
+        ]
+      },
+      {
+        "name": "Jack's Modern Artisan Deli",
+        "offer": "Artisan deli sandwiches (caprese on ciabatta), dairy-free swaps",
+        "sourceIds": [
+          "s14"
+        ]
+      },
+      {
+        "name": "Drip Society",
+        "offer": "Cafe: butter bread, osmanthus milk tea",
+        "sourceIds": [
+          "s14"
+        ]
+      },
+      {
+        "name": "Mockingbird Bakes",
+        "offer": "Bakery: cookies, pavlova",
+        "sourceIds": [
+          "s14"
+        ]
+      },
+      {
+        "name": "Texana Burger & BBQ Catering",
+        "offer": "Burgers, BBQ, catering; food truck at 1500 S Bagdad Rd",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ],
+    "observedGaps": [
+      {
+        "text": "Taco Bell offers drive-thru, delivery and late hours; local independents list no delivery or drive-thru",
+        "sourceIds": [
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "text": "Drip Society lists 7:00 AM-6:00 PM hours, so no evening service; Bagdad Rd truck lists 5-9 PM only",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://locations.tacobell.com/tx/leander/11940-hero-way-west/restaurant.html",
+      "title": "Taco Bell® Restaurant Near Me in Leander, TX",
+      "host": "locations.tacobell.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:21:08.896Z",
+      "text": "Taco Bell Logo%20--%3e%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20')Taco Bell Logo\n\nClosed Opens at 9:00AM\n\n# RESTAURANT NEAR ME\n\n11940 Hero Way West\n\nLeander, TX 78641\n\n(512) 259-1088\n\nDrive-Thru\n\nOpen Late\n\nDelivery\n\nStart Your OrderGet DirectionsDownload The App [...] \n## HOURS OF OPERATION\nImage 0\n\n## ORDER ONLINE FROM A RESTAURANT NEAR YOU IN Leander, TX\n\nLooking for a great restaurant near you in Leander, TX? Look no further than Taco Bell at 11940 Hero Way West. With a completely customizable menu, the options are endless. Choose from classic Crunchy Tacos and Bean Burritos to newer favorites like the Mexican Pizza and Crunchwrap Supreme®. If you're looking for a restaurant near you in Leander, TX, Taco Bell will not disappoint! [...] \n\n## CRAVING TACO BELL?\nCheck out our menu and explore our tacos, burritos, quesadillas, nachos and so much more.\n\nVIEW MENU\n\nCrunchy Taco\n\n##### TACOS\n\nGo soft or keep it crunchy. Or both.\n\nORDER NOW\n\nBurrito Supreme\n\n##### BURRITOS\n\nGet wrapped up in one of our classic burritos.\n\nORDER NOW\n\nSteak Quesadilla\n\n##### QUESADILLAS\n\nPerfect your cheese-pull with one of our quesadillas.\n\nORDER NOW\n\nNacho Bell\n\n##### NACHOS\n\nTortilla chips, Nacho Cheese Sauce and all your favorite toppings. Dip in.",
+      "id": "s13"
+    },
+    {
+      "url": "https://leanderlocalguide.com",
+      "title": "Leander, TX Restaurants, Bars and Food Trucks, by a Local",
+      "host": "leanderlocalguide.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:21:08.896Z",
+      "text": "# The Leander Local Guide\n## Every Spot in Leander\n### Whip Nest\n“Reviewers call Sonia's pavlova the best they've ever had: crisp shell, soft cloud, strawberries that snap it awake.”\n\n📷 Mockingbird Bakes BakeryWORTH IT 5★ Google9 been here Anthony's PickHidden GemLocal Owned Mockingbird Ln, Leander, TX 78641\n\n### Mockingbird Bakes\n\n“Leander's best cookies? You'll find them on a porch.”\n\n📷 Adely’s kitchen Food TruckWORTH THE GRAVEL 5★ Google Food TruckLocal Owned 1500 S Bagdad Rd, Leander, TX 7864111:00 AM - 10:30 PM [...] \n### D’delicious cakes\n📷 Jack's Modern Artisan Deli RestaurantWORTH IT 5★ Google Local Owned 2403 S Hwy 183 Unit 104, Leander, TX 78641\n\n### Jack's Modern Artisan Deli\n\n“Reviewers call the caprese on ciabatta the best sandwich they've had, and the dairy-free swaps seamless.”\n\n📷 Drip Society CafeWORTH IT 5★ Google Local Owned 13920 Ronald Reagan Blvd Ste 201, Leander, TX 786417:00 AM - 6:00 PM\n\n### Drip Society\n\n“Reviewers say the moist butter bread reroutes a morning, and the osmanthus milk tea finishes the job.” [...] \n### Pup Confections\n“Reviewers say it might be the most wholesome counter in town, and it's for the four-legged regulars.”\n\n📷 nadya watson RestaurantWORTH THE GRAVEL 5★ Google$ Local Owned 1500 S Bagdad Rd, Leander, TX 786415:00 - 9:00 PM\n\n### Texana Burger & BBQ Catering\n\n“Reviewers say it's smoke off a truck from a cook with years in his hands, chopped beef to jambalaya.”\n\n📷 TRGF Products BakeryWORTH IT 5★ Google Local Owned 2441 Roaring River Trail, Leander, TX 786418:00 AM - 8:00 PM",
+      "id": "s14"
+    }
+  ]
+}

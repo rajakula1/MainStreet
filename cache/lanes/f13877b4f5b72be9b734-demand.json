@@ -1,0 +1,43 @@
+{
+  "savedAt": "2026-12-12T19:15:23.378Z",
+  "profileKey": "f13877b4f5b72be9b734",
+  "lane": "demand",
+  "status": "ok",
+  "data": [
+    {
+      "item": "St. James Missionary Baptist Church plans 85 apartments (about half affordable) plus ground-floor commercial space on E. MLK Blvd; new residents and street-level retail could add foot traffic for a boutique, though timing is early (rezoning stage)",
+      "effect": "unknown",
+      "sourceIds": [
+        "s43"
+      ]
+    },
+    {
+      "item": "Birdie's in East Austin offers a $79/person prix-fixe fall menu; indicates an active dining destination drawing visitors to the neighborhood, with indirect spillover potential for nearby retail",
+      "effect": "unknown",
+      "sourceIds": [
+        "s22"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.statesman.com/entertainment/dining/article/austin-restaurants-fall-menus-featuring-pumpkin-21127206.php",
+      "title": "Where to find the best fall menus in Austin right now",
+      "host": "statesman.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "text": "# Where to find fall flavors in Austin, from cozy soups to pumpkin lattes\n## Birdie's\nThe East Austin restaurant is offering a prix-fixe fall menu titled “Chapter 7: Autumn in Austin.” Priced at $79 per person, the menu is designed to be shared and served family style, with no à la carte options. The seasonal spread includes potato croquettes with cime di rapa and Parmesan fonduta; butternut squash soup with brown butter and pumpkin seeds; and sweet potatoes with roasted pears, apples and pecans in an apple cider vinaigrette.\n\nAdvertisement",
+      "id": "s22"
+    },
+    {
+      "url": "https://www.statesman.com/business/real-estate/article/east-austin-church-housing-development-22568239.php",
+      "title": "East Austin church plans housing and affordable apartments",
+      "host": "statesman.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "publishedDate": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "text": "# East Austin church plans to convert unused land into affordable housing\nImage 1: City council member Natasha Harper-Madison stands during an in-car rally on Martin Luther King Jr. Day in the parking lot of St. James Missionary Baptist Church in Austin on Monday, Jan. 18, 2021. The church is a staple of East Austin and the proposed development would strengthen its place in the neighborhood, developers wrote in letters to the city. [...] St. James Missionary Baptist Church is planning a development that would bring a total of 85 apartments to two adjacent properties it owns, according to documents filed with the city of Austin. About half of the apartments would be reserved for lower-income residents. Plans also include ground-floor commercial spaces and outdoor gathering areas designed to serve the neighborhood.\n\nAdvertisement\n\nArticle continues below this ad\n\nGet Digital Access and Stay Informed With Trusted Local News. [...] The church has owned the properties since 2000 and 1995, respectively, according to Travis County deed records. St. James itself occupies half of the site at 3417 E. Martin Luther King Blvd., while the E. M. Franklin Avenue property is located across the street from the church.\n\nAustin-based developer BOZ Enterprises Unlimited is spearheading the development on behalf of the church, according to documents submitted to the city as part of its rezoning application.",
+      "id": "s43"
+    }
+  ]
+}

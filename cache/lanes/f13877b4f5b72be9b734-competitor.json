@@ -1,0 +1,103 @@
+{
+  "savedAt": "2026-12-12T19:15:25.773Z",
+  "profileKey": "f13877b4f5b72be9b734",
+  "lane": "competitor",
+  "status": "ok",
+  "data": {
+    "competitors": [
+      {
+        "name": "Take Heart",
+        "offer": "Curated sustainable home goods, accessories and gifts",
+        "sourceIds": [
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "name": "The Paper + Craft Pantry",
+        "offer": "Paper goods and home wares",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "Charm School Vintage",
+        "offer": "Secondhand and vintage clothing",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "BLK Vinyl",
+        "offer": "Pre-loved vinyl records",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "name": "Vintage Bookstore & Wine Bar",
+        "offer": "Books with in-store wine bar",
+        "sourceIds": [
+          "s12"
+        ]
+      }
+    ],
+    "observedGaps": [
+      {
+        "text": "East Austin boutiques cited skew to vintage, secondhand, paper goods and home goods; no new-clothing boutique named",
+        "sourceIds": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "text": "Sources note competition for uniqueness is high in East Austin, so a distinct niche is needed",
+        "sourceIds": [
+          "s11"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.bizben.com/blog/best-areas-in-austin-for-retail-business-growth",
+      "title": "Best Areas in Austin for Retail Business Growth",
+      "host": "bizben.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "text": "# Best Areas in Austin for Retail Business Growth\n## What Defines a Great Area for Retail in Austin?\nBut demographics matter too: areas with higher-income households like Northwest Austin or The Domain are ideal for premium and luxury retail. Accessibility plays another role; if customers struggle with parking or transit, sales can be directly impacted. Finally, rental rates and vacancy trends often reveal whether an area is saturated or ripe for expansion. Emerging neighborhoods like Manor or East Austin offer lower entry costs but require strong marketing efforts to establish a presence. [...] \n## Top Retail Areas in Austin\n### Mueller & East Austin\nThe planned Mueller community offers one of Austin’s most predictable growth stories. With a mix of housing, offices, and retail, this area is appealing for small and mid-sized retailers looking to establish a long-term presence. East Austin, meanwhile, has built a reputation for its creativity—artisan shops, local boutiques, and food retailers thrive here. Both areas offer relatively lower rents and flexible opportunities compared to premium districts, but competition for uniqueness is high. [...] \n## How to Decide the Best Area for Your Retail Business\nChoosing the right area in Austin requires more than just checking rent prices. Match your product and price point with customer demographics; luxury brands thrive in The Domain, while creative shops find their place in East Austin. Consider your budget, not just for rent but also for marketing and staffing. Visit potential sites during weekdays, weekends, and evenings to observe real customer flow. Lastly, think about long-term growth potential; emerging districts may yield higher returns as A",
+      "id": "s11"
+    },
+    {
+      "url": "https://www.austintexas.org/austin-insider-blog/blog/post/austin-shopping-guide",
+      "title": "Austin, TX Shopping Guide | Boutiques, Malls & Local Finds",
+      "host": "austintexas.org",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "text": "# Where to Go Shopping in Austin\n## Shopping Districts\n### East Austin\nFrom eclectic vintage shops and cozy independent bookstores and specialty home goods, East Austin has a wealth of local boutiques for you to spend all day exploring. Peruse a carefully curated selection of sustainable home goods, accessories and gifts at Take Heart. Stationary lovers will want to check out The Paper + Craft Pantry for cute paper goods and home wares. Shop secondhand at Charm School Vintage for unique clothing and BLK Vinyl for pre-loved vinyl records. [...] Get cozy in an armchair with your next great read and a glass of wine at Vintage Bookstore & Wine Bar.\n\nImage of two women walking down the sidewalk in from of Faherty at Domain NORTHSIDE.  \nCourtesy of Domain NORTHSIDE.\n\nImage of two women walking down the sidewalk in from of Faherty at Domain NORTHSIDE.",
+      "id": "s12"
+    },
+    {
+      "url": "https://www.austintexas.org/austin-insider-blog/post/austin-shopping-guide",
+      "title": "Where to Go Shopping in Austin | Visit Austin, TX",
+      "host": "austintexas.org",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "text": "# Where to Go Shopping in Austin\n## East Austin\nFrom eclectic vintage shops and cozy independent bookstores and specialty home goods, East Austin has a wealth of local boutiques for you to shop 'til you drop. Peruse a carefully curated selection of sustainable home goods, accessories and gifts at Take Heart. Stationary lovers will want to check out The Paper + Craft Pantry for cute paper goods and home wares. Shop secondhand at Charm School Vintage for unique clothing and BLK Vinyl for pre-loved vinyl records.",
+      "id": "s13"
+    },
+    {
+      "url": "https://blog.aptamigo.com/austin-shopping-guide",
+      "title": "Austin Shopping Guide: Top Retail Destinations",
+      "host": "blog.aptamigo.com",
+      "domainType": "business",
+      "retrievedAt": "2026-12-12T19:15:18.363Z",
+      "text": "# The Best Austin Shopping Destinations\n## Downtown Austin Shopping\n- East Austin & North Loop – For those who love all things vintage and eclectic, venture just outside downtown. Austin’s North Loop neighborhood (centered on East North Loop Blvd.) is known for its “weird and wonderful” collection of vintage clothing shops and record stores (austintexas.org) – try Room Service Vintage or Blue Velvet for mid-century finds. Meanwhile, East Austin has blossomed with independent boutiques selling everything from handmade crafts (Take Heart) to sustainable home goods",
+      "id": "s14"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "savedAt": "2026-12-12T19:15:27.205Z",
+  "profileKey": "f13877b4f5b72be9b734",
+  "lane": "compliance",
+  "status": "ok",
+  "data": [
+    {
+      "order": 1,
+      "agency": "Austin Development Services (AB+C Portal)",
+      "requirement": "Sign permit for outdoor signage (awning, freestanding, projecting, roof, wall), if boutique will have exterior signs",
+      "status": "confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "order": 2,
+      "agency": "Austin Development Services",
+      "requirement": "Mobile retail (non-food) permit only if operating from a movable vehicle/trailer; not needed for a fixed boutique",
+      "fee": "$81.90 (listed as Mobile Retail Permit in fee schedule)",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s9"
+      ]
+    },
+    {
+      "order": 3,
+      "agency": "Austin Public Health, Environmental Health Services",
+      "requirement": "Retail food permit only if boutique sells food or beverages; fee varies by annual food sales volume",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s7",
+        "s8",
+        "s10"
+      ]
+    },
+    {
+      "order": 4,
+      "agency": "Not confirmed in sources",
+      "requirement": "Certificate of occupancy / zoning and building permits for East Austin boutique space; no source text confirms requirement",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "order": 5,
+      "agency": "Not confirmed in sources",
+      "requirement": "Texas sales tax permit (state) and business registration/DBA; not covered in provided sources",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.austintexas.gov/development-services/small-business-permitting",
+      "title": "Small Business Permitting | Austin Development Services | AustinTexas.gov",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "# Small Business Permitting\n## Permit Types\n### Most common permit types\nEmail completed application toUST@austintexas.gov\n\nMobile Retail (Non-Food) Permit\n\nNameDescriptionHow to ApplyMobile Retail (Non-Food)Required for mobile retail establishments which sell non-food items and services to customers from a moveable vehicle or trailer that routinely changes locations.AB+C Portal\n\nSign Permit\n\nNameDescriptionHow to ApplySign (Awning, Freestanding, Projecting, Roof, Wall)Required for outdoor signage.AB+C Portal\n\nSite Plan Permit",
+      "id": "s5"
+    },
+    {
+      "url": "https://www.austintexas.gov/ne-np/development-services/mobile-retail-establishments",
+      "title": "Mobile Retail Establishments | Austin Development Services | AustinTexas.gov",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "Complete a Mobile Retail Vendor Permit Application (PDF). Submit online in the AB + C Portal. If you do not have an AB+C Portal account, please register for an AB+C account as a first-time user. If you need help, please call Austin 3-1-1 or refer to the AB+C Manual.  \n\nAB + C Portal\n\nAfter your permit application is approved, you must keep the Mobile Retail Vendor Log and the Restroom Agreement documents inside the mobile retail establishment.\n\nOnce a mobile retail establishment is in operation, Code Compliance handles code violations. Code Compliance may revoke an approved application if an operator commits repeated violations and endangers public health, safety, and welfare.\n\n## Appointments [...] Home\n\nAustin Development Services\n\nAustin Skyline and lake\n\n# Mobile Retail Establishments\n\nThe City of Austin requires a permit for mobile retail establishments that sell non-food items and services to customers from a movable vehicle or trailer that routinely changes locations. This is not limited to selling items from the vehicle or trailer, but also includes the selling of services (including personal services). Austin Development Services reviews and approves these permit applications. For mobile food vendors, please visit the mobile food vendors webpage.\n\nSection 25-2-818 of the City of Austin Land Development Code governs mobile retail establishments. Regulations about Mobile Retail Establishments can be viewed online in the Land Development Code Library.\n\n## How to Apply [...] ## Appointments\n\nAppointments are available with the Land Use Assistance (LUAssist) team to ask general questions about permits for mobile retail establishments that sell non-food items and services to customers from a movable vehicle or trailer that routinely changes locations.",
+      "id": "s6"
+    },
+    {
+      "url": "https://austintexas.gov/health/environmental-health-services-retail-program-changes",
+      "title": "Environmental Health Services Retail Program Changes | Austin Public Health | AustinTexas.gov",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "Please note the following:\n\n\\Also note: We are temporarily suspending the collection of renewal fees for all fixed food establishments pending current council activities and intent to amend them. For this reason, no fees will be assessed for renewal retail food permits from Wednesday, October 1st, 2025, until further notice.\n\nDuring this deferment:\n\n### Retail Food Permits\n\n| Category (based on Gross Annual Volume of Food Sales) | Fee |\n --- |\n| $0-49,999 | $309 |\n| $50,000 - $149,999 | $618 |\n| $150,000 + | $927 |\n\n(Fees above are pending amendment)\n\n| Category | Fee |\n --- |\n| Permit Late Fee | $120 |\n| Food Establishment Re-Inspections | $134 |\n\n### Temporary (Special Event) Food Permits [...] ### Temporary (Special Event) Food Permits\n\n| Category | Fee |\n --- |\n| 1-14 days per booth (single event) | $62 |\n| Temporary Event Late Permit Application Fee Per Booth | $120 |\n\n### Mobile Vending Units\n\n| Category | Fee |\n --- |\n| Mobile Food Vendor Restricted/Unrestricted Permit | $309 |\n| Mobile Food Vendor On-site Inspection Fee | $740 |\n| Mobile Food Establishment Re-Inspections | $134 |\n| Mobile Food Vendor On-site Re-inspections | $230 |\n\n| Fire Fees | Fee |\n --- |\n| Mobile Food Vendor AFD Fire Inspection \\Failed inspections will require another inspection fee | $222 |\n| Mobile Food Vendor AFD Fire On-site Inspection Fee | $592 |\n| Mobile Food Vendor AFD Fire On-site Subsequent Inspection Fee \\Assessed at a minimum of two hours ($148 per hour) | $296 | [...] Home\n\nAustin Public Health\n\nAustin Public Health content updates may be delayed due to reduced staff access to the website.\n\nBanner with two women smiling working at an Austin Public Health event\n\n# Environmental Health Services Retail Program Changes\n\n## Notice: New Fees and Permitting Changes\n\n### Permit Fee Changes\n\nNotification of upcoming changes to food permit fees with Austin Public Health (APH), Environmental Health Services (EHS). On August 14, 2025, Austin City Council approved new fees for mobile vending, temporary food permits, \\retail food permits, and mobile fire fees. All other fees will remain the same and can be found here.\n\nPlease review the updated list of fees below. All new fees will take effect on October 1, 2025.\n\nPlease note the following:",
+      "id": "s7"
+    },
+    {
+      "url": "https://www.austintexas.gov/page/environmental-health-services-retail-program-changes",
+      "title": "Environmental Health Services Retail Program Changes | AustinTexas.gov",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "# Environmental Health Services Retail Program Changes\n## Notice: New Fees and Permitting Changes\n#### Permit Fee Changes\n\nNotification of upcoming changes to food permit fees with Austin Public Health (APH), Environmental Health Services (EHS). On August 14, 2025, Austin City Council approved new fees for mobile vending, temporary food permits, \\retail food permits, and mobile fire fees. All other fees will remain the same and can be found here. [...] \nRetail Food Permits\n| Category (based on Gross Annual Volume of Food Sales) | Fee |\n| --- | --- |\n| $0-49,999 | $309 |\n| $50,000 - $149,999 | $618 |\n| $150,000 + | $927 | [...] \nTemporary (Special Event) Food Permits\n| Category | Fee |\n| --- | --- |\n| 1-14 days per booth (single event) | $62 |\n| Temporary Event Late Permit Application Fee Per Booth | $120 |",
+      "id": "s8"
+    },
+    {
+      "url": "https://www.austintexas.gov/sites/default/files/files/Development_Services/Fees_Other-Permits-and-Fees.pdf",
+      "title": "https://www.austintexas.gov/sites/default/files/files/Development_Services/Fees_Other-Permits-and-Fees.pdf",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "ft. and above $308.31 $308.31 Historic District $197.14 $197.14 $197.14 Multistory and non-perscriptive $616.62 $616.62 Billboard Relocation $371.70 $371.70 $371.70 Special Events Inspections City Outdoor Advertising (Sign) License base fee $56.44 $56.44 New/Annual Renewal $99.48 $99.48 $99.48 5,001 sq. ft. and above $56.44 $56.44 Temporary Use Permit $124.20 $124.20 per additional sq. ft. over 5,000 sq. ft.\n$0.0061 Private Parking Patio Permit (Annual) $144.00 $382.00 $526.00 Mobile Retail [...] Permit $81.90 $81.90 Alcoholic Beverage Waiver Fee $587.18 $195.73 $782.91 $5,304.60 $6,087.51 Site Plan ExemptionS $1,244.99 $1,244.99 $125.00 $200.00 $1,569.99 Fire Tap Plan Review $125.00 $125.00 Development Compliance Letter $481.62 $481.62 $481.62 ACH returns $30.00 $30.00 $30.00 Escrow Accounts (Establishment of Escrow Account) $75.00 $75.00 $75.00 Escrow Accounts monthly admin fee $15.00 $15.00 $15.00 Sound Permits Non-Peak Hour Concrete Installation $186.30 $186.30 Outdoor",
+      "id": "s9"
+    },
+    {
+      "url": "https://www.austintexas.gov/health/permit-fee-schedule",
+      "title": "Permit Fee Schedule | Austin Public Health | AustinTexas.gov",
+      "host": "austintexas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:15:18.362Z",
+      "text": "# Permit Fee Schedule\n## Food Protection Fees\n### Food Enterprise Operating Permit Fees\nFood Service, Retail Food, Food Processing Plant or Warehouse\n| Risk & Gross Annual Volume of Sales | Permitting Fee |\n|---|---|\n| Risk 1A / $150,000 or more | $541 |\n| Risk 1B / $50,000 - $149,999 | $515 |\n| Risk 1C / $49,999 or less | $309 |\n| Risk 2A / $150,000 or more | $879 |\n| Risk 2B / $50,000 - $149,999 | $618 |\n| Risk 2C / $49,999 or less | $309 |\n| Risk 3A / $150,000 or more | $927 |\n| Risk 3B / $50,000 - $149,999 | $618 |\n| Risk 3C / $49,999 or less | $309 | [...] \n| Low Risk / Small (1-25 Employees) – 1C | $250 |\n| Low Risk / Medium (26-50 Employees) – 1B | $275 |\n| Low Risk / Large (&gt;50 Employees) – 1A | $300 |\n| Medium Risk / Small – 2C | $275 |\n| Medium Risk / Medium – 2B | $300 |\n| Medium Risk / Large – 2A | $300 |\n| High Risk / Small – 3C | $275 |\n| High Risk / Medium – 3B | $300 |\n| High Risk / Large – 3A | $300 | [...] \n### Temporary Food Events Fees\nCity of Austin and Inter-Local Fees\n| Permit Fee Type | Permitting Fee |\n|---|---|\n| 1-14 days per booth | $62 |\n| Late Permit Application Fee per Booth | $120 |",
+      "id": "s10"
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "savedAt": "2026-12-12T19:21:30.792Z",
+  "requestKey": "2e364f7ee48bc3988a21",
+  "brief": {
+    "id": "960fb7f7-e2a7-4784-8390-7df0724b4150",
+    "generatedAt": "2026-12-12T19:21:17.008Z",
+    "fromCache": false,
+    "profile": {
+      "businessCategory": "Restaurant",
+      "businessDescription": "Restaurant",
+      "city": "Leander",
+      "county": "Williamson",
+      "state": "TX",
+      "stage": "existing",
+      "confidence": "high"
+    },
+    "compliance": [
+      {
+        "order": 1,
+        "agency": "Texas DSHS / local health authority (NET Health fee schedule cited)",
+        "requirement": "Obtain a retail food establishment permit; use the Retail Food Establishment or Food Store Permit Application (initial licensure, renewal, or change of ownership). Restaurants are classed as retail food establishments. Which authority permits Leander/Williamson County is not confirmed.",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s9",
+          "s10"
+        ]
+      },
+      {
+        "order": 2,
+        "agency": "Texas DSHS / local health authority",
+        "requirement": "Submit the Food Establishment Inspection Application; inspection is part of permitting. Local Leander/Williamson County requirements not confirmed.",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s10"
+        ]
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Taco Bell (11940 Hero Way West)",
+        "offer": "Fast-food Mexican: tacos, burritos, quesadillas, nachos; drive-thru, delivery, open late",
+        "sourceIds": [
+          "s13"
+        ]
+      },
+      {
+        "name": "Jack's Modern Artisan Deli",
+        "offer": "Artisan deli sandwiches (caprese on ciabatta), dairy-free swaps",
+        "sourceIds": [
+          "s14"
+        ]
+      },
+      {
+        "name": "Mockingbird Bakes",
+        "offer": "Bakery: cookies, pavlova",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ],
+    "observedGaps": [
+      {
+        "text": "Taco Bell offers drive-thru, delivery and late hours; local independents list no delivery or drive-thru",
+        "sourceIds": [
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "text": "Drip Society lists 7:00 AM-6:00 PM hours, so no evening service; Bagdad Rd truck lists 5-9 PM only",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ],
+    "demand": [
+      {
+        "item": "Chicken Salad Chick opened new Leander location at 1060 Hero Way (grand opening Dec 9, free-chicken-salad-for-a-year giveaway); new direct competitor for local restaurants",
+        "effect": "unknown",
+        "sourceIds": [
+          "s27"
+        ]
+      },
+      {
+        "item": "Wonder food hall (20+ restaurant concepts, no delivery fees) planned on Hero Way near H-E-B Plus; adds dine-in/delivery competition, but no open date given",
+        "effect": "unknown",
+        "sourceIds": [
+          "s32"
+        ]
+      },
+      {
+        "item": "Weslynn 584-acre, ~700-home community planned in west Leander on Hero Way West; adds future customers, but home sales not expected until late 2027",
+        "effect": "unknown",
+        "sourceIds": [
+          "s45"
+        ]
+      },
+      {
+        "item": "TxDOT Leander Road widening to four lanes (Southwest Bypass to Norwood Dr, Georgetown) starts next October; possible construction disruption, but located in Georgetown, not Leander proper",
+        "effect": "unknown",
+        "sourceIds": [
+          "s40"
+        ]
+      }
+    ],
+    "gap": {
+      "text": "Partially supported: Taco Bell offers drive-thru, delivery and late hours, while the local independents surveyed list no delivery or drive-thru and some close early (Drip Society 7 AM-6 PM; Bagdad Rd truck 5-9 PM).",
+      "sourceIds": [
+        "s13",
+        "s14"
+      ]
+    },
+    "actions": [
+      {
+        "action": "Partially supported: Confirm your retail food establishment permit is current (renewal or change of ownership form) and find out whether DSHS or a local health authority covers Leander/Williamson County",
+        "because": "DSHS says retail food establishments need a permit, and the application covers renewal and ownership change; the local issuing authority for Leander is not confirmed.",
+        "sourceIds": [
+          "s9",
+          "s10"
+        ]
+      },
+      {
+        "action": "Partially supported: Test delivery or extended evening hours to match the services local independents lack",
+        "because": "Taco Bell advertises drive-thru, delivery and open-late service, and the independents surveyed list no delivery or drive-thru and several close early.",
+        "sourceIds": [
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "action": "Plan a differentiation and retention push now against Chicken Salad Chick, which just opened at 1060 Hero Way",
+        "because": "A new direct competitor opened with grand-opening giveaways; the effect on demand is unknown.",
+        "sourceIds": [
+          "s27"
+        ]
+      },
+      {
+        "action": "Partially supported: Monitor the Wonder food hall on Hero Way and the Northline development as future competition, and Weslynn as potential new customers",
+        "because": "Wonder (20+ concepts, no delivery fees) and Northline add competition with unclear timing, while Weslynn's ~700 homes are not expected to sell until late 2027.",
+        "sourceIds": [
+          "s32",
+          "s45"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.avalara.com/us/en/learn/licenses/texas/leander.html",
+        "title": "Leander, TX, Business Licenses and Permits.",
+        "host": "avalara.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "You’ll likely need a business license to open a cafe or restaurant in Leander. This is in addition to any other local or state licenses that may be required in Leander.\n\nOn top of your business license, you may need a food service license for your restaurant in Leander. These licenses are often issued by the health department in your area. After you’ve gotten your food service license in Leander, the health department will start making inspections of your business. [...] If your cafe or restaurant in Leander serves any kind of beer, wine, cider, or spirits, you’re likely going to need some type of beverage alcohol license. Your Leander cafe or restaurant may require a general license for all types of alcoholic beverages, or a license just for beer and wine. Decide what drinks your business plans to sell, and learn the licenses you need to maintain compliance.\n\nThere are many regulations a freight and cargo transportation   \nbusiness might need to comply with in Leander.\n\nConsiderations when acquiring business licenses/permits for freight and cargo transportation in Leander. [...] There are often environmental considerations when operating a construction business in Leander. Waste and debris from construction sites can sometimes impact local ecosystems and waterways. Be sure to check for your local licenses in Leander as well as any federal licenses or permits you may need.\n\nConstruction sites can be potentially dangerous places. Due to the inherent hazards that come with some jobs, there may be safety permits required to operate your construction business in Leander. Safe work permits are frequently required by OSHA in addition to any local construction permits in Leander.\n\nConsiderations when acquiring licenses/permits for restaurants in Leander.\n\nConsiderations when acquiring licenses/permits for restaurants  in Leander.",
+        "id": "s1"
+      },
+      {
+        "url": "https://pos.toasttab.com/blog/on-the-line/licenses-and-permits-to-open-a-restaurant-in-texas",
+        "title": "Texas Licenses and Permits Required to Open a Restaurant",
+        "host": "pos.toasttab.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "- Understand the Zoning Requirements for Restaurants: Different cities and municipalities have zones designated for commercial, residential, industrial, or mixed-use purposes. Restaurants are generally permitted in commercial or mixed-use zones, but restrictions can vary widely depending on the location.\n- Check for Special Zoning Restrictions: Some areas may have specific restrictions on the type of business you can operate. For example, certain neighborhoods may have limits on hours of operation, noise, or alcohol sales, which can directly impact your restaurant’s business model. [...] - What is a CUP? If your desired location is in a zone where restaurant use is not outright permitted but may be allowed with conditions, you’ll need to apply for a\n  \n  Conditional Use Permit. This allows you to operate as long as certain conditions are met.\n- How to Obtain a CUP: Apply through your local planning commission or zoning office. The process typically involves a public hearing and may require you to address concerns from nearby residents or businesses (e.g., noise, parking, traffic). Approval can take time, so factor this into your planning timeline.\n- Compliance with Conditions: A CUP usually comes with specific conditions, such as limitations on operating hours, capacity, or outdoor seating. You must comply with these conditions to maintain your permit. [...] Launch Pre-Opening Marketing Campaign\n\n- Timeframe: 3 months before opening\n- Begin creating awareness for your restaurant with a marketing campaign. Use social media, local events, and press releases to generate excitement.\n\nRecruit Full Staff\n\n- Timeframe: 3 months before opening\n- Start recruiting front-of-house (servers, hosts) and back-of-house (line cooks, dishwashers) staff. Proper training will take time, so ensure your team is hired well in advance of your opening day.\n\n#### 2 Months Before Opening: Training and Inspections\n\nTrain Your Staff\n\n- Timeframe: 2 months before opening\n- Begin comprehensive training for your entire team. This should include everything from customer service skills to food safety practices and POS system\n  \n  training.",
+        "id": "s2"
+      },
+      {
+        "url": "https://www.businesslicenses.com/Licenses/TX/Travis/Leander-4845342016",
+        "title": "Business Licenses and Permits in Leander, TX",
+        "host": "businesslicenses.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "| Prepared Food/Beverage Tax | Texas Meals Tax / Restaurant Tax | Texas Meals Tax / Restaurant Tax - Search Button |\n| Public Utilities License | Texas Public Utilities License | Texas Public Utilities License - Search Button |\n| Real Estate License | Texas Real Estate Appraisers License | Texas Real Estate Appraisers License - Search Button |\n| Real Estate License | Texas Real Estate License | Texas Real Estate License - Search Button |\n| Repossession Agency License | Texas Repossession Agency License | Texas Repossession Agency License - Search Button |\n| Sales Tax Registration | Texas Sales Tax Permit | Texas Sales Tax Permit - Search Button |\n| Sales Tax Registration | Texas Sellers Permit | Texas Sellers Permit - Search Button | [...] mark\"> The Pharmacy License is filed on the Drug Device and Cosmetic Registration form(s). Use the form(s) available under the Drug Device and Cosmetic Registration to file for the Pharmacy License. | Texas Drug Device And Cosmetic Registration - Search Button | | Pharmacy License | Texas Pharmacy License | Texas Pharmacy License - Search Button | | Plumbing Contractors License | Texas Plumbing Contractors License | Texas Plumbing Contractors License - Search Button | | Plumbing Contractors License | Texas Plumbing Contractors License | Texas Plumbing Contractors License - Search Button | | Prepared Food/Beverage Tax | Texas Meals Tax / Restaurant Tax | Texas Meals Tax / Restaurant Tax - Search Button | | Public Utilities License | Texas Public Utilities License | Texas Public Utilities [...] At LicenseSuite, we offer affordable Leander, Texas business license compliance solutions that include a comprehensive overview of your licensing requirements. This empowers you to discover accurate costs for your Leander, Texas business license.\n\nFor our business license compliance solutions, enter your city, state and industry at LicenseSuite and click 'Get Your Licenses.'\n\nGet What You Need at LicenseSuite\n\n## LicenseSuite: Everything You Need to Make it Easy to Get a Leander, Texas Business License\n\nUsing LicenseSuite is the fastest way to get your Leander, Texas business license. Without LicenseSuite, you'll likely have to spend hours researching industry specific requirements and applicable governmental requirements from various agencies.",
+        "id": "s3"
+      },
+      {
+        "url": "https://www.avalara.com/us/en/learn/licenses/louisiana/leander.html",
+        "title": "Leander, LA, Business Licenses and Permits.",
+        "host": "avalara.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "You’ll likely need a business license to open a cafe or restaurant in Leander. This is in addition to any other local or state licenses that may be required in Leander.\n\nOn top of your business license, you may need a food service license for your restaurant in Leander. These licenses are often issued by the health department in your area. After you’ve gotten your food service license in Leander, the health department will start making inspections of your business. [...] If your cafe or restaurant in Leander serves any kind of beer, wine, cider, or spirits, you’re likely going to need some type of beverage alcohol license. Your Leander cafe or restaurant may require a general license for all types of alcoholic beverages, or a license just for beer and wine. Decide what drinks your business plans to sell, and learn the licenses you need to maintain compliance.",
+        "id": "s4"
+      },
+      {
+        "url": "https://www.restolabs.com/blog/licenses-and-permits-required-to-open-a-restaurant-in-texas",
+        "title": "Texas Licenses and Permits Required to Open a Restaurant (2026)",
+        "host": "restolabs.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "Restolabs Logo \n\n\n\n Solutions\n\n  Products\n\n  + Direct Online Ordering\n  + SEO Optimized Website\n  + Branded Mobile App\n  + Delivery Management\n  + Loyalty & Customer Engagement\n  + Real Time Analytics\n  + QR Table Ordering\n\n  Businesses\n\n  + Pizzerias\n  + Coffee Shops\n  + Neighborhood Spots\n  + Cafes & Bakeries\n  + Multi-Location Restaurants\n  + Food Trucks\n  + New Restaurant Openings\n  + Fast Casual Restaurants\n  + Ghost Kitchens\n  + Grocery Stores\n\n  \n Why Restolabs\n\n  + Features\n  + Partner Integrations\n  + Testimonials\n  + Case Studies\n  + Press Releases\n Pricing\n Partnership\n\n  + Reseller Program\n  + White Label Reseller Program\n  + Referrel Program\n Experience Restolabs\n Resources [...] #### Enter Details\n\nThank you! Your submission has been received!\n\nOops! Something went wrong while submitting the form.\n\nBefore you go...\n\n## You Are Losing Money To Commissions Every Day!\n\nSee exactly what third party platforms are taking from you and go commission free in days.\n\nGet A Free DemoCalculate your losses →\n\n.webp)\n\n.svg)\n\n2000+ Restaurants\n\n10+ Countries\n\n|\n\n0% Commission\n\n|\n\n30 Day Free Trial\n\nStill Comparing?\n\n## You've done the research. Here's the last stop.\n\nSee how Restolabs stacks up in 30 minutes flat.\n\nGet A Free Demo\n\n.webp)\n\n.svg)\n\n2000+ Restaurants\n\n10+ Countries\n\n.\n\n0% Commission\n\n.\n\n30 Day Free Trial\n\n|  |  |\n --- |\n| Plan | Pricing |\n| per month |\n| per month |\n| per month | [...] ## Content Table\n\nExample H2\n\nExample H3\n\nWitness True Growth At Competitive Pricing Plans\n\n## Related Blogs\n\nNew Restaurant Opening\n\n### How to Get a Liquor License in Pennsylvania: A Restaurant Owner's Guide\n\nUpdated On\n\nJune 25, 2026\n\nTime To Read\n\n10\n\nMins\n\nHow to Get a Liquor License in Pennsylvania: A Restaurant Owner's Guide\n\nNew Restaurant Opening\n\n### How to Get a Liquor License in Kentucky\n\nUpdated On\n\nJune 25, 2026\n\nTime To Read\n\n10\n\nMins\n\nHow to Get a Liquor License in Kentucky\n\nNew Restaurant Opening\n\n### How to Get a Liquor License in Maryland: A Restaurant Owner's Guide\n\nUpdated On\n\nJune 25, 2026\n\nTime To Read\n\n8\n\nMins\n\nHow to Get a Liquor License in Maryland: A Restaurant Owner's Guide\n\nNew Restaurant Opening\n\n### How to Get a Liquor License in Delaware\n\nUpdated On",
+        "id": "s5"
+      },
+      {
+        "url": "https://www.waiterio.com/blog/en/texas-licenses-and-permits-for-restaurants-bars-and-food-trucks",
+        "title": "Texas Licenses and Permits for Restaurants, Bars and Food Trucks",
+        "host": "waiterio.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "# Texas Licenses and Permits for Restaurants, Bars and Food Trucks\n## Getting Licensed in Texas for Your Food Business\nTexas doesn’t require a general business license to operate, according to restohub.org. Business permits are handled differently throughout the state, depending on local regulations. As a seller of food, you’ll probably need to make sure that your location is ADA and health code compliant. It’s important to check with your local business office to find out any specific licensing requirements or restrictions based on zoning. [...] You will need to register your fictitious business name, get a Retail Food Operation Permit, a health permit and a Sales and Use Tax permit to collect state sales tax. You will also need a permit for outdoor signage and awning insurance. If you plan to sell alcohol, you’ll need to be licensed by the Texas Alcoholic Beverage Commission.",
+        "id": "s6"
+      },
+      {
+        "url": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/Local%20Ordinance%20Registry/amendment-1.exhibit-a.net-health-retail-food-permit-fee-schedule.9-25-25.pdf",
+        "title": "Permit Fees for Retail Food Establishments",
+        "host": "dshs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "|Exhibit A|NET Health Retail Food Permit Fee Schedule||\n|---|---|---|\nMedium Risk High Risk Very High Risk | $345.00 $405.00 $505.00 $665.00 $773.00 | [...] \n| Temporary Food Establishments Administrative Penalty Fees Inspection Fees Late Fees | Temporary Food Vendor Plan Review and Other Associated Fees for Service Level 1 Level 2 Level 3 Level 4 Level 5 Re-Inspection Re-Instatement Inspection Requested Inspection Annual Food Establishment Late Fee Event Coordinator Late Fee Temporary Food Vendor Late Fee | $52.00 $100.00 $200.00 $300.00 $400.00 $500.00 $150.00 $150.00 $150.00 [...] \n|0-999 square feet|$175.00|\n|---|---|\n|1,000 - 4,999 square feet|$200.00|\n|5,000 - 24,999 square feet|$400.00|\n|25,000 plus square feet|$600.00|",
+        "id": "s7"
+      },
+      {
+        "url": "https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/mobile-food-vendors",
+        "title": "Mobile Food Vendors | Texas DSHS",
+        "host": "dshs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "### MFV Fee Requirements by Type\n\n#### Fees due at time of application:\n\n| MFV Type | Application Fee | Pre-Licensing Inspection Fee |\n---\n| Type I | $309 | N/A |\n| Type II | $618 | $400 |\n| Type III | $876 | $500 |\n\n#### Additional fees that may apply:\n\n| MFV Type | Routine Inspection Fee | Complaint / Compliance Inspection Fee |\n---\n| Type I | N/A | $300 |\n| Type II | $400 | $400 |\n| Type III | $500 | $500 | [...] # Mobile Food Vendors\n\nAnyone who operates as a mobile food vendor in Texas must hold a license issued by the Texas Department of State Health Services (DSHS). An initial (pre-licensing) inspection must be performed before the license is issued.\n\n- Mobile Food Vendor Guide\n- Mobile Food Vendor Guide (en español)\n\n## Helpful Information\n\nFor descriptions of each food service establishment type and an overview of licensing options and associated fees, visit Permits for Retail Food Establishment | Texas DSHS.\n\n## Definitions\n\nAs established in 25 Texas Administrative Code 226, Mobile Food Vendors \n\n### Food Vending Vehicle (FVV) [...] 1. Provide proof of that license when you apply through DSHS\n2. Submit the application and pay the fees\n3. Print and keep the application summary on your food vending vehicle at all times\n\n#### Category Two\n\nIf you do not have a current license anywhere in the state of Texas, you cannot operate until the pre-licensing inspection is completed. DSHS will prioritize your application.\n\nWhat happens after the pre-licensing inspection is successfully completed?\n\nYou will be granted a DSHS MFV license that expires one year from the date of your successfully completed pre-licensing inspection.\n\n## Fee Schedule\n\n- Both the application fee and pre-licensing fee are due at application submission.\n- Application fees include a Texas Online fee.\n\n### MFV Fee Requirements by Type",
+        "id": "s8"
+      },
+      {
+        "url": "https://www.dshs.texas.gov/retail-food-establishments",
+        "title": "Retail Food Establishments | Texas DSHS",
+        "host": "dshs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "For descriptions of each food service establishment type and an overview of licensing options and associated fees.\n\n**Food safety is serious business in Texas.** We strive to prevent foodborne illness in the Lone Star State through personal and professional excellence. This endeavor requires the help of all public health regions, state and federal agencies, local and city health departments, private industry, and the public.\n\nThrough teamwork and diligent effort, we protect public health through the efficient operation of a comprehensive retail food protection program focusing on education, training, and oversight, which reduces the potential for foodborne illness in Texas.\n\n## Retail Food Establishments and Food Stores\n\nA **retail food establishment** is any place where food is prepared and intended for individual portion service. This includes the site at which individual portions are provided for consumption on or off the premises and regardless of whether there is a charge for the food.\n\nBed & breakfasts with more than 7 rooms, restaurants, bars, cafes, snack bars, hospitals that serve food to the general public, correctional facilities (jails) that contract with professional food management corporations for food preparation, and privately-owned correctional facilities are all considered retail food establishments.\n\n[Food Manufacturers, Wholesalers, and Warehouses.](https://www.dshs.texas.gov/foods)\n\nFor information about food manufacturing, warehousing, and wholesaling.\n\n[DSHS Online Licensing Services](https://vo.ras.dshs.state.tx.us/datamart/login.do)\n\nCheck the status of a license, search for a license, apply for a new license, renew your license, or print a replacement document.\n\n## Texas Retail Food Establishments Jurisdiction Interactive Map\n\nThe [Texas Retail Food Establishments Jurisdiction Map](https://txdshsea.maps.arcgis.com/apps/webappviewer/index.html?id=52506ccc6cfb4722b2d65860fa1387ab) is an online resource that enables visitors to quickly search health departments within the State of Texas.  \n\nDownload the full [User Guide](https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/Jurisdictional%20Map/texas-retail-food-establishments-jurisdiction-interactive-map-user-guide-updated-sept-2026.pdf).  \n\n## Additional Contact Information\n\nMailing Address\n\nDrugs & Food Safety Licensing Branch, MC 1987  \nTexas Department of State Health Services  \nP. O. Box 149347  \nAustin , TX 78714-9347  \nUnited States\n\nMailing Address\n\nRetail Food Safety Unit, MC 1987  \nTexas Department of State Health Services  \nP. O. Box 149347  \nAustin , TX 78714-9347  \nUnited States",
+        "id": "s9"
+      },
+      {
+        "url": "https://www.dshs.texas.gov/retail-food-establishments/forms-publications-retail-food-establishments",
+        "title": "Forms and Publications - Retail Food Establishments | Texas DSHS",
+        "host": "dshs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:21:08.895Z",
+        "text": "# Forms and Publications - Retail Food Establishments\n\nPermit applications may be used for initial licensure, renewal, or change of ownership (including legal entity).\n\nIf you would like to apply for a variance, please submit all documentation to our Compliance Department.\n\n## Retail Food Operation or Food Store\n\n- Retail Food Establishment or Food Store Permit Application (01/25)\n- Food Establishment Inspection Application\n- Minor Amendment Change (Name, Address) for Retail Food Operation, Food Establishment, Food Store\n- DSHS Retail Food Establishment Inspection Report (2021)\n\n## Temporary Retail Food Establishments [...] ## Temporary Retail Food Establishments\n\n- Temporary Retail Food Establishment, Multiple Events\n- Temporary Retail Food Establishment, Single Event\n- Temporary Retail Food Establishment, Fact Sheet\n- Temporary Retail Food Establishment Checklist\n\n## MFV Inspection SOPs and Training\n\n## School Food Operations\n\n- School Food Establishment Inspection Application\n- Minor Amendment Change (Name, Address) for School Establishments\n\n## Allergen Awareness Poster\n\nRequired by S.B. 812 (88th Legislature). \n\nDSHS Sample Food Allergen Awareness Poster\n\nDSHS Sample Food Allergen Awareness Poster - Spanish\n\n## Regulatory Clarifications\n\nThese regulatory clarifications are the latest guidance and remain in effect until replaced in writing by the Public Sanitation and Retail Food Safety Unit. [...] This information is approved for attributed use or reproduction:\n\n## Guidance Publications",
+        "id": "s10"
+      },
+      {
+        "url": "https://www.opentable.com/nearby/restaurants-near-me-leander-tx",
+        "title": "The 10 Best Restaurants Near Me in Leander | OpenTable",
+        "host": "opentable.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Best restaurants near me in Leander\n## 391 restaurants available nearby\nBooked 4 times today\n\nBooked 1 time today\n\n## Dining near Leander at a glance\n\nUpdated on\n\nMost popular restaurant\n\n#### Cuvée Wine & Piano Bar- Marble Falls\n\n5\n\nView restaurant\n\nDiscover local gems\n\nExceptional reviews\n\nMost popular cuisine\n\n#### American\n\nAverage check amount\n\n$30 and under\n\n## See what locals rave about\n\nFrom verified diners like you\n\nFrom verified diners like you [...] From verified diners like you\n- MMaheshAustin •1 review5.0Dined on Aug 2, 2026If you are looking for a good South Indian dining experience, look no further than House of Chettinad. The menu has a good variety of options. The Podi Paneer Rottu Kadai, Cauliflower Karivepilai, Kothu Parotta and Chettinad dosai were the highlights. I would highly recommend this restaurant.More infoHouse of Chettinad$$$$• Indian• Leander•4.2",
+        "id": "s11"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=restaurants&find_loc=Leander%2C+TX+78641",
+        "title": "THE BEST 10 RESTAURANTS NEAR LEANDER, TX 78641 - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+        "host": "yelp.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# The Best 10 Restaurants near Leander, TX 78641\n## Sponsored Results\nMultiCook stands out because we bring authentic Eastern European flavors to the Austin area, made with traditional recipes, high-quality ingredients,…\n  \n  more\n\n##### Takeout options\n\nRasoi Indian Resturant on Yelp\n\nOpen until 1:00 AM\n\nPaul Martin’s American Grill on Yelp\n\nOpen until 10:00 PM\n\nTraphouse Caribbean on Yelp\n\nOpen until 10:00 PM\n\nHouse of Chettinad on Yelp\n\nOpen until 10:00 PM\n\nCheddar’s Scratch Kitchen on Yelp\n\nOpen until 10:00 PM\n\nChili’s on Yelp\n\nOpen until 10:00 PM [...] \n\n## All \"Restaurants\" results near me in Leander, Texas - December 2026\n- 4.7 (61 reviews)Leander$$Open until 10:00 PM\n  - Live wait time: 0 mins\n\"Never disappoints! We have been several times and the food is always delicious and the service is fantastic! Veranda is definitely our go-to for…\"\n  \n  more\n- 4.8 (18 reviews)LeanderCloses in 5 min [...] \n\"Seriously, how great is this place? Normally, one would think.. restaurant inside a sports arena, gonna be basic bar food and it'll be \"fine\" at best,...\"\n  \n  more\n- 4.1 (344 reviews)Leander$$Open until 9:00 PM\n\"Food and service were first rate. Anita was our server and Valentin helped with wine selection. The food was as I remember it in small family places…\"\n  \n  more",
+        "id": "s12"
+      },
+      {
+        "url": "https://locations.tacobell.com/tx/leander/11940-hero-way-west/restaurant.html",
+        "title": "Taco Bell® Restaurant Near Me in Leander, TX",
+        "host": "locations.tacobell.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Taco Bell Logo%20--%3e%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20')Taco Bell Logo\n\nClosed Opens at 9:00AM\n\n# RESTAURANT NEAR ME\n\n11940 Hero Way West\n\nLeander, TX 78641\n\n(512) 259-1088\n\nDrive-Thru\n\nOpen Late\n\nDelivery\n\nStart Your OrderGet DirectionsDownload The App [...] \n## HOURS OF OPERATION\nImage 0\n\n## ORDER ONLINE FROM A RESTAURANT NEAR YOU IN Leander, TX\n\nLooking for a great restaurant near you in Leander, TX? Look no further than Taco Bell at 11940 Hero Way West. With a completely customizable menu, the options are endless. Choose from classic Crunchy Tacos and Bean Burritos to newer favorites like the Mexican Pizza and Crunchwrap Supreme®. If you're looking for a restaurant near you in Leander, TX, Taco Bell will not disappoint! [...] \n\n## CRAVING TACO BELL?\nCheck out our menu and explore our tacos, burritos, quesadillas, nachos and so much more.\n\nVIEW MENU\n\nCrunchy Taco\n\n##### TACOS\n\nGo soft or keep it crunchy. Or both.\n\nORDER NOW\n\nBurrito Supreme\n\n##### BURRITOS\n\nGet wrapped up in one of our classic burritos.\n\nORDER NOW\n\nSteak Quesadilla\n\n##### QUESADILLAS\n\nPerfect your cheese-pull with one of our quesadillas.\n\nORDER NOW\n\nNacho Bell\n\n##### NACHOS\n\nTortilla chips, Nacho Cheese Sauce and all your favorite toppings. Dip in.",
+        "id": "s13"
+      },
+      {
+        "url": "https://leanderlocalguide.com",
+        "title": "Leander, TX Restaurants, Bars and Food Trucks, by a Local",
+        "host": "leanderlocalguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# The Leander Local Guide\n## Every Spot in Leander\n### Whip Nest\n“Reviewers call Sonia's pavlova the best they've ever had: crisp shell, soft cloud, strawberries that snap it awake.”\n\n📷 Mockingbird Bakes BakeryWORTH IT 5★ Google9 been here Anthony's PickHidden GemLocal Owned Mockingbird Ln, Leander, TX 78641\n\n### Mockingbird Bakes\n\n“Leander's best cookies? You'll find them on a porch.”\n\n📷 Adely’s kitchen Food TruckWORTH THE GRAVEL 5★ Google Food TruckLocal Owned 1500 S Bagdad Rd, Leander, TX 7864111:00 AM - 10:30 PM [...] \n### D’delicious cakes\n📷 Jack's Modern Artisan Deli RestaurantWORTH IT 5★ Google Local Owned 2403 S Hwy 183 Unit 104, Leander, TX 78641\n\n### Jack's Modern Artisan Deli\n\n“Reviewers call the caprese on ciabatta the best sandwich they've had, and the dairy-free swaps seamless.”\n\n📷 Drip Society CafeWORTH IT 5★ Google Local Owned 13920 Ronald Reagan Blvd Ste 201, Leander, TX 786417:00 AM - 6:00 PM\n\n### Drip Society\n\n“Reviewers say the moist butter bread reroutes a morning, and the osmanthus milk tea finishes the job.” [...] \n### Pup Confections\n“Reviewers say it might be the most wholesome counter in town, and it's for the four-legged regulars.”\n\n📷 nadya watson RestaurantWORTH THE GRAVEL 5★ Google$ Local Owned 1500 S Bagdad Rd, Leander, TX 786415:00 - 9:00 PM\n\n### Texana Burger & BBQ Catering\n\n“Reviewers say it's smoke off a truck from a cook with years in his hands, chopped beef to jambalaya.”\n\n📷 TRGF Products BakeryWORTH IT 5★ Google Local Owned 2441 Roaring River Trail, Leander, TX 786418:00 AM - 8:00 PM",
+        "id": "s14"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Restaurants&find_loc=Leander%2C+TX+78641",
+        "title": "TOP 10 BEST Restaurants near Leander, TX 78641 - Yelp",
+        "host": "yelp.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Best Restaurants near Leander, TX 78641 · 1. The Abuelos Kitchen · 2. Veranda Bar & Restaurant · 3. PickleDilly's · 4. Jack's Modern Artisan · 5. Perky Beans",
+        "id": "s15"
+      },
+      {
+        "url": "https://www.ubereats.com/city/leander-tx?page=8",
+        "title": "THE 10 BEST LEANDER Food Delivery of 2025 | Restaurants near me | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Food Delivery in Leander, TX\n## Panda Express (FM 1431 & Ronald Reagan)\n2725 E. Whitestone Blvd., Cedar Park, TX 78613\n\n### Smokey Mo's BBQ (Leander)\n\nSmokey Mo's BBQ (Leander)\n\n4.6\n\nBBQ • American • Burgers • Family Meals • Sandwiches • Sandwich • Breakfast and Brunch • Southern • Tex Mex\n\n11880 Hero Way West , Suite 1, Leander, TX 78641\n\n### Walgreens (710 N Bell Blvd)\n\nWalgreens (710 N Bell Blvd)\n\n4.8\n\nPharmacy • Baby • Convenience • Alcohol • Electronics • Beauty Supply • Retail • Personal Care • Hardware • Pet Supplies\n\n710 N Bell Blvd, Cedar Park, TX 78613 [...] \n\n## Lali Son Fast Food\nLali Son Fast Food\n\n4.5\n\nAsian Fusion • Indian • Nepalese • Group Friendly • Fast Food\n\n1500 South Bagdad Road, Leander, TX 78641\n\n### DoubleDave's Pizzaworks (Leander)\n\nDoubleDave's Pizzaworks (Leander)\n\n4.6\n\nPizza • Wings • Salads • Sandwiches • Desserts • American • Family Friendly • Local Specialities\n\n3725 North Lakeline Boulevard, A2, Leander, TX 78641\n\n### Schlotzsky's (East Whitestone Blvd)\n\nSchlotzsky's (East Whitestone Blvd)\n\n4.6 [...] \n## Sami Sumeli Georgian European Restaurant\nSami Sumeli Georgian European Restaurant\n\n4.3\n\nEuropean • Georgian • Dumpling House\n\n401 East Whitestone Boulevard, Cedar Park, TX 78613\n\n### Four Seasons Chinese Restaurant\n\nFour Seasons Chinese Restaurant\n\n4.4\n\nChinese • Vegetarian • Seafood • Soup • Fried Foods • Asian • Asian Fusion • Rolls • Chinese\n\n1906 S Bagdad Rd, Leander, TX 78641",
+        "id": "s16"
+      },
+      {
+        "url": "https://austinot.com/romantic-restaurants-leander",
+        "title": "10 Best Romantic Restaurants Leander TX For A Date Night",
+        "host": "austinot.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Upscale Romantic Restaurants Leander\n## Veranda Bar & Restaurant\nVeranda Bar and Restaurant in Leander provides an elegant and intimate setting for a romantic evening. Their menu features refined Indian cuisine, including favorites like the nizami lamb shank or their signature butter chicken paired with fresh garlic naan.\n\nWhere: 109 N US Hwy 183, Leander, TX 78641\n\nOperating Hours: Monday CLOSED | Tuesday – Sunday 11:00 am- 2:30 pm & 4:00 pm – 10:00 pm [...] \n\n## The Grove Wine Bar & Kitchen\nRomantic Restaurants Leander - The Grove Wine Bar & Kitchen\n\nImage credit: The Grove Wine Bar & Kitchen\n\nThe Grove Wine Bar and Kitchen in Cedar Park near Leander offers a romantic atmosphere with a beautiful oak-shaded patio and a New American menu. Enjoy a custom wine flight paired with their popular bruschetta sampler or crispy brussels sprouts. [...] \n# Affordable Date Spots in Leander\n## Blue Corn Harvest Bar & Grill\nWhere: 11840 Hero Way W Bldg A, Leander, TX 78641  \nOperating Hours: Monday – Thursday 11:00 am – 9:00 pm | Friday 11:00 am – 10:00 pm | Saturday 10:00 am – 10:00 pm | Sunday 10:00 am – 9:00 pm\n\n### House of Chettinad\n\nHouse of Chettinad in Leander provides a sophisticated and romantic setting for enjoying the complex, spice-forward flavors of southern India. Consider ordering the signature chettinad chicken curry with a side of flaky, house-made parotta.",
+        "id": "s17"
+      },
+      {
+        "url": "https://austinstaysweird.com/best-restaurants-in-leander-tx",
+        "title": "The Top-Rated Restaurants in Leander",
+        "host": "austinstaysweird.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Lali Son Fast Food: Indian & Nepali Cuisine\nFor a dining experience in Leander that is a cut above the rest, Lali Son: Nepalese Restaurant is a must-visit. With its fresh veggies, good seasoning, helpful staff, and dishes that are both spicy and yummy, this restaurant earns its place among the best in Leander.\n\nYou might also want to check out the best restaurants in Bastrop.\n\n## Blue Corn Harvest Bar and Grill Leander\n\n11840 Hero Way W Bldg A, Leander, TX 78641\n\n☎️\n\n+1512-337-7633\n\n🌐 [...] \n# La Tapatia Mexican Restaurant and Bar\n651 N US-183 Ste 310, Leander, TX 78641\n\n☎️\n\n+1512-259-5019\n\n🌐\n\nWebsite\n\nDuring my recent visit to La Tapatia Mexican Restaurant and Bar, I was greeted with vibrant decor and a warm atmosphere that instantly set the tone for a delightful meal. Their authentic taco al pastor was bursting with flavor, complemented perfectly by a zestful salsa that had just the right kick. The attentive staff added to the overall charm, ensuring my glass was never empty. [...] For those seeking a festive dining experience, this gem in Leander is a must-try. Whether you're there for a casual lunch or a lively evening out, La Tapatia never disappoints!\n\nYou might also want to check out the best restaurants in Northwest Austin.\n\n## Sky Asian Fusion\n\n1825 Crystal Falls Pkwy #100, Leander, TX 78641\n\n☎️\n\n+1737-379-5788\n\n🌐\n\nWebsite\n\nTucked away in the vibrant heart of Leander, Sky Asian Fusion is a delightful culinary oasis.",
+        "id": "s18"
+      },
+      {
+        "url": "https://www.doordash.com/en/store/leander-quick-stop-indian-&-nepalese-restaurant-leander-31459366",
+        "title": "Order Leander Quick Stop Indian & Nepalese Restaurant - Leander, TX Menu Delivery [Menu & Prices] | Leander - DoorDash",
+        "host": "doordash.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Home\n\n/\n\nLeander\n\n/\n\nIndian\n\n/\n\nLeander Quick Stop Indian & Nepalese Restaurant\n\nLeander Quick Stop Indian & Nepalese Restaurant\n\n# Leander Quick Stop Indian & Nepalese Restaurant\n\nStore Info\n\n---\n\nChecking if the site connection is secured...\n\n4.3(200+)•\n\nDashPass•\n\nAsian\n\n•\n\nStore Info\n\nDashPass\n\n4.3(200+)•\n\n$$•Asian\n\nFull Menu\n\n11:00 am - 9:40 pm\n\n## Featured Items\n\n$0 delivery fee, first order\n\npricing & fees\n\nto see delivery time\n\n## Featured Items\n\nClassic Tikka Masala\n\n$11.09$13.86 [...] \n\n20% off\n\nChicken 65\n\n$8.42$10.53\n\n20% off\n\nButter Chicken Supreme\n\n$14.41\n\nPaneer Butter Masala\n\n$11.09$13.86\n\n20% off\n\nChicken Biryani Delight\n\n$10.64$13.30\n\n20% off\n\nNaan\n\n$3.31\n\n•100% (9)\n\n#3 Most liked\n\nReviews200+ ratings • 30+ public reviews\n\n4.3\n\nof 5 stars\n\nT\n\nThien S\n\n40 contributions\n\nLoved\n\n• 3/22/25\n\n• DoorDash order [...] \n## chips and Fries\n## Vegetarian Appetizers\n\n## Non-Veg Appetizer Specials\n\n## Biryani Special\n\n## Indo-Chinese Specialties\n\n## Non-Vegetarian Curries\n\n## Vegetarian Curries\n\n## Breads & Rice\n\n## Desserts & Drinks\n\nPrices on this menu are set directly by the Merchant.",
+        "id": "s19"
+      },
+      {
+        "url": "https://desikebab.com/menu/a95d3eef-db5b-4197-b704-1ed9d5c10c38",
+        "title": "Menu – Desi Dhaba (Kebab), Indian restaurant Leander",
+        "host": "desikebab.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Skip to content\n\nBack\n\nDesi Dhaba (Kebab) cover\n\nDesi Dhaba (Kebab) logo\n\n# Desi Dhaba (Kebab)\n\nSavor Authentic Desi Flavors – From Spicy Kebabs to Rich Curries!\n\n20% off on orders above $120.00\n* Desi Appetizer\n* Desi Kabab Special (BBQ)\n* Desi Curry Special\n* Desi Breads Specal\n* Rolls & Burger\n* Desi Handi Biryani [...] \nDESI APPETIZER\n\n## Chicken Nuggets\n\n$8.39\n\nbest Chicken Nuggets in Leander\n\nDESI KABAB SPECIAL (BBQ)\n\n## Paneer Tikka\n\nPopular\n\nVegetarian,\n\n$13.64\n\nbest Paneer Tikka in Leander\n\n## Tandoori Soya Chaap\n\n$13.64\n\nbest Tandoori Soya Chaap in Leander\n\n## Murgh Tikka Tandoori Chicken\n\nPopular\n\n$14.69\n\nbest Murgh Tikka Tandoori Chicken in Leander\n\n## Lamm Bihari Boti\n\nPopular\n\n$14.69\n\n## Mix Kabab Grill\n\nPopular\n\nTandoori, seek, tikka mix\n\n$31.49\n\nbest Mix Kabab Grill in Leander\n\nDESI CURRY SPECIAL [...] \n\n## Murgh Makhani\n\n$14.69\n\nbest Murgh Makhani in Leander\n\nDESI BREADS SPECAL\n\n## Rumali Roti\n\nbest Rumali Roti in Leander\n\nROLLS & BURGER\n\n## Chicken Burger\n\nMinced Chicken patties with special sauce\n\n$8.39\n\nbest Chicken Burger in Leander\n\nDESI HANDI BIRYANI\n\n## Veg Handi Biryani\n\nA fragrant and flavorful rice dish cooked in a pot (handi) with assorted vegetables, aromatic spices, and herbs, offering a delectable vegetarian twist to the classic biryani",
+        "id": "s20"
+      },
+      {
+        "url": "https://order.fourseasonsleander.com/menu",
+        "title": "All Menu Items - Four Seasons - Leander",
+        "host": "order.fourseasonsleander.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "20 and Cilantro Sm.: $2.95 Lg.: $7.95. Fried Veg Egg Roll (2 pc) $3.50. Crab Rangoon (6 pcs) $7.95 A5. Original: $8.95 Sesame: $10.45 Salt & Pepper: $10.45.",
+        "id": "s21"
+      },
+      {
+        "url": "http://lalisonfastfoods.com",
+        "title": "LALI SON FAST FOOD – Indian restaurant Leander",
+        "host": "lalisonfastfoods.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# LALI SON FAST FOOD\n## Enjoy Our Specialties\n$12.47\n\n$12.47\n\nbest Chilly Momo (Chicken) in Leander\n\nChilly Momo (Chicken)\n\nSteamed chicken momo stir-fried in bell peppers, onions, chilies, and house special sauce (Spicy).\n\n$12.47\n\n$12.47\n\nbest Schezwan Noodles (Veg) in Leander\n\nSchezwan Noodles (Veg)\n\n$11.96\n\n$11.96\n\nbest Chicken 65 in Leander\n\nChicken 65\n\nHistorical Indian spicy deep-fried boneless chicken cube tossed in special chef sauce.\n\n$10.39\n\n$10.39\n\nbest Vegetable Samosas in Leander\n\nVegetable Samosas [...] $13.51\n\n$13.51\n\nbest Lamb Tikka Masala in Leander\n\nLamb Tikka Masala\n\nPopular Indian dish, oven grilled boneless lamb cooked in creamy tomato sauce (Kids-Friendly).\n\n$14.55\n\n$14.55\n\nbest Butter Chicken in Leander\n\nButter Chicken\n\nOur take on the world's most famous chicken dish cooked in tomato and butter gravy (Kids-Friendly).\n\n$14.55\n\n$14.55\n\nbest Lamb Kadai in Leander\n\nLamb Kadai [...] \n\nDish prepared with boneless lamb, onions, bell peppers, tomatoes, ginger, garlic, fresh ground spices, and herbs.\n\n$14.55\n\n$14.55\n\nbest Lamb Saag in Leander\n\nLamb Saag\n\n$14.55\n\n$14.55\n\nbest Lamb Vindaloo in Leander\n\nLamb Vindaloo\n\n$14.55\n\n$14.55\n\nbest Paneer butter masala in Leander\n\nPaneer butter masala\n\nRich and creamy curry with tender paneer cubes simmered in a buttery tomato-based gravy\n\n$13.51\n\n$13.51\n\nbest Rumali roti in Leander\n\nRumali roti\n\n$3.11\n\n$3.11",
+        "id": "s22"
+      },
+      {
+        "url": "https://restaurantguru.com/Conejos-Tex-Mex-Cantina-Leander",
+        "title": "Conejos Tex-Mex Cantina Leander, Leander - Restaurant menu, prices and reviews",
+        "host": "restaurantguru.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Conejos Tex-Mex Cantina Leander\n## Visitors' reviews on Conejos Tex-Mex Cantina Leander\nstars\n\nFirst time here and it did not disappoint. Our waitress was so friendly and recommended the perfect dishes for us to try! The Birria Tacos were delicious and my husband really enjoyed his Brisket Enchiladas. The Espresso Martini was icing on the cake. Will def come back!   Meal type:  Dinner    Price per person:  $10–20    Food:  5    Service:  5    Atmosphere:  5\n\nCarlos Ramirez     Request content removal    \n\nCarlos Ramirez a month ago on Google\n\nstars [...] It is family friendly, my son and enjoyed the kids burger and fries To top it all off, Abe the manager was so helpful with our decision and even send us the creme cheese stuff churros with ice cream! That was the cherry on top for our experience. 10/10 Stars The chefs, cooks and all the staff deserve a good Christmas bonus!   Meal type:  Lunch    Price per person:  $20–30    Food:  5    Service:  5    Atmosphere:  5\n\nChris     Request content removal    \n\nChris 2 months ago on Google\n\nstars [...] . If Conejos is really busy, grab a seat next door and reach for the Al la Carte fish enchiladas while you enjoy some of the best margaritas in the area.\n\nC\n\nResponse from the owner 2 months ago\n\nGreat review! what happed to that 5th Star!! We are drowning in our own tears!\n\nShow replies (1)arrow\n\nAll reviews\n\n+1 512-548-5121\n\n$$$$    Price range per person $10-$30\n\n2082 N US Hwy 183 Ste 150\n\nLeander, Texas, USA\n\nAddress\n\n2082 N US Hwy 183 Ste 150, Leander, Texas, USA\n\nFeatures",
+        "id": "s23"
+      },
+      {
+        "url": "https://leanderlocalguide.com/r/little-beijing-restaurant/menu",
+        "title": "Little Beijing Restaurant Menu with Prices, Leander TX",
+        "host": "leanderlocalguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Little Beijing RestaurantMenu\n## Appetizers\n* Edamame$6\nSteamed baby soybeans, sea salt\n* Cheese Puffs$6\nStar shape wonton, cream cheese, celery\n* Chicken Lettuce Wraps$10\nChicken, snow pea, carrot, onion, zucchini, romaine\n* Vegetable Egg Roll$2\nMushroom, cabbage, carrot, wonton\n* Chicken Egg Roll$2\nChicken, mushroom, carrot, cabbage, wonton\n* Pork Egg Roll$2\nPork, mushroom, carrot, cabbage, wonton\n* Dumplings$9\nChicken & scallion\n* Chicken Wings$12\n## Soups\n\nSmall 8 oz / Medium 16 oz / Large 32 oz, priced 3 / 5 / 8 [...] \n* Hot & Sour Soup$3/5/8\nMushroom, tofu, bamboo, chili, egg. Spicy.\n* Wonton Soup$3/5/8\nSeasoned chicken & vegetable broth\n* Egg Drop Soup$3/5/8\nWispy beaten eggs in seasoned broth\n* Lemon Grass Soup$15\nShrimp, bell pepper, carrot, broccoli, cabbage, mushroom, pineapple, zucchini, basil, jalapeno. Spicy, 32 oz only.\n* Soup & Egg Roll Combo$4 [...] \n## Sides\n* Fried Rice$5\n* Steamed Rice$4\n* Lo Mein$7\n* Steamed Vegetables$4\n* Crispy Noodles$2\n## Beverages\n* Canned Soda & Bottled Water\nTranscribed from the printed menu(July 2026). Prices drift and specials rotate; the kitchen has the final word. Spotted a change? Tell meand I'll fix it.\n\n## 📋 The receipts\n\nThe actual menu, straight from the counter. Tap to zoom.\n\nSo, is it any good?\n\nRead the Little Beijing Restaurant review →",
+        "id": "s24"
+      },
+      {
+        "url": "https://bellaseraofleander.com/leander-bella-sera-of-leander-food-menu",
+        "title": "Food Menu - Bella Sera of Leander",
+        "host": "bellaseraofleander.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Appetizers Mussels Marinara $12.99 Mozzarella Caprese $11.99 Soups Pasta Fagioli $9.99 Minestrone Soup $9.99 Pasta Favorites Served w/ Caesar Salad | DINE IN or",
+        "id": "s25"
+      },
+      {
+        "url": "https://menu-all.com/restaurants/hao-hao-leander-chinese-and-vietnamese-cuisines-pl1010607/menu",
+        "title": "Hao Hao Leander Menu - Chinese and Vietnamese Restaurant",
+        "host": "menu-all.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Hao Hao Leander - Chinese and Vietnamese Cuisines Menu\n## The full Hao Hao Leander - Chinese and Vietnamese Cuisines menu\n### Lunch + All Day - Soup\nVietnamese hot & sour soup (canh chua) featuring choice of protein, pineapple, cabbage, celery, jalapeno, tomato, bean sprouts, and basil. Served with choice of steamed or fried rice. Sub rice vermicelli for 2.75\n\nHand-made pork wontons in our clear chicken broth with celery and bamboo slices.\n\nOur flavorful hot & sour soup features bamboo, egg, and tofu in our house-made chicken broth. [...] \n## Prices & availability\nPrices, seasonal specials, menu categories, and availability at Hao Hao Leander may change over time. Item-level prices are not detailed for all dishes, so confirming current costs and availability when ordering is advisable.\n\nDining fit\n## This menu is good for\n- Lunch\n- Dinner\n- Solo Dining\n- Family-friendly\n- Comfort Food\n- 25 min to 1 hr stay\nAbout this menu [...] \n## What to know before you order\nThe menu also provides several beverage options and highlights comfort food with healthy, vegan, and vegetarian selections. Guests typically find the ordering style convenient with counter and table service available alongside multiple dine-in and takeout service options.\n\n## Hao Hao Leander - Chinese and Vietnamese Cuisines\n\nRestaurant\n- 19392 Ronald Reagan Blvd Ste 500, Georgetown, TX 78628, United States\n- +1 512-843-4175\n- · 11:00 AM - 09:00 PM\n- $10 to $20\nMore menus",
+        "id": "s26"
+      },
+      {
+        "url": "https://www.kxan.com/studio-512/chicken-salad-chick-brings-scratch-made-favorites-community-giving-to-leander",
+        "title": "Chicken Salad Chick Opens New Leander Location With Grand Opening Giveaways",
+        "host": "kxan.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 09 Dec 2026 19:28:02 GMT",
+        "text": "Sponsored Content\n\nA fast-growing Southern favorite is expanding in Central Texas. Chicken Salad Chick has opened its newest Austin-area location in Leander, bringing its signature chicken salad flavors, seasonal treats, catering options, and community-focused giving programs to local residents.\n\nThe new restaurant is now open at 1060 Hero Way, Building 2, Leander, TX 78641, marking the brand’s third location in the Austin area alongside restaurants in Pflugerville and Austin-Hancock. [...] \n# A Warm Welcome In Leander\nThe Leander restaurant team says the community has already embraced the new location.\n\nGuests, neighboring businesses, and local supporters have helped make the restaurant feel right at home, and the team says they look forward to getting to know regular customers while becoming a gathering place for lunch, dinner, and special occasions.\n\nThe restaurant is open Monday through Saturday from 10 a.m. to 9 p.m. and is closed on Sundays. [...] \n\n# Grand Opening Celebrations Ahead\nChicken Salad Chick celebrated the grand opening of its new restaurant at 1060 Hero Way in Leander, Texas on December 9th, bringing its made-from-scratch chicken salads, sides, and Southern hospitality to the community.\n\nHighlights include:\n- The first 100 guests in line receiving free chicken salad for a year\n- Daily app-exclusive deals and giveaways\n- Opportunities to support local nonprofit partner BIG LOVE Cancer Care",
+        "id": "s27"
+      },
+      {
+        "url": "https://www.facebook.com/ComingSoonTexas/posts/leander-sip-saam-thai-plans-750000-restaurant-at-northlineleander-is-getting-a-n/122285945954467505",
+        "title": "LEANDER: SIP SAAM THAI PLANS ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Leander is getting a new Sip Saam Thai restaurant ・ at 508 East San Gabriel Parkway, Suite 130. to open around early 2028 ・ at 4301 W William Cannon",
+        "id": "s28"
+      },
+      {
+        "url": "https://whatnow.com/austin/restaurants/sip-saam-thai-sets-sights-on-new-leander-location",
+        "title": "Sip Saam Thai Sets Sights on New Leander Location",
+        "host": "whatnow.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "Sip Saam Thai is preparing to open a new location at 508 E. San Gabriel Parkway, Suite 130, in Leander, according to a project filing with the Texas Department",
+        "id": "s29"
+      },
+      {
+        "url": "https://www.instagram.com/p/Df7qtvlF4ou",
+        "title": "Crystal Falls Town Center 3501 N Lakeline Blvd. Suite 11",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Leander Limelight is featuring new businesses around Leander. Projected Completion: May 2027 🔹Learn. The proposed restaurant is scheduled to begin construction",
+        "id": "s30"
+      },
+      {
+        "url": "https://www.facebook.com/CityofLeander/posts/whats-new-in-leanderleander-limelight-is-featuring-new-businesses-around-leander/1451766553802833",
+        "title": "Kikko Ramen & Poke opening in Leander TX 2027",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Kikko Ramen & Poke will be located at: Crystal Falls Town Center 3501 N Lakeline Blvd. Suite 110 Leander, TX. Projected Completion: May 2027 🔹Learn … located",
+        "id": "s31"
+      },
+      {
+        "url": "https://communityimpact.com/leander-liberty-hill/business/wonder-food-hall-to-open-along-hero-way-in-leander",
+        "title": "Wonder food hall to open along Hero Way in Leander | Leander - Liberty Hill | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 18 Nov 2026 21:00:00 GMT",
+        "text": "A food hall, Wonder, plans to open a new location near the H-E-B Plus in Leander.\n\n## What it offers\n\nThe business allows customers to choose dishes from different restaurants on its platform for dine-in, pick-up and delivery orders. Wonder does not charge delivery fees, according to the business's website.\n\nWonder features more than 20 restaurants that offer a variety of cuisines, including Texas-style barbecue, Mexican, Chinese, Mediterranean, Thai and Indian. [...] The business plans to expand to more than 100 locations across Texas, according to previous Community Impact reporting. Planned food hall locations include Allen, Richardson and Houston.",
+        "id": "s32"
+      },
+      {
+        "url": "https://order.linscafe2.com/tos",
+        "title": "Lin's Cafe II - Leander in TX | Terms Of Service",
+        "host": "order.linscafe2.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Tue, 17 Nov 2026 00:00:00 GMT",
+        "text": "Check out the terms of service for ordering delivery and takeout at Lin's Cafe II - Leander.",
+        "id": "s33"
+      },
+      {
+        "url": "https://www.facebook.com/groups/leandersmallbusiness/posts/3408121529360579",
+        "title": "Events in Leander and surrounding areas this week",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Sun, 06 Dec 2026 19:00:00 GMT",
+        "text": "Lots of activities this weekend! On Saturday, join Leander Pride for their monthly coffee meetup at Black Sugar Caffe in Cedar Park, and then check out The",
+        "id": "s34"
+      },
+      {
+        "url": "https://buzzforus.com/events/tx/leander/entertainment",
+        "title": "Entertainment Events in Leander, Texas - BuzzForUs",
+        "host": "buzzforus.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Tue, 17 Nov 2026 00:00:00 GMT",
+        "text": "Find upcoming entertainment events in Leander, Texas, including local gatherings, venues, and community happenings.",
+        "id": "s35"
+      },
+      {
+        "url": "https://www.parkactivity.com/texas/leander/events",
+        "title": "Leander Library Events | ParkActivity",
+        "host": "parkactivity.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Fri, 04 Dec 2026 19:00:00 GMT",
+        "text": "Upcoming Leander Public Library events.",
+        "id": "s36"
+      },
+      {
+        "url": "https://www.eventhound.com/leander-tx/best/saturday-events",
+        "title": "Best Saturday Events in Leander, TX",
+        "host": "eventhound.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "text": "Looking for the best saturday events in Leander, TX? Explore top-rated places, specials, events, deals, and local favorites on EventHound.",
+        "id": "s37"
+      },
+      {
+        "url": "https://indulgelocal.com/LeanderTX?page=calendar",
+        "title": "Leander | InDulgeLocal",
+        "host": "indulgelocal.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Fri, 04 Dec 2026 19:00:00 GMT",
+        "text": "No published events for this selection. Find your local. One region. Many communities. Currently exploring Leander. Cedar Park ↗Georgetown ↗Liberty Hill",
+        "id": "s38"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/Jiz2Ih8ml7Le",
+        "title": "Leander ApS",
+        "host": "tavily.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "# Leander ApS\nID: Jiz2Ih8ml7Le\nWebsite: www.leander.com\nHeadquarters: Silkeborg, Denmark\nLinkedIn: www.linkedin.com/company/leander-a-p-s · 1,835 followers\nIndustry: Furniture and Home Furnishings Manufacturing\nIndustry codes: SIC 50, 502, NAICS 42, 423\nCompany type: Privately Held\nParent company: Bare Collective (barecollective.com/)\nFounded: 1998\nBusiness model: B2C\nSaaS: no [...] \nSocial profiles: www.facebook.com/leander.furniture, www.facebook.com/leanderfurniture, www.crunchbase.com/organization/leander-4db6, www.instagram.com/leander.furniture, www.youtube.com/channel/ucyy_smf2-qacbgydkgsipya\nPhone: 45-86-86-90-88\nDescription: Leander is a Danish furniture manufacturer designing high-quality furniture for children that unites functionality and aesthetics. It all started in 1998 by Stig Leander and the idea of the cradle. [...] Stig Leander’s ability to see and unite shape and function has created a unique range of furniture for children. A range that is strong enough to stand alone - and a range that is much more than merely furniture. Today Leander is an international furniture manufacturer designing furniture for children. We believe in shape, function and honest materials. And that the best ideas emerge from a need; a problem that needs to be solved. We still keep to the same design philosophy it all began with.",
+        "id": "s39"
+      },
+      {
+        "url": "https://communityimpact.com/northwest-austin/transportation/road-extensions-tolls-and-bridges-6-austin-metro-transportation-updates",
+        "title": "6 Austin metro transportation updates to know | Northwest Austin | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Mon, 07 Dec 2026 20:05:00 GMT",
+        "text": "Check out the latest transportation project updates across the Austin metro.\n\n## Upcoming projects\n\nProject: The project will expand Leander Road, from Southwest Bypass to Norwood Drive in Georgetown, to four lanes.\n\nUpdate: As of September, all right of way has been acquired and utilities are continuing to be relocated. The Texas Department of Transportation will begin construction next October.",
+        "id": "s40"
+      },
+      {
+        "url": "https://georgetowntexas.gov/transportation/street_closures.php",
+        "title": "Street and Lane Closures",
+        "host": "georgetowntexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "List of Traffic Conditions, Road & Lane Closures. Updated Dec. 10, 2026. Church Street lane closures with flaggers for milling and paving work from 18th",
+        "id": "s41"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DgvGt-Dh0uB",
+        "title": "City of Anna, Texas on Instagram: \"🚦 It’s been a busy week for roadway updates, Anna! We’ve got more good news to share! TxDOT began co…\"",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 09 Dec 2026 17:22:58 GMT",
+        "text": "# City of Anna, Texas on Instagram: \"🚦 It’s been a busy week for roadway updates, Anna! We’ve got more good news to share! TxDOT began co…\"\n\n🚦 It’s been a busy week for roadway updates, Anna!\n\nWe’ve got more good news to share! TxDOT began construction this week on a new traffic signal at Rosamond Parkway and US 75, near Kroger.\n\nThe signal is expected to be completed by summer 2027 and will help improve safety and traffic flow for everyone traveling through the area. [...] We’re excited to see work underway and will keep our neighbors updated as the project moves forward!\n\n[Image: Video by City of Anna, Texas on December 09, 2026. May be an image of lighting, road and text.]\n- Author: @cityofanna (City of Anna, Texas) (verified)\n- Posted: 2026-12-09T17:22:58+00:00\n- Type: clips\n- Audio: cityofanna\n- Likes: 72\n- Comments: 2",
+        "id": "s42"
+      },
+      {
+        "url": "https://www.facebook.com/lagovistapd/posts/traffic-update-the-roadway-has-reopened-to-trafficwe-appreciate-everyones-patien/1650660787089236",
+        "title": "Lago Vista Police Department on Facebook: \"TRAFFIC UPDATE 🚧 The roadway has reopened to traffic. We appreciate everyone’s patience and understa…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Mon, 07 Dec 2026 17:31:14 GMT",
+        "text": "# Lago Vista Police Department on Facebook: \"TRAFFIC UPDATE 🚧 The roadway has reopened to traffic. We appreciate everyone’s patience and understa…\"\n\nTRAFFIC UPDATE 🚧\n\nThe roadway has reopened to traffic.\n\nWe appreciate everyone’s patience and understanding during this morning’s road closure.\n\nAs always, please drive safely!\n- Author: Lago Vista Police Department\n- Posted: 2026-12-07T17:31:14+00:00\n- Reactions: 2\n- Comment count: 0\n- Shares: 0\n- Privacy: Public",
+        "id": "s43"
+      },
+      {
+        "url": "https://www.facebook.com/kaaltv/posts/austins-three-year-i-90-bridge-project-reached-a-milestone-with-the-opening-of-i/1489216753325692",
+        "title": "ABC 6 News - KAAL TV on Facebook: \"Austin’s three-year I-90 bridge project reached a milestone with the opening of its eighth and final…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Fri, 11 Dec 2026 18:12:03 GMT",
+        "text": "- Author: ABC 6 News - KAAL TV\n- Posted: 2026-12-11T18:12:03+00:00\n- Shared link: \n- Links: \n- Reactions: 128\n- Comment count: 16\n- Shares: 8\n- Privacy: Public [...] \n\n# Comments\n- ABC 6 News - KAAL TV: \n- Brian Schulz: Glad we made it\n- Madelyn Dolch: 🙌\n- Judy Dugan: Thank you🥰 Great job\n- Becky Hines: Yay!!\n- Suzanne Wiseman Stowell: Now to fix the I90 roads that were torn to shreds during this project… they are a mess\n- Kalle Akkerman: I cried today..\n- Christina Stephens: Yea\n- Lorraine Schewe: Great [...] \n- Jeffrey Hovland: It looks awesome 😎\n  - Mary Fleming Kruger: Suzanne Wiseman Stowell Just where are they \"torn to shreds\"? I have not encountered any problems on I-90 from the east end to the west end of Austin.\n  - Erica Oleson: Suzanne Wiseman Stowell 💯\n  - Holly Jeannétte: Suzanne Wiseman Stowell Where are you seeing these shredded roads? They’ve covered over every bit of damage that was done. Granted, the concrete sections look silly, but they’re smooth.",
+        "id": "s44"
+      },
+      {
+        "url": "https://www.statesman.com/business/real-estate/article/leander-homes-for-sale-weslynn-giddens-ranch-22535724.php",
+        "title": "New 700-home Leander neighborhood is being built around old oak trees",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+        "text": "# The Giddens family ranch is becoming Weslynn, a 584-acre community planned around existing hills and live oaks.\nAdd Us\n\n%26utm_source%3Dfacebook.com%26utm_medium%3Dreferral)%26utm_source%3Dt.co%26utm_medium%3Dreferral&text=100-year-old%20Leander%20ranch%20becomes%20a%20700-home%20neighborhood%20%E2%80%94%20with%20one%20request%20from%20grandma&via=statesman)%26utm_source%3Dbsky.app%26utm_medium%3Dreferral)\n\nImage 1: Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027. [...] Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027.\n\nRandolph Texas Development\n\nWhen the Giddens family was clearing land for crops in what is now west Leander, the family’s grandmother drew a line at the trees around her house.\n\nImage 2\n\nVideo 1\n\nKeep Watching\n\n“Don’t touch my trees,” developer Randy Rollo said, recalling the story he was told about the ranch.\n\nAdvertisement [...] Today, Weslynn’s entrance at 15000 Hero Way West is about five miles from the 183-A tollway and Northline, the 116-acre development intended to give Leander a new downtown. Retail and restaurant space is in the works there, and the city says construction on a Rooms To Go showroom along the toll road is expected to start in January.",
+        "id": "s45"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgX69ZaDYFp",
+        "title": "Leander continues to grow, and its latest development is bringing ...",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "Leander is getting a new downtown… and there's a lot to talk about. Meet Northline, a 116-acre development bringing new restaurants, shops, gathering spaces,",
+        "id": "s46"
+      },
+      {
+        "url": "https://www.facebook.com/communityimpactatx/posts/leanders-northline-development-is-getting-its-first-phase-of-retail-with-shops-a/1777048121096786",
+        "title": "Leander's Northline development is getting its first phase of retail ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "text": "When complete, this 115-acre mixed-use project will include shopping, dining, housing, and a town center near Leander's Transit-Oriented Development area,",
+        "id": "s47"
+      },
+      {
+        "url": "https://theninoteam.com/blog/crystal-village-filled-up-first-leander-union-is-holding-its-patios-for-local-chefs",
+        "title": "Leander Union and Crystal Village: Crystal Falls Pkwy & 183A",
+        "host": "theninoteam.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 02 Dec 2026 05:00:00 GMT",
+        "text": "Last June, Topo Development Group architect Eileen Wright told the Austin American-Statesman that Leander Union's courtyards would have furniture under the oak trees so \"anyone can grab a coffee and sit there.\" The buildings are finished. City officials and business leaders held the completion ribbon-cutting on Oct. 21 at the 13-acre project just east of Crystal Falls Parkway and 183A Toll. The coffee is still coming. [...] \n# The Southeast Corner Leased to Names Leander Already Knew\nCrystal Village sits at the southeast corner of the 183A Tollway and East Crystal Falls Parkway. The Statesman identifies its developer as Alaska-based Koniag Inc. Its tenants have opened one at a time over almost three years: [...] \n# Across the Parkway, the Buildings Came Before the Menus\nLeander Union is a different kind of project, and its numbers show it. Topo Development Group's 155,000-square-foot development at 10860 E. Crystal Falls Parkway spreads 10 buildings across 13.8 acres, with trails between them under oak trees, the Statesman reported. Its project registration with the Texas Department of Licensing and Regulation lists an initial construction cost of $21.4 million. Topo is the Austin firm behind Springdale General in East Austin.",
+        "id": "s48"
+      },
+      {
+        "url": "https://www.facebook.com/CityofLeander/posts/city-hall-groundbreakingthe-city-of-leander-plans-to-lease-approximately-40000-s/1473661471613341",
+        "title": "The City of Leander, Texas on Facebook: \"City Hall Groundbreaking The City of Leander plans to lease approximately 40,000 square feet in a 95…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:21:08.896Z",
+        "publishedDate": "Wed, 09 Dec 2026 22:19:27 GMT",
+        "text": "# The City of Leander, Texas on Facebook: \"City Hall Groundbreaking The City of Leander plans to lease approximately 40,000 square feet in a 95…\"\n\nCity Hall Groundbreaking\nThe City of Leander plans to lease approximately 40,000 square feet in a 95,000-square-foot commercial office building in the Northline development for 10 years. The space will accommodate city offices, City Council chambers, and a temporary City Hall.\nCompletion is anticipated in 2028.\n\n[Image: May be an image of text] [...] \n- Author: The City of Leander, Texas\n- Posted: 2026-12-09T22:19:27+00:00\n- Shared link: \n- Links: \n- Reactions: 55\n- Comment count: 16\n- Shares: 7\n- Privacy: Public [...] \n# Comments\n- Christine J H Glover: So happy you'll finally have the space you need to run our growing city's needs and prepare for the future!!\n- Keshia Contreras: Exciting news for Leander!! 🥳\n- Live Dane: Well deserved!\n- Merry Motley: Where’s the entertainment ?\n- Alona Robinson: We don’t need any more commercial buildings until the ones that we do have get filled. Stop taking up land for empty strip malls.\n- Shanan Shepherd: The City outgrew its existing facilities years ago. This will be a good thing!",
+        "id": "s49"
+      }
+    ],
+    "laneStatus": {
+      "compliance": "ok",
+      "competitor": "ok",
+      "demand": "ok"
+    },
+    "verification": {
+      "confirmed": 0,
+      "unconfirmed": 11,
+      "removed": 5,
+      "conflicts": []
+    },
+    "headline": "Existing Leander restaurant: lock down permit paperwork and fill the delivery and evening gaps before new competitors open"
+  }
+}

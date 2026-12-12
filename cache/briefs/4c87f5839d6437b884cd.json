@@ -1,0 +1,570 @@
+{
+  "savedAt": "2026-12-12T19:06:49.372Z",
+  "requestKey": "4c87f5839d6437b884cd",
+  "brief": {
+    "id": "9a59b19b-fdf1-4864-91f1-22ea192f6f6e",
+    "generatedAt": "2026-12-12T19:06:34.193Z",
+    "fromCache": false,
+    "profile": {
+      "businessCategory": "Cafe",
+      "businessDescription": "Cafe",
+      "neighborhood": "East Austin",
+      "city": "Austin",
+      "county": "Travis County",
+      "state": "TX",
+      "stage": "opening",
+      "confidence": "high"
+    },
+    "compliance": [
+      {
+        "order": 1,
+        "agency": "Texas Secretary of State / Comptroller (entity setup and franchise tax)",
+        "requirement": "No general Texas business license; LLCs must file annual franchise tax report and Public Information Report",
+        "timing": "By May 15 each year",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "order": 2,
+        "agency": "Texas Comptroller",
+        "requirement": "Sales tax permit if selling taxable goods or services (free)",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "order": 3,
+        "agency": "City of Austin Development Services",
+        "requirement": "Certificate of Occupancy for commercial space before opening to customers",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "order": 4,
+        "agency": "Austin Public Health",
+        "requirement": "Fixed food establishment plan review and pre-opening inspection",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "order": 5,
+        "agency": "Austin Public Health",
+        "requirement": "Food establishment operating permit, renewed annually",
+        "fee": "$309 (annual gross sales $0-$49,999; effective Oct 1 2025)",
+        "timing": "Expires 1 year from issuance; renewal notice mailed 45 days prior",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "order": 6,
+        "agency": "Texas Alcoholic Beverage Commission",
+        "requirement": "TABC permit only if serving beer, wine, or spirits",
+        "link": "tabc.texas.gov",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s5",
+          "s2"
+        ]
+      },
+      {
+        "order": 7,
+        "agency": "City of Austin Right of Way Management",
+        "requirement": "Sidewalk Cafe/Outdoor Seating permit only if using public sidewalk or street for seating",
+        "timing": "About 6 to 12 weeks review",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s3",
+          "s1"
+        ]
+      }
+    ],
+    "complianceMessage": "Could not confirm official requirements. These notes are general and not confirmed.",
+    "competitors": [],
+    "observedGaps": [],
+    "competitorMessage": "Limited public data for this neighborhood. Showing businesses with their own sites.",
+    "demand": [
+      {
+        "item": "St. James Missionary Baptist Church plans 85 apartments (about half income-restricted) with ground-floor commercial space and outdoor gathering areas near 3417 E. MLK Blvd; more residents and foot traffic long-term, but still at rezoning stage, so construction is likely years away and commercial space could also compete with a new cafe",
+        "effect": "unknown",
+        "sourceIds": [
+          "s16"
+        ]
+      }
+    ],
+    "gap": {
+      "text": "Partially supported: No competitor, pricing, or local-demand findings were returned, and no listed requirement is source-confirmed; the only demand signal (a church housing project near 3417 E. MLK) is still at rezoning and years from construction.",
+      "sourceIds": [
+        "s16",
+        "s5"
+      ]
+    },
+    "actions": [
+      {
+        "action": "Ask Development Services whether the space's zoning and Certificate of Occupancy allow cafe use before signing the lease or opening",
+        "because": "Sources list a CO as needed for commercial space and recommend confirming use, change-of-use, and building permits at the address; none of this is confirmed for your site.",
+        "sourceIds": [
+          "s5",
+          "s1"
+        ]
+      },
+      {
+        "action": "Contact Austin Public Health about plan review, the pre-opening inspection, and the annual food establishment operating permit",
+        "because": "Sources say food businesses need plan review, a pre-opening inspection, and an annual permit; one source lists $309 for $0-$49,999 gross sales (effective Oct 1 2025), but it is not confirmed with the agency.",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "action": "Set up state filings: a free Texas sales tax permit if selling taxable items, plus the franchise tax report and Public Information Report if you are an LLC",
+        "because": "Sources say LLCs must file both reports by May 15 each year, even with zero revenue, and a sales tax permit is free if you sell taxable goods or services.",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "action": "Decide now whether you will serve alcohol or use sidewalk seating, and start the TABC or Right of Way permit early if yes",
+        "because": "TABC permits are state-issued and only needed for alcohol; a sidewalk cafe permit takes about 6-12 weeks, needs a $10,000 bond and insurance, and applies only with outdoor seating.",
+        "sourceIds": [
+          "s5",
+          "s3",
+          "s2"
+        ]
+      },
+      {
+        "action": "Partially supported: Do not build the opening plan around the St. James housing project, but track its rezoning",
+        "because": "It would add 85 apartments with ground-floor commercial space, but it is only at rezoning stage, so foot traffic is distant and the new commercial space could compete.",
+        "sourceIds": [
+          "s16"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://businesslicenseguide.com/austin-tx-business-license-guide",
+        "title": "Austin, TX Business License Guide",
+        "host": "businesslicenseguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "| Business activity | Austin office or check | Why it matters |\n---\n| Restaurant, cafe, food shop, or food processor | Austin Public Health fixed food establishments | Food businesses may need plan review, a pre-opening inspection, an operating permit, and annual renewal. |\n| Food truck, trailer, or pushcart | Texas DSHS statewide mobile food license; Austin Fire and local land-use offices when applicable | Since July 1, 2026, a DSHS license and prelicensing inspection apply statewide. A stationary stand, booth, or kiosk may fall under a different food category. Local fire, location, parking, event, restroom, and other operating rules can still apply. | [...] ## Phone and email scripts\n\nUse these short scripts when you contact an agency. Replace the brackets with your facts.\n\nAustin Development Services script\n\nHello. I plan to operate a \\[business type] at \\[address]. Before I sign a lease or open, can you tell me whether the current zoning and Certificate of Occupancy allow this use? Should I check change of use, site plan, building, sign, trade, or other permits?\n\nAustin Public Health food script\n\nHello. I plan to operate a \\[restaurant, cafe, food shop, temporary booth, farmers market booth, or other fixed or temporary food activity] at \\[location]. Which Austin Public Health application, plan review, inspection, fee schedule, food manager, or other step should I complete before I operate?\n\nTexas DSHS mobile food script [...] ### Mobile food vendors: the July 2026 state system\n\nAustin Public Health stopped issuing mobile food vendor permits after June 30, 2026. Texas DSHS now uses three mobile-food license types. Type I is for lower-risk operations such as prepackaged snacks or ice cream; Type II covers limited time-and-temperature-controlled food or prepared-to-order service; and Type III covers fuller cooking, holding, and service operations.\n\n- Type I: $309 application fee; no separate prelicensing inspection fee listed.\n- Type II: $618 application fee plus a $400 prelicensing inspection fee.\n- Type III: $876 application fee plus a $500 prelicensing inspection fee.",
+        "id": "s1"
+      },
+      {
+        "url": "https://www.avalara.com/us/en/learn/licenses/texas/austin.html",
+        "title": "Austin, TX, Business Licenses and Permits.",
+        "host": "avalara.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "On top of your business license, you may need a food service license for your restaurant in Austin. These licenses are often issued by the health department in your area. After you’ve gotten your food service license in Austin, the health department will start making inspections of your business.\n\nIf your cafe or restaurant in Austin serves any kind of beer, wine, cider, or spirits, you’re likely going to need some type of beverage alcohol license. Your Austin cafe or restaurant may require a general license for all types of alcoholic beverages, or a license just for beer and wine. Decide what drinks your business plans to sell, and learn the licenses you need to maintain compliance. [...] Construction sites can be potentially dangerous places. Due to the inherent hazards that come with some jobs, there may be safety permits required to operate your construction business in Austin. Safe work permits are frequently required by OSHA in addition to any local construction permits in Austin.\n\nConsiderations when acquiring licenses/permits for restaurants in Austin.\n\nYou’ll likely need a business license to open a cafe or restaurant in Austin. This is in addition to any other local or state licenses that may be required in Austin. [...] Avalara License Filing, starting at $499 per location \n\nLet our business license experts prepare your applications for you.\n\nKnow why you need licenses and permits in Austin\n\nSome industries are highly regulated and can require many licenses. These regulations are often in place to help protect both your business and the community. Discover why licenses and permits are so important for these industries in Austin.\n\nConsiderations when acquiring licenses/permits for construction in Austin.",
+        "id": "s2"
+      },
+      {
+        "url": "https://credentialert.com/credentials/restaurants/texas/austin",
+        "title": "Restaurant Permits in Austin, TX: Full Requirements & Costs",
+        "host": "credentialert.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "| Sidewalk Cafe and Outdoor Seating Permit (only with outdoor seating) | City | A right-of-way usage fee set by the square footage you occupy, plus a 4 percent technology surcharge, with the amounts on the FY 2025-26 right-of-way schedule; confirm with Right of Way Management at 512-978-0063. The permit also requires a right-of-way contractor license, a $10,000 performance bond, and liability insurance naming the city, including liquor liability if alcohol is served outside. | The temporary sidewalk cafe permit runs up to 5 years, then renews | [...] Fee\n\nA right-of-way usage fee set by the square footage you occupy, plus a 4 percent technology surcharge, with the amounts on the FY 2025-26 right-of-way schedule; confirm with Right of Way Management at 512-978-0063. The permit also requires a right-of-way contractor license, a $10,000 performance bond, and liability insurance naming the city, including liquor liability if alcohol is served outside.\n\nRenewal\n\nThe temporary sidewalk cafe permit runs up to 5 years, then renews\n\nProcessing\n\nAbout 6 to 12 weeks because several departments coordinate the review\n\n#### Sign Permit (only if you install exterior signage) [...] Issued by\n\nAustin Development Services, Zoning\n\nFee\n\nNo charge for a pre-development consultation at the Development Services Development Assistance Center. A formal Zoning Verification Letter carries a small fee; confirm with Development Services zoning. Austin eliminated minimum off-street parking citywide in November 2023, so no vehicle parking minimum applies, though ADA and bicycle parking still do.\n\nRenewal\n\nOne-time verification; compliance is ongoing\n\nProcessing\n\nA pre-development consultation is quick; a Zoning Verification Letter takes about 2 to 5 business days\n\n#### Sidewalk Cafe and Outdoor Seating Permit (only with outdoor seating)",
+        "id": "s3"
+      },
+      {
+        "url": "https://www.corporatelegalservices.com/business-licenses/texas/austin",
+        "title": "Austin, TX Business License — How to Apply, Fees & Requirements",
+        "host": "corporatelegalservices.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "### Licensing Office\n\nAustin Development Services\n\n6310 Wilhelmina Delco Drive\n\nAustin, TX 78752\n\n(512) 978-4000 978-4000)\n\n(/cdn-cgi/l/email-protection#9bdfc8dfd3fef7ebdbfaeee8eff2f5effee3fae8b5fcf4ed)\n\nMon-Fri 7:45 AM – 4:45 PM (PDC public counter); Mon-Thu 8:00 AM – 4:00 PM (phone/chat; Fridays unavailable for phone and chat)\n\nInformation verified as of June 10, 2026\n\n### Quick Facts\n\n## Business Licensing in Austin\n\nAustin does not require a general business license, but most businesses need specific permits. Food establishments require Austin Public Health permits. Short-term rental (STR) regulations are among the strictest in Texas, requiring a specific operating license.\n\n## Important Dates & Deadlines\n\n### Renewal Due Date [...] ### Who Is Exempt from Austin Business Licensing?\n\nProfessional services from home without customer visits may not need permits. Online-only businesses may be exempt from CO.\n\n## Austin Business License Forms\n\n### Permits\n\n### Submit a public information request\n\n### Get Information or Assistance\n\n## Fee Schedule\n\n| Fee | Amount | Period |\n --- \n| Food establishment operating permit (City of Austin, effective Oct 1 2  Food establishment operating permit (City of Austin, effective Oct 1 2025): $309 (annual gross sales $0–$49,999) | Varies | varies |\n| Child care facility | $309 | annual |\n| Qualified high-quality childcare | Varies | annual |\n| Short-term rental new license — ( license fee | $836.3 | annual |\n| Short-term rental renewal — ( renewal fee | $385.3 | annual | [...] Food establishment operating permit (City of Austin, effective Oct 1 2\n\nFood establishment operating permit (City of Austin, effective Oct 1 2025): $309 (annual gross sales $0–$49,999)\n\nChild care facility\n\nQualified high-quality childcare\n\nShort-term rental new license — ( license fee\n\nShort-term rental renewal — ( renewal fee\n\n## How CLS Helps Businesses in Austin\n\nNavigating business licensing in Austin, TX doesn't have to be complicated. CLS provides end-to-end licensing support so you can focus on what matters—running your business.\n\n### License Research\n\nWe identify every license and permit required for your specific business in Austin.\n\n### Application Filing\n\nOur specialists prepare and submit all applications, ensuring accuracy to prevent delays.\n\n### Renewal Management",
+        "id": "s4"
+      },
+      {
+        "url": "https://ortholo.com/guides/austin-business-license-requirements",
+        "title": "Austin Business License Requirements: What Your LLC Actually Needs | Ortholo",
+        "host": "ortholo.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "Food and beverage businesses:\n\n- A Food Enterprise Permit from Austin Public Health is required before operating any food establishment, food truck, or catering business within Austin city limits. Permit fees vary by business type and seating capacity.\n- All food businesses must pass a health inspection before opening and renew the permit annually.\n- Food trucks additionally need a Mobile Food Vendor Permit and must comply with Austin's commissary requirements.\n\nAlcohol sales:\n\n- Selling or serving alcohol requires a TABC permit from the Texas Alcoholic Beverage Commission — a state license applied for at tabc.texas.gov. The City of Austin does not issue a separate local liquor license.\n\nContractors and trades: [...] It depends on your business type. Common Austin permits include a Certificate of Occupancy for commercial spaces, a food establishment permit from Austin Public Health for food businesses, a TABC permit for alcohol sales, and sign permits for exterior signage. Home-based businesses with customers or employees may need a Home Occupation Permit.\n\n### What state filings does an Austin LLC need?\n\nAll Texas LLCs must file a franchise tax report and Public Information Report with the Texas Comptroller by May 15 each year — even with zero revenue. If you sell taxable goods or services, you also need a free Texas Sales Tax Permit. See our Texas LLC compliance checklist for the full list.\n\n### What happens if I open my Austin business without required permits? [...] Home-based businesses generally do not need a CO, but may need a Home Occupation Permit if customers visit the home, you employ people at the home, or the business generates significant vehicle traffic. Apply for a Home Occupation Permit through Austin Development Services.\n\nEstimated time: 2–6 weeks depending on permit type, inspection scheduling, and whether code corrections are needed.\n\n## Step 3: Check industry-specific Austin permits\n\nAustin has no general business license, but specific industries require permits from the City of Austin or Travis County:\n\nFood and beverage businesses:",
+        "id": "s5"
+      },
+      {
+        "url": "https://americanrightsguide.com/business-compliance/austin-tx/restaurant",
+        "title": "Restaurant Licensing in Austin | AmericanRightsGuide | AmericanRightsGuide",
+        "host": "americanrightsguide.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.115Z",
+        "text": "Travis County Food Service Regulations apply to food sourcing and vendor documentation. If your restaurant includes a bar or alcohol service, the Texas Alcoholic Beverage Commission (TABC) requires a license separate from your food service permit. Many Austin neighborhoods also have deed restrictions or neighborhood association requirements that may limit restaurant operations or hours. City signage permits are required if you want exterior signage (cost $25-$100). Fire Safety Inspection by Austin Fire Department is mandatory, and you must obtain a fire suppression system approval if you have a commercial kitchen.\n\n## Total Cost Breakdown [...] ## Total Cost Breakdown\n\nFirst-year costs to open a restaurant in Austin typically total $2,500-$4,200 before equipment and build-out. The Texas Food Service License costs $175-$350 and is valid for two years. The Austin Health Permit costs $150-$200 annually. The Austin Certificate of Occupancy costs $50-$150 depending on your facility size and location.\n\nZoning approval and Conditional Use Permit (if required) cost $200-$400 in application and inspection fees, though this varies by neighborhood—some zones require no permit. Fire Safety Inspection and Suppression System Approval cost $300-$600 combined. Building permits for kitchen construction and utility work can range $500-$1,500 depending on scope of work. [...] Austin's Health Permit renews annually and must be submitted to Austin Public Health before expiration. Renewal requires proof of passing your most recent health inspection (graded A, B, or C—a failing grade prevents renewal). Continuing education in food safety is not officially mandated by state law, but maintaining current ServSafe or equivalent food safety manager certification is required for compliance. If you miss the renewal deadline, your license becomes invalid and you must cease food service operations immediately. Late renewal may incur a penalty fee of $50-$100 and requires emergency inspection before reinstatement. You may renew online or in person at Austin Public Health during business hours (8 a.m.–5 p.m., Monday–Friday).\n\n## Penalties for Operating Without a Licence",
+        "id": "s6"
+      },
+      {
+        "url": "https://www.facebook.com/AustinCityParks/posts/free-east-austin-community-event-celebrating-the-holidays-with-food-games-craft-/1625041609664125",
+        "title": "Austin Parks and Recreation Department on Facebook: \"Free east Austin community event celebrating the holidays with food, games, craft activities and tak…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Tue, 08 Dec 2026 15:49:05 GMT",
+        "text": "# Austin Parks and Recreation Department on Facebook: \"Free east Austin community event celebrating the holidays with food, games, craft activities and tak…\"\n\nFree east Austin community event celebrating the holidays with food, games, craft activities and take-home treats. Bring the whole family!\n      \nSaturday, December 19, 2026\n10:00 a.m.–12:00 p.m.\nOswaldo AB Cantu \"Pan Am\" Recreation Center\n2100 E. 3rd St. 78702\n512-978-2425\n\n[Image: A family sits with Santa near a Christmas tree] [...] \n- Author: Austin Parks and Recreation Department\n- Posted: 2026-12-08T15:49:05+00:00\n- Shared link: \n- Links: \n- Reactions: 8\n- Comment count: 0\n- Shares: 4\n- Privacy: Public",
+        "id": "s7"
+      },
+      {
+        "url": "https://www.thelinehotel.com/austin/event/the-line-austin-x-fft-east-austin-studio-tour",
+        "title": "East Austin Studio Tour November 15, 2026 | The LINE Austin",
+        "host": "thelinehotel.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Sun, 15 Nov 2026 00:00:00 GMT",
+        "text": "Loading Events\n\n# The LINE Austin x FFT: East Austin Studio Tour\n\nNovember 15 | 11:00 am - 1:00 pm\n\nThe LINE Austin opens its doors for a guided exploration of its dynamic art collection in celebration of Austin Studio Tour. [...] Join us for a 30-minute walking tour through the LINE Austin, highlighting both national and local works by artists like Shepard Fairey, Manik Raj Nakra, and more. After the tour, stick around for an optional mix and mingle at Cantero, the LINE Austin’s crafted sotol cocktail bar.\n\nThis tour is part of EMERGE, Future Front Texas’ annual partnership with the LINE Austin that has generated over $75,000 in support for independent women and LGBTQ+ artists since 2017. [...] Please Note  \nThis event is free and open to the public. Space is limited to 20 guests per session and RSVP is required to attend. Future Front members may provide their name at the door for entry. Each session runs 30 minutes.\n\nFree/Per Person",
+        "id": "s8"
+      },
+      {
+        "url": "https://www.austintexas.org/things-to-do/music",
+        "title": "Live Music, Concerts & Festivals in Austin | Venue Guide",
+        "host": "austintexas.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Sat, 21 Nov 2026 03:00:00 GMT",
+        "text": "# Live Music in Austin\n## Concerts & Events\n### Mozart's Festival of Lights\n- Mozart's Coffee Roasters\n- Nov 28, 2026 - Jan 3, 2027\nMozart's Festival of Lights Peggy Stern Quartet Sue Foley // Holiday Show TMM Presents: Mike and Ian's Sidehustle Dumpstaphunk’s 5th Annual Phunksgiving w/ Uncle Roy & Spice Outlander in Concert The Peterson Brothers Live: Post-Thanksgiving Bash at The Continental Club Soulfiya, Kroywen, Sgt Remo, Krucial Rootz - Dancehall & Reggae [...] \n### Karaoke Sundays at Augustine\n- Augustine Bar\n- Nov 29, 2026 - Jan 3, 2027\nKaraoke Sundays at Augustine Project Pat w/ Hashi, Senjoo, Yoso & Derdy\n### Red Light Lit Austin\n- Something Cool Studios\nRed Light Lit Austin\n### Scarred Lips on 6th Street\n- Friends Bar\n- Nov 29, 2026 - Mar 7, 2027\nScarred Lips on 6th Street Leslie Odom, Jr. - The Christmas Tour w/ The Austin Symphony Orchestra Texas Poets Meet Texas Jazz\n### Jac With No K Live\n- Friends Bar\n- Nov 30, 2026 - Feb 1, 2027 [...] \n### Matt Hartman Tuesdays\n- The Watershed ATX\n- Dec 1, 2026 - Jan 1, 2027\nMatt Hartman Tuesdays Pretty Sick\n### Buena Vista Social Club\n- Bass Concert Hall at the University of Texas at Austin\n- Dec 1, 2026 - Dec 6, 2026\nBuena Vista Social Club The Strictly Hardly Marty Party\n### Tom Breton Live\n- Friends Bar\n- Dec 1, 2026 - Apr 6, 2027",
+        "id": "s9"
+      },
+      {
+        "url": "https://www.austintexas.gov/events?label%5BAustin+Parks+and+Recreation%5D=Austin+Parks+and+Recreation",
+        "title": "Events | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "Conley Guerrero Senior Activity Center  \n808 Nile Street  \nAustin, TX 78702  \nUnited States\n\nLamar Senior Activity Center  \n2874 Shoal Crest Ave.  \nAustin, TX 78705  \nUnited States\n\nSouth Austin Senior Activity Center  \n3911 Menchaca Rd  \nAustin, TX 78704  \nUnited States\n\nLorraine \"Grandma\" Camacho Activity Center/Holly Shores  \n35 Robert T Martinez Jr St  \nAustin, TX 78702  \nUnited States\n\nGeorge Morales Dove Springs Recreation Center  \n5801 Ainez Dr.  \nAustin , TX 78744  \nUnited States",
+        "id": "s10"
+      },
+      {
+        "url": "https://tickets.austintheatre.org/events",
+        "title": "Events | Paramount Theatre Austin",
+        "host": "tickets.austintheatre.org",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Fri, 11 Dec 2026 02:00:00 GMT",
+        "text": "Your cart has expired\n\nYour order contained expired items and your shopping cart has been emptied.\n\nClose\n\n# Upcoming Events\n\n## Change the way events are displayed\n\n## Calendar View\n\n### Display calendar by:\n\nPlease wait while we retrieve your events.\n\nPlease wait while we retrieve your events.\n\nPlease wait while we retrieve your events.\n\nPlease wait while we retrieve your events.\n\n## List View\n\n### Filter by Date Range\n\nto [...] \n\n### December 11, 2026 – December 11, 2028\nYour search did not return any results.\n\nPlease wait while we retrieve your events.",
+        "id": "s11"
+      },
+      {
+        "url": "https://www.austintexas.gov/water/news/austin-water-announces-planned-maintenance-and-road-closure-longhorn-dam",
+        "title": "Austin Water Announces Planned Maintenance and Road Closure at Longhorn Dam | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Tue, 08 Dec 2026 21:00:00 GMT",
+        "text": "Photo collage containing images of Austin Water employees, construction workers, and water infrastructure including pipes and treatment facilities.\n\nDecember 8, 2026\n\n# Austin Water Announces Planned Maintenance and Road Closure at Longhorn Dam\n\nA view of the Longhorn Dam on Lady Bird Lake\n\nPleasant Valley Road to close Dec. 12-13 [...] AUSTIN — Austin Water will conduct planned maintenance at Longhorn Dam starting Saturday, Dec. 12, through Sunday, Dec. 13, requiring a full closure of Pleasant Valley Road, including all travel lanes and sidewalks at the dam.  \nDuring the maintenance period, crews will perform inspections and change the oil on the mechanisms that operate the flood gates. A crane will be positioned on Pleasant Valley Road to support the maintenance work. [...] Motorists, pedestrians and bicyclists should plan ahead and use alternate routes during the closure.Parks, Trails and Water Services Not Impacted\n- The planned work will not affect access to parks and trails or water levels at Lady Bird Lake.\n- Additionally, no impacts to drinking water or wastewater services for Austin Water customers are anticipated.\n- Lady Bird Lake is used for recreational purposes and is not a source of drinking water for Austin Water customers.",
+        "id": "s12"
+      },
+      {
+        "url": "https://www.facebook.com/kaaltv/posts/austins-three-year-i-90-bridge-project-reached-a-milestone-with-the-opening-of-i/1489216753325692",
+        "title": "ABC 6 News - KAAL TV on Facebook: \"Austin’s three-year I-90 bridge project reached a milestone with the opening of its eighth and final…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Fri, 11 Dec 2026 18:12:03 GMT",
+        "text": "# ABC 6 News - KAAL TV on Facebook: \"Austin’s three-year I-90 bridge project reached a milestone with the opening of its eighth and final…\"\n\nAustin’s three-year I-90 bridge project reached a milestone with the opening of its eighth and final bridge to traffic. ⬇️Click the link in the comments to read more\n\n[Image: May be an image of silo, grass and road] [...] \n# Comments\n- ABC 6 News - KAAL TV: \n- Brian Schulz: Glad we made it\n- Madelyn Dolch: 🙌\n- Judy Dugan: Thank you🥰 Great job\n- Becky Hines: Yay!!\n- Suzanne Wiseman Stowell: Now to fix the I90 roads that were torn to shreds during this project… they are a mess\n- Kalle Akkerman: I cried today..\n- Christina Stephens: Yea\n- Lorraine Schewe: Great [...] \n- Jeffrey Hovland: It looks awesome 😎\n  - Mary Fleming Kruger: Suzanne Wiseman Stowell Just where are they \"torn to shreds\"? I have not encountered any problems on I-90 from the east end to the west end of Austin.\n  - Erica Oleson: Suzanne Wiseman Stowell 💯\n  - Holly Jeannétte: Suzanne Wiseman Stowell Where are you seeing these shredded roads? They’ve covered over every bit of damage that was done. Granted, the concrete sections look silly, but they’re smooth.",
+        "id": "s13"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DgzEDPbT1dB",
+        "title": "Thank you to the first responders, and construction people, and Travis ...",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "✨ I-35 construction will be strutting down the roadway this weekend, debuting a fresh collection of nightly closures. Check out the latest before you hit the",
+        "id": "s14"
+      },
+      {
+        "url": "https://www.tn.gov/tdot/news/2026/12/10/west-tennessee-construction-december-9---december-16--2026.html",
+        "title": "West Tennessee Construction December 9 – December 16, 2026",
+        "host": "tn.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+        "text": "# West Tennessee Construction December 9 – December 16, 2026\nThere will be long-term lane closures on East and Westbound I-40 outside lanes for rubblization and paving operations. At least two lanes in the east and westbound directions will remain open at all times.\n\n·         Watkins Westbound entrance ramp: The entrance ramp from Watkins to Westbound I-40 will be closed with a posted detour in place.\n\nNightly 9:00p.m. - 6:00 a.m.: [...] The widening on SR-14 (Austin Peay Hwy) from Kerrville-Rosemark to the Tipton County Line will cause shoulder closures and temporary lane closures in both directions. There will be intermittent lane closures daily on eastbound and westbound SR 14 to perform grading, drainage, and paving work. Tracy Rd., Idaville Rd., Mulberry Rd., and Gragg Rd. will be closed, and a detour put in place.\n\nSHELBY COUNTY\n\nSR-57 (E. Poplar Avenue) from Fletcher Road to I-269 (SR-385): [...] Daily: There will be intermittent temporary lane closures along East and Westbound SR-57 for roadway widening activities. Flaggers will be present to direct traffic. At least one lane will remain open at all times.\n\nSHELBY COUNTY\n\nSR-175 (Shelby Drive) from near Elvis Presley Blvd (L.M. 4.75) to near Berta Road (L.M. 3.74):",
+        "id": "s15"
+      },
+      {
+        "url": "https://www.statesman.com/business/real-estate/article/east-austin-church-housing-development-22568239.php",
+        "title": "East Austin church plans housing and affordable apartments",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Tue, 08 Dec 2026 20:00:00 GMT",
+        "text": "# East Austin church plans to convert unused land into affordable housing\nImage 1: City council member Natasha Harper-Madison stands during an in-car rally on Martin Luther King Jr. Day in the parking lot of St. James Missionary Baptist Church in Austin on Monday, Jan. 18, 2021. The church is a staple of East Austin and the proposed development would strengthen its place in the neighborhood, developers wrote in letters to the city. [...] St. James Missionary Baptist Church is planning a development that would bring a total of 85 apartments to two adjacent properties it owns, according to documents filed with the city of Austin. About half of the apartments would be reserved for lower-income residents. Plans also include ground-floor commercial spaces and outdoor gathering areas designed to serve the neighborhood.\n\nAdvertisement\n\nArticle continues below this ad\n\nGet Digital Access and Stay Informed With Trusted Local News. [...] The church has owned the properties since 2000 and 1995, respectively, according to Travis County deed records. St. James itself occupies half of the site at 3417 E. Martin Luther King Blvd., while the E. M. Franklin Avenue property is located across the street from the church.\n\nAustin-based developer BOZ Enterprises Unlimited is spearheading the development on behalf of the church, according to documents submitted to the city as part of its rezoning application.",
+        "id": "s16"
+      },
+      {
+        "url": "https://www.facebook.com/statesman/posts/the-proposed-st-james-development-would-include-43-income-restricted-apartments-/1635903491910665",
+        "title": "Austin American-Statesman on Facebook: \"The proposed St. James development would include 43 income-restricted apartments across two East Aus…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Tue, 08 Dec 2026 20:33:28 GMT",
+        "text": "# Austin American-Statesman on Facebook: \"The proposed St. James development would include 43 income-restricted apartments across two East Aus…\"\n\nThe proposed St. James development would include 43 income-restricted apartments across two East Austin properties. \n\n[Image: May be an image of car and text]\n- Author: Austin American-Statesman\n- Posted: 2026-12-08T20:33:28+00:00\n- Shared link: \n- Links: , \n- Reactions: 304\n- Comment count: 20\n- Shares: 32\n- Privacy: Public [...] \n# Comments\n- Russell Taylor: Excellent! Win-win: more much-needed affordable housing in a walkable & transit-rich environment, with no displacement.\n- Dianna Dean: New Day St.James has file for rezoning to develop more of the 26 acres. The community has respectfully sent emails to the agent for a meeting so we can learn more about the project. No response yet. With development in East Austin of that magnitude our voices need to be heard. [...] \n- DeeGee HardelyMe CK: ❤️\n- Bobbie Brown: 🙌praised god praying for you all it will come to pass\n- Dianna Dean: The agent has shared project information with Austin Moniter but not community why?\n- MLee Taylor: PTL\n- Bettina Bunton: Amazing!!!\n  - Khian Chissell-Martin: Dianna Dean who's the agent?",
+        "id": "s17"
+      },
+      {
+        "url": "https://www.austintexas.gov/housing/news/grand-re-opening-historic-affordable-housing-pathways-rosewood-courts",
+        "title": "Grand Re-opening for Historic Affordable Housing Pathways at Rosewood Courts | AustinTexas.gov",
+        "host": "austintexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Sat, 14 Nov 2026 00:00:00 GMT",
+        "text": "# Grand Re-opening for Historic Affordable Housing Pathways at Rosewood Courts\nIn addition to new and rehabilitated homes, the redevelopment features dedicated park space, a visitor center and community areas designed to support education, resident engagement and shared public use, subject to final operational policies. The broader redevelopment also includes Prospect Heights, 12 affordable homeownership opportunities developed with Austin Habitat for Humanity, helping families establish lasting roots in East Austin. [...] “We are excited to welcome residents back to Pathways at Rosewood Courts. This redevelopment honors the history of the site while providing quality, affordable homes where families can put down roots and remain connected to the East Austin community,” says Deletta Dean, Director of Austin Housing. “Stable, affordable housing matters, especially in neighborhoods experiencing displacement. Our commitment is to make sure longtime residents can remain in the communities they call home. [...] Together, we’re preserving an important piece of Austin’s history while building a stronger future for this community.”\n\n##### Preserving and Reimagining Affordable Housing\n\nThe redevelopment of Pathways at Rosewood Courts preserves a historically significant affordable housing community while expanding long-term housing opportunities for current and future residents in East Austin.",
+        "id": "s18"
+      },
+      {
+        "url": "https://www.homes.com/local-guide/austin-tx/east-austin-neighborhood",
+        "title": "East Austin Neighborhood Guide",
+        "host": "homes.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Wed, 09 Dec 2026 19:00:00 GMT",
+        "text": "East Austin's housing market blends older single-family homes with new construction that has reshaped the neighborhood over the past couple of decades. The area",
+        "id": "s19"
+      },
+      {
+        "url": "https://www.gilbaneco.com/location/austin-texas-2",
+        "title": "Austin, Texas | Gilbane Development Company",
+        "host": "gilbaneco.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Sat, 14 Nov 2026 00:00:00 GMT",
+        "text": "# Austin, Texas\nWe bring Gilbane’s financial strength and our expertise in developing dynamic Class A mixed-use communities in the market rate, affordable, and student housing sectors, with a goal of delivering high-quality, sustainable communities.\n\n20241114 Aer LAMAR EXTERIOR VIEW FINAL R1 [...] Anchored by the University of Texas and the Texas state capital, and dubbed Silicon Hills for all the tech employment, Austin attracts and retains top talent which continues to attract corporate relocations and expansions in the area creating a continued demand for housing. From site selection to lease-up and ongoing operations – and everything in between – we bring creativity and comprehensive capabilities to the heart of Texas with unparalleled amenities and our award-winning communities. [...] Gilbane Development is bringing Aer, a modern apartment community, to a 3.8-acre site in Austin’s growing South Lamar neighborhood. Located just two miles south of downtown Austin, Aer offers residents quick access to the city center, with convenient proximity to Ben White Blvd and Highway 71, one of Austin’s major East-West routes. Aer will offer 375 units, including 45 affordable apartments.\n\niStock 1160610871",
+        "id": "s20"
+      },
+      {
+        "url": "https://feastio.com/best-coffee-shops-austin",
+        "title": "The Best Coffee Shops in Austin by Neighborhood",
+        "host": "feastio.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Austin's Top Cafes\n## East Austin\nIn fall 2023, the much-anticipated Cosmic Saltillo opened in a historic building along the CapMetro train line in East Austin. Unfortunately, it was about a year after I moved out of the neighborhood.\n\nWhen I stopped by for the first time, I was blown away by the space's design. It features an indoor bar, a large outdoor patio with a water feature, and a small rooftop deck offering 360-degree views. [...] The standard menu includes drip and espresso-based coffees, tea, and non-caffeinated options such as golden milk with MCT oil and Ghirardelli hot chocolate. Other drinks rotate with the seasons. Fall, for example, brings pumpkin chai and a spiced apple fizz. 4136 E 12th St, Austin, palominocoffee.com\n\n#### Wright Bros. Brew and Brew\n\nScrambled eggs and bacon with coffee at Brew and Brew, one of the best cafes in East Austin. [...] Brew and Brew is a local favorite on East 5th Street, across from Target and a few blocks from downtown. You'll find a friendly neighborhood café serving coffee, craft beer, and cocktails.\n\nBreakfast is served until noon on weekdays, featuring bagels and schmears, as well as some excellent sandwich options for lunch. Brunch is served until 3 p.m. on the weekends.",
+        "id": "s21"
+      },
+      {
+        "url": "https://www.hellolanding.com/blog/austin-neighborhood-guide-east-austin",
+        "title": "Your Neighborhood Guide to Living in East Austin | Landing",
+        "host": "hellolanding.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Where to get coffee in East Austin\nThis neighborhood is a coffee lover’s paradise. Get both your coffee and beer fix at Wright Bros. Brew and Brew, a cafe that serves all your favorite espresso drinks with delicious vanilla, chocolate, and even lavender flavor syrups. Not a coffee fan? Order one of the cafe’s many teas, or even a hot or iced ginger chai. [...] Another popular spot is Lazarus Brewing Co. on East 6th Street. This Austin cafe features specialty draught beer as well as espresso drinks, hot tea, and even breakfast tacos, tortas, and chilaquiles. Tacos, beer, and coffee? What else do you need?\n\nFind yourself in caffeine heaven at Fleet Coffee Co., which serves espresso drinks, chai, hot chocolate, and hot and iced tea. Don’t leave without trying The Ritual, an Oreo-infused cortado with an Oreo cookie. [...] Last up is Revival Coffee, a hot East Side spot well known for its espresso drinks, including the Abuelita Latte with Mexican hot cocoa and espresso, and the Fruity Pebbles drink, with matcha, lavender, and oat milk.",
+        "id": "s22"
+      },
+      {
+        "url": "https://workfromaustin.com/venues/cenote-cafe",
+        "title": "Cenote — Cafe with WiFi in East Austin | Work From Austin",
+        "host": "workfromaustin.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "Work From Austin Find your new favorite place to be productive  ← Back to home\n\nInterior of Cenote in East Austin\n\nHistoric east side cafe in a charming bungalow\n\nType Cafe\n\nNeighborhood East Austin\n\nAddress 1010 E Cesar Chavez St, Austin, TX 78702Get Directions\n\nHours Mon-Sun 7am-9pm\n\nWebsite cenoteaustin.com\n\nWiFi Power Outlets Coffee Food Beer Wine Outdoor Seating [...] \n\n# WiFi Password community powered\n## WiFi Speed\nNo speed data yet. Working from here? Run a speed test and share the number.\n\nTry fast.com on your phone.\n\n## Community Tips community powered\n\n## More in East Austin\n\n## Lazarus Brewing\n\nBrewery & coffee with big communal tables\n\nBrewery\n\n## Bennu Coffee\n\nRelaxed 24-hour coffee house serving sustainable, fair trade coffee and local eats\n\nCafe\n\n## Dear Diary Coffee\n\nCozy Chicon Street spot with food and morning-only hours in East Austin\n\nCafe [...] \n\n## The Pershing Café\n\nEast 5th cafe with a quiet patio, food menu, and evening hours til 8pm\n\nCafe\n\n## Afuga Coffee\n\nSleek East Austin roaster on Navasota with all-day hours and light bites\n\nCafe\n\n## More Cafes\n\n## Radio Coffee & Beer\n\nCoffee and beer surrounded by food trucks, a live music stage, and shaded picnic tables\n\nSouth Austin\n\n## The Buzz Mill\n\nRustic 24-hour spot serving coffee, beer and cider in general-store-style digs\n\nEast Riverside",
+        "id": "s23"
+      },
+      {
+        "url": "https://communityimpact.com/south-central-austin/business/prana-a-new-east-austin-cafe-is-now-open",
+        "title": "Prana, a new East Austin cafe, is now open | Central Austin | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "Prana Cafe is now serving a variety of drinks and snacks in East Austin.\n\nPrana offers smoothies, coffee, tea, fresh juices and sandwiches. The location features some artwork from owner Mike Affaneh, who said the neighborhood cafe's menu will continue to evolve following its launch this spring.\n\nPrana mural\n- Opened June 1\n- 1623 E. Seventh St., Austin\n- www.pranacafe.love",
+        "id": "s24"
+      },
+      {
+        "url": "https://www.heywoodhotel.com/east-austin-coffee-shops-to-visit",
+        "title": "Heywood Hotel ⋆ 14 East Austin Coffee Shops to Visit",
+        "host": "heywoodhotel.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# 14 East Austin Coffee Shops to Visit\n## 14 East Austin Coffee Shops\n### 1. Flat Track Coffee\nJust a few steps from the Heywood, we’re lucky to have one of Austin’s most beloved coffee shops. We love the industrial vibe, and they hands-down have some of the best espresso and cold brew in the city. They also offer locally-made kolaches and a selection of pastries. A visit to Flat Track is best for espresso aficionados or Heywood Hotel guests looking for a walkable East Austin coffee shop. [...] \n\n### 2. Cenote\nCenote is another East Austin favorite. Located on E. 7th St., less than a mile from the Heywood, the popular East Side cafe has ample seating indoors and out. Cenote is best if you’re looking for a meal to go with your coffee, as it offers a full food menu.\n\nOn the weekends, you’ll find hearty breakfast items such as chilaquiles, a grilled breakfast burrito, and a kale scramble. They also serve a range of lunch items, including sandwiches, salads, and wraps. [...] \n\n### 3. Cosmic Saltillo\nThe outdoor patio at Cosmic Saltillo, a patio bar in East Austin.\n\nPhoto by Jane Yun via Cosmic Coffee\n\nIndustrial architecture meets expansive garden patio at Cosmic Hospitality’s East Austin coffee shop, Cosmic Saltillo. A sister spot to the original location in South Austin, Cosmic Saltillo is an all-day spot for coffee, drinks, and tacos in a thoughtfully converted railroad yard.",
+        "id": "s25"
+      },
+      {
+        "url": "https://www.theinfatuation.com/austin/reviews/counter-cafe-east-side",
+        "title": "Counter Cafe - Review - East Austin - Austin - The Infatuation",
+        "host": "theinfatuation.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Nicolai McCrary\nSenior Staff Writer, Austin\n\nNicolai has lived in Austin since 2008, where he’s photographed, cooked for, and written about restaurants.\n\nATXReview\n\nphoto credit: Holly Dirks [...] Counter Cafe captures all the feel of an old-school diner, without ever feeling like some new-age restaurant trying to capitalize on nostalgia. Grab a seat at one of the barstools looking out across the large flat top and overhear your neighbors passionately discussing the latest Marvel movies over bottomless cups of coffee. It's only open for breakfast and lunch, so plan to start your morning here with a plate of crab cake benedict or an order of hot cakes bigger than your face. [...] 1914 E 6th St, Austin, TX 78702\n\nUnrated: Restaurants we want to re-visit before assigning a rating. We only rate spots where you can eat a full meal. We won’t rate a coffee shop, bar that only serves peanuts, or dessert shop.\n\nOur favorite spots to eat on Austin’s East Side.\n\nCenote is a daytime spot in East Austin.\n\nThere's nothing quite like the Tex Mex diner Magnolia Cafe on South Congress.",
+        "id": "s26"
+      },
+      {
+        "url": "https://cenoteaustin.com",
+        "title": "Cenote - East Austin's Neighborhood Patio Cafe",
+        "host": "cenoteaustin.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "FOOD | DRINK | HAPPY HOUR | MERCH HOME CATERING | EVENTS | LOCATION ORDER ONLINE\n\nEast Austin Restaurant & Bar\n\n   \n\nMENU +\n\nFOOD DRINK HAPPY HOUR MERCH CATERING EVENTS LOCATION ORDER ONLINE\n\nTake Out\n\nEnjoy Cenote Anywhere\n\nOrder Online\n\nNEWS\n\n## Now open at 1405 E. 7th street\n\n## Take Out\n\nEnjoy Cenote Anywhere  \n Order online »\n\n## SOCIAL MEDIA\n\nLike us on facebook and follow us on instagram\n\n## Location\n\n1405 E. 7th St.   \n Austin, TX 78702\n\n## Phone\n\n737-415-1099 [...] \n\n# Hours\nOpen Sunday - Tuesday 7am – 4pm  \n Wednesday - Saturday 7am – 9pm\n\n  \n\n© 2026 Cenote.",
+        "id": "s27"
+      },
+      {
+        "url": "https://www.createscapework.co/nearby-food-drinks",
+        "title": "Food & Coffee Near Createscape in East Austin | Createscape",
+        "host": "createscapework.co",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Nearby Food & Drinks\n## FOOD\nNative Grocery\n\n705 Tillery St, Austin, TX 78702 (right next door to Createscape)\n\n(512) 389-1100\n\nOfferings: breakfast tacos, lunch tacos, Mexican food plates\n\nSaigon Le Vendeur\n\n2404 E 7th St, Austin, TX 78702\n\n(512) 351-6916\n\nOfferings: Bahn mis, vermicelli, spring rolls\n\nMenu: \n\nSa-Tén\n\n916 Springdale Road Bldg 3, #101, Austin, TX 78702\n\n(512) 524-1544\n\nOfferings: Cafe serving coffee & espresso drinks plus Japanese toast & other bites\n\nPapa Joe's Tex-Mex [...] (512) 524-1143\n\nOfferings: Sandwiches, tacos, salads\n\nMenu: \n\nMarcelino’s\n\n901 Tillery St, Austin, TX 78702\n\nOfferings: Authentic Mexican food, having served east Austin since 1987\n\n### COFFEE\n\nFlitch Coffee\n\n641 Tillery St, Austin, TX 78702\n\nOfferings: Amarillo's Evocation coffee & local pastry brands served from quaint, retro camper with patio seats.\n\nSa-Tén\n\n916 Springdale Road Bldg 3, #101, Austin, TX 78702\n\n(512) 524-1544 [...] \n\nOfferings: Cafe serving coffee & espresso drinks plus Japanese toast & other bites\n\n### DRINKS\n\nLustre Pearl East\n\n114 Linden St, Austin, TX 78702\n\n(512) 524-1143\n\nOfferings: Beer on tap, cocktails, sandwiches, tacos, salads\n\nMenu: \n\nWhisler’s\n\n1816 E 6th St, Austin, TX 78702\n\nOfferings: Rustic-chic watering hole featuring handcrafted cocktails & a patio with live music.",
+        "id": "s28"
+      },
+      {
+        "url": "https://www.ubereats.com/store/east-austin-coffee/BH9UUyjURS-PWovCPICTLg",
+        "title": "Order East Austin Coffee - Menu & Prices - Austin Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "Sando: $9.00 - Chocolate Mini Donut (GF): $3.00. Mocha: $4.75. Nitro Cold Brew: $4.50. Latte: $4.00. Golden Milk Espresso: $3.00. Macchiato: $3.75. Chai: $4.50",
+        "id": "s29"
+      },
+      {
+        "url": "https://eastside.industrytx.com/austin-restaurant-bar-food-menu",
+        "title": "Lunch, Dinner, Desserts & Late-Night Menu | Industry Austin",
+        "host": "eastside.industrytx.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Lunch, Dinner, Desserts + Late-Night Bites\n## Industry Burger\n$15\n\nHouse-ground wagyu-brisket, cheddar, chipotle aioli, smear of guac, LTO, house made pickles, brioche bun\n\nSub: smoked veggie patty +$1 (VG)\n\nBBQ Chicken sandwich with crunchy slaw and Swiss on a brioche at Industry Austin, an East Austin restaurant and bar.\n\n## BBQ Chicken Sandwich\n\n$14\n\nSmoked, fried or grilled chicken thigh, house BBQ sauce, swiss, slaw, pickle, brioche bun [...] Fried catfish sandwich with lettuce, tomato and pickle mayo on brioche at Industry Austin, a Southern seafood lunch or dinner in East Austin.\n\n## Fried Fish Sandwich\n\n$15\n\nTexas catfish patty, cornmeal batter, dill pickle mayo, lettuce, tomato, onion, brioche bun\n\nHomemade egg salad sandwich on Texas toast at Industry Austin, a healthy vegetarian lunch or dinner option on East 5th Street.\n\n## Egg Salad Sandwich\n\n$12 [...] Homemade with chimichurri, romaine, tomato, housemade pickles, Texas Toast (VG)\n\nSmoked brisket pastrami sandwich with Swiss and bourbon-onion jam at Industry Austin, an East Austin sandwich spot.\n\n## Brisket Pastrami\n\n$18\n\nDijon, house pickles, swiss, bourbon-onion jam, Texas toast, brisket jus\n\nSmoked chicken salad wrap with romaine and poblano at Industry Austin, a healthy lunch or dinner option near Downtown Austin.\n\n## Smoked Chicken Salad Wrap\n\n$14",
+        "id": "s30"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Coffee+Shop&find_loc=East+Austin%2C+Austin%2C+TX",
+        "title": "Coffee Shop East Austin, Austin, TX - Last Updated December 2026",
+        "host": "yelp.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "You can also order white rice and 16 grain onigiri as vegan sides. Some vegan pastries, like donuts, are available but flavors may rotate.",
+        "id": "s31"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g30196-d10134867-Reviews-Paperboy_East-Austin_Texas.html",
+        "title": "PAPERBOY EAST, Austin - Menu, Prices & Restaurant Reviews - Tripadvisor",
+        "host": "tripadvisor.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# Paperboy East\n## Why travelers love this\n- ·Jan 2026Over 2 weeks in Texas the blueberry pancake here was probably the nicest thing I ate! I love breakfast/brunch and the meal my wife & I had here was great. Nice service from Emilee. We did not have a reservation but walked up within 10 minutes of it opening. Lots of people did have reservations! Advisable if you want to avoid the terrace/counter. It is not cheap - $53 before tip for two - but the quality of the food is very good.Read more [...] \n- ·May 2025Great food, interesting menu. We got there at 8:30 on a Friday morning and had a short wait. The blueberry lemon cinnamon roll was decadent, the cheddar hash browns were a surprise with the delicious , spicy sauce and the ricotta toast was sooo austin. Funky, fun and delicious.Read more [...] \n'Chorizo, potato & cheese empanada' the 'Cinnamon Toast with whipped mascarpone, walnut streusel' and the 'Cheddar Hash Brown', also 2 coffees. We loved absolutely everything, so delicious, and a memorable first breakfast as Fiancées! We loved the vibe of this place and its chic interior, we would love to come back, it's a shame it's so far away from us, as we live in London. Next time we're in Austin, it's an absolute must!Read more",
+        "id": "s32"
+      },
+      {
+        "url": "https://www.ubereats.com/store/prana-cafe-east-7th/AIBGPHjrWACqLqDonHe79g",
+        "title": "Order Prana Cafe (East 7th) - Menu & Prices - Austin Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "# 4.6\n67 Ratings\n\n4.6 x (67) • $4.99 Delivery Fee • Juice and Smoothies • Coffee and Tea • Healthy\n\nx Delivery unavailable\n\n1623 East 7th Street, Austin, TX 78702\n\n$4.99 Delivery Fee\n\nOther fees x\n\nto see delivery time\n\n\"I know they aren’t the same flavor but the “Kid Again” smoothie puts the Hailey Bieber erewhon smoothie to shame lol. It is the best rendition of a peanut butter and jelly smoothie I’ve had in my entire life…. Get it and you’ll see why 🥳\" [...] \" • Ingredients: 10/10 – Fresh, high-quality, and well-selected.\\\\n • Presentation: 10/10 – Beautifully plated, visually appealing.\\\\n • Service & Accommodation: 10/10 – Attentive staff, great at following instructions\"\n\n\"Delicious smoothie, curated attention to detail. The Cocao Ceremony has got all you need for a healthy kick-off to your day or that daily chocolate fix. Service exceptional. \"\n\n67 Ratings •\n\n4 Reviews [...] There are 2 ways to place an order on Uber Eats: on the app or online using the Uber Eats website. After you’ve looked over the Prana Cafe (East 7th) menu, simply choose the items you’d like to order and add them to your cart. Next, you’ll be able to review, place, and track your order.\n\nView upfront pricing information for the various items offered by Prana Cafe (East 7th) here on this page.",
+        "id": "s33"
+      },
+      {
+        "url": "https://www.facebook.com/EastsideCafeATX",
+        "title": "Eastside Cafe Austin | Austin TX - Facebook",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "text": "An Austin tradition since 1988. Serving fresh veggies from our garden to your table. http: //eastsidecafeaustin.com. American Restaurant · $$.",
+        "id": "s34"
+      },
+      {
+        "url": "https://www.cbsnews.com/chicago/video/record-shop-turned-cafe-makes-its-debut-in-austin/",
+        "title": "Record shop turned cafe makes its debut in Austin - CBS News",
+        "host": "cbsnews.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Fri, 20 Mar 2026 14:54:00 GMT",
+        "text": "# Record shop turned cafe makes its debut in Austin - CBS Chicago. *   Flight Delays O'Hare/departures). # Record shop turned cafe makes its debut in Austin. Check out the New Sound Cafe in Chicago's Austin neighborhood.27m ago. Featured Iran War CoverageTSA Staffing ShortagesMen's March Madness Live Bracket and ScoresPrintable March Madness Bracket Follow Us On YouTubeFacebookInstagramTikTokX CBS News Chicago Meet the TeamProgram GuideContests & PromotionsAdvertise With UsTerms & ConditionsSitemap Regulation Public File for WBBM-TVPublic Inspection File HelpFCC ApplicationsEEO Report Privacy Privacy PolicyCalifornia NoticeYour Privacy ChoicesTerms of Use Company About ParamountAdvertise With ParamountJoin Our Talent CommunityHelpFeedbackContact the Ombudsman. ©2026 CBS Broadcasting Inc. All Rights Reserved.",
+        "id": "s35"
+      },
+      {
+        "url": "https://www.austinchronicle.com/food/first-look-high-road-delicatexan/",
+        "title": "First Look: High Road DelicaTexan - austinchronicle.com",
+        "host": "austinchronicle.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Wed, 28 Jan 2026 19:51:36 GMT",
+        "text": "* Share on Facebook (Opens in new window) Facebook. * Share on X (Opens in new window) X. * Share on Bluesky (Opens in new window) Bluesky. * Share on WhatsApp (Opens in new window) WhatsApp. * Share on Telegram (Opens in new window) Telegram. * Share on Nextdoor (Opens in new window) Nextdoor. * Share on Threads (Opens in new window) Threads. * Share on LinkedIn (Opens in new window) LinkedIn. * Share on Mastodon (Opens in new window) Mastodon. * Share on Tumblr (Opens in new window) Tumblr. * Share on Pocket (Opens in new window) Pocket. * Share on Reddit (Opens in new window) Reddit. * Share on Pinterest (Opens in new window) Pinterest. * Share on Discover (Opens in new window) Discover. Catty-corner from the Twin Oaks Library, High Road DelicaTexan – the new deli from the team behind East Austin bar the Cavalier – brings elevated cocktails and an unpretentious all-day food menu to the Bouldin Creek neighborhood.",
+        "id": "s36"
+      },
+      {
+        "url": "https://www.mysanantonio.com/food/article/el-mercado-austin-closing-21239216.php",
+        "title": "Beloved Tex-Mex staple to close after 40 years next week - MySA",
+        "host": "mysanantonio.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Fri, 12 Dec 2025 19:16:30 GMT",
+        "text": "A family-owned Tex-Mex restaurant in Central Texas is reportedly shutting its doors after a 40-year run. Known for its Tex-Mex food and live music performances, El Mercado has become a beloved local chain in Austin for decades. El Mercado owner, Tony Villegas and his family have owned and operated the restaurant since 1985. Villegas sold El Mercado's downtown location in 2022 after nearly 30 years in business. Shallcross, who's behind some of the most popular restaurants in East Austin, will transform it into a second De Nada Taco location. The El Mercado space will close for about a month to update the restaurant and De Nada is slated to open only for dinner in mid-January then gradually for lunch and breakfast. Longhorn Cafe closes a San Antonio location after 15-year run. Longhorn Cafe closes a San Antonio location after 15-year run.",
+        "id": "s37"
+      },
+      {
+        "url": "https://www.statesman.com/entertainment/dining/article/le-calamar-austin-bon-appetit-best-restaurants-22400874.php",
+        "title": "Bon Appetit names Austin bistro one of best new restaurants in America - Austin American-Statesman",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Mon, 24 Aug 2026 14:34:38 GMT",
+        "text": "# Bon Appetit names Austin French-Texan bistro one of best new restaurants in America. Instead, they reimagined the restaurant, tapping Hargreave’s longtime friend, chef Casey Wall, to make the journey from Australia to Central Texas to open a seasonal bistro that blends Texas ingredients with cues from French cuisine. Le Calamar, I wrote in the fall of 2025, was the best restaurant to open in Austin that year. It's also one of the city's best date-night restaurants. The publication named the South Austin restaurant one of the best restaurants to open in America between March 2025 and March 2026. The restaurant also landed on The New York Times' most recent update of its best restaurants in Austin list. For more on Le Calamar, read the entry in our 2025 Best Restaurants list, where Le Calamar placed #7 in the city. Bon Appetit names Austin bistro one of best new restaurants in America.",
+        "id": "s38"
+      },
+      {
+        "url": "https://www.fsrmagazine.com/industry-news/highly-anticipated-food-hall-eastern-edge-opens-in-kendall-square/",
+        "title": "Highly Anticipated Food Hall Eastern Edge Opens in Kendall Square - FSR magazine",
+        "host": "fsrmagazine.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Sun, 15 Feb 2026 13:14:26 GMT",
+        "text": "Eastern Edge, Kendall Square’s highly anticipated new food hall featuring a curated mix of local food vendors, lively bar spaces, and flexible event venues, officially opens today, February 13, 2026. Joining Eastern Edge’s lineup are Lone Star Taco, the locally owned and beloved Mexican street food concept known for bringing authentic, bold flavors to every dish and Bacaro Café & Bar, a Venetian-inspired café and bar serving artisanal coffee, Italian pastries, and light fare by day, transforming into a vibrant bàcaro-style gathering spot for ciccheti, small plates, wine and more by evening. These concepts join a dynamic and diverse roster of previously announced vendors including Clover, offering inventive sandwiches, bowls, soups, and salads made from incredibly fresh and locally sourced ingredients; Juicy Jay’s classic all-american burgers with a twist; Perillas Korean Kitchen, serving up flavor-packed Korean bibimbap bowls; Everybody Gotta Eat, widely loved for its crave-worthy fried chicken; and Việt Citron with its delicious Vietnamese street food favorites made fresh daily.",
+        "id": "s39"
+      },
+      {
+        "url": "https://www.mysanantonio.com/business/article/best-cities-business-texas-22282282.php",
+        "title": "Buzzy TX tech city nears No. 1 for top US metros for moneymaking, report says - MySA",
+        "host": "mysanantonio.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Mon, 01 Jun 2026 02:02:00 GMT",
+        "text": "# Report: Evolving Texas city nears No. 1 as best in US to launch a small business. Starting a business, especially in this economy, is not easy. The Austin-Round Rock-Georgetown metro was recently crowned the No. 2 best large U.S. metro to kick-start a small business, according to a new Coworking Cafe study. According to Coworking Cafe, the U.S. is home to 36.2 million small businesses, which account for nearly 46% of total employment and remain a backbone of the national economy. The Austin area registered more than 2,300 new businesses per 100,000 residents in 2024, compared to the national average of 1,553, ranking No. 6 among large metros. The city is home to a strong talent pool of educated residents, as the metro's 71.4% labor force participation rate ranked No. 3 among large metros. While Austin was the only Texas city to land on the report's list of large U.S. metros for small businesses, Midland was ranked the No. 3 best small U.S. metro for small businesses.",
+        "id": "s40"
+      },
+      {
+        "url": "https://www.austinchronicle.com/music/coachella-producers-aeg-presents-to-open-new-music-venue-in-emos-location/",
+        "title": "Coachella Producers AEG Presents to Open New Music Venue in Emo’s Location - The Austin Chronicle",
+        "host": "austinchronicle.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Wed, 03 Jun 2026 16:00:25 GMT",
+        "text": "The Austin Chronicle is an independent, locally owned and operated alternative newsweekly that reflects the heart and soul of Austin, Texas. # Coachella Producers AEG Presents to Open New Music Venue in Emo’s Location. * Share on Facebook (Opens in new window) Facebook. * Share on X (Opens in new window) X. * Share on Bluesky (Opens in new window) Bluesky. * Share on WhatsApp (Opens in new window) WhatsApp. * Share on Telegram (Opens in new window) Telegram. * Share on Nextdoor (Opens in new window) Nextdoor. A spokesperson for Emo’s, which is owned by C3 Presents and Live Nation, said the legacy Austin brand plans to move to a “new building downtown that celebrates our punk rock roots with the new amenities that fans are looking for from a venue.” They’ll close up shop on the Eastside location in December, making room for renovations at the 1,500 capacity venue.",
+        "id": "s41"
+      },
+      {
+        "url": "https://www.axios.com/local/twin-cities/2026/05/11/restaurant-roundup-vietnamese-ch-cafe-arrives-on-eat-street",
+        "title": "Restaurant roundup: Vietnamese chè cafe arrives on Eat Street - Axios",
+        "host": "axios.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:06:25.128Z",
+        "publishedDate": "Mon, 11 May 2026 11:28:10 GMT",
+        "text": "Sign up for the newsletter. # Restaurant roundup: Vietnamese chè cafe arrives on Eat Street. Add Axios as your preferred source to. see more of our stories on Google. **🍖 The team behind** Saturday Dumpling Co. is opening a full-service Asian barbecue restaurant. Jujube will debut in the former Izzy's Ice Cream building overlooking Gold Medal Park this fall, per a release. **🔥 Signs are up for Vuka** Flame Grilled Peri-Peri Chicken, a Southern African restaurant opening in the former It's Greek to Me space on Lyndale Avenue. It's currently in a soft opening phase. The food truck will remain open, but no word yet on a new brick-and-mortar location. **🥣 A new Vietnamese cafe** hasopened on Eat Street. ## More Twin Cities stories. ### Twin Cities' last nonalcoholic bottle shop is in danger of closing. Get a free daily digest of the most important news in your backyard with Axios Twin Cities. Support local journalism by becoming a member.",
+        "id": "s42"
+      }
+    ],
+    "laneStatus": {
+      "compliance": "partial",
+      "competitor": "partial",
+      "demand": "ok"
+    },
+    "verification": {
+      "confirmed": 0,
+      "unconfirmed": 10,
+      "removed": 0,
+      "conflicts": [
+        "s5 says a 'Food Enterprise Permit' covers food businesses, while s1/s4 call it a food establishment operating permit; likely same permit but naming differs.",
+        "s5 says food trucks need a Mobile Food Vendor Permit, while s1 says a Texas DSHS statewide mobile food license applies since July 1, 2026."
+      ]
+    },
+    "headline": "Cafe opening in East Austin: lock in health permit, Certificate of Occupancy, and state tax setup before doors open"
+  }
+}
