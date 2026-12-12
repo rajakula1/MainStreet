@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Main Street Co-pilot",
+    "quality_profile": "showcase",
+    "views": [
+      {
+        "id": "brief-path",
+        "label": "Opening brief",
+        "focus": ["owner", "copilot", "briefApi", "pipeline", "opus"],
+        "note": "Follow one brief from the form to Claude."
+      },
+      {
+        "id": "evidence",
+        "label": "Evidence and cache",
+        "focus": ["pipeline", "tavily", "briefCache", "opus"],
+        "note": "Tavily supplies pages. The cache stores a finished brief."
+      },
+      {
+        "id": "follow-up",
+        "label": "Follow-up question",
+        "focus": ["copilot", "askApi", "opus"],
+        "note": "A question sends the brief already on screen."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "owner",
+      "type": "external",
+      "label": "Owner",
+      "sublabel": "Browser",
+      "pos": [48, 360],
+      "size": [168, 76]
+    },
+    {
+      "id": "copilot",
+      "type": "frontend",
+      "label": "Copilot page",
+      "sublabel": "Next.js",
+      "pos": [300, 360],
+      "size": [180, 76]
+    },
+    {
+      "id": "briefApi",
+      "type": "backend",
+      "label": "Brief route",
+      "sublabel": "POST /api/brief",
+      "pos": [560, 360],
+      "size": [190, 76]
+    },
+    {
+      "id": "pipeline",
+      "type": "backend",
+      "label": "Brief pipeline",
+      "sublabel": "Lanes, synth, verify",
+      "pos": [840, 360],
+      "size": [200, 76]
+    },
+    {
+      "id": "opus",
+      "type": "external",
+      "label": "Claude",
+      "sublabel": "Opus 5.5",
+      "pos": [1160, 360],
+      "size": [180, 76],
+      "tag": "claude-opus-5-5"
+    },
+    {
+      "id": "tavily",
+      "type": "external",
+      "label": "Tavily",
+      "sublabel": "Search and extract",
+      "pos": [840, 80],
+      "size": [200, 72]
+    },
+    {
+      "id": "briefCache",
+      "type": "database",
+      "label": "Brief cache",
+      "sublabel": "Seeded files and /tmp",
+      "pos": [560, 80],
+      "size": [190, 72]
+    },
+    {
+      "id": "askApi",
+      "type": "backend",
+      "label": "Ask route",
+      "sublabel": "POST /api/ask",
+      "pos": [300, 640],
+      "size": [180, 76]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Vercel",
+      "wraps": ["copilot", "briefApi", "pipeline", "askApi", "briefCache"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "owner-opens-page",
+      "from": "owner",
+      "to": "copilot",
+      "label": "HTTPS",
+      "variant": "emphasis"
+    },
+    {
+      "id": "page-starts-brief",
+      "from": "copilot",
+      "to": "briefApi",
+      "label": "SSE brief"
+    },
+    {
+      "id": "brief-runs-pipeline",
+      "from": "briefApi",
+      "to": "pipeline",
+      "label": "orchestrate",
+      "labelDy": -28
+    },
+    {
+      "id": "pipeline-calls-claude",
+      "from": "pipeline",
+      "to": "opus",
+      "label": "parse",
+      "variant": "emphasis"
+    },
+    {
+      "id": "pipeline-searches",
+      "from": "pipeline",
+      "to": "tavily",
+      "label": "search",
+      "labelDy": -40
+    },
+    {
+      "id": "pipeline-caches",
+      "from": "pipeline",
+      "to": "briefCache",
+      "label": "read and write",
+      "fromSide": "top",
+      "toSide": "right"
+    },
+    {
+      "id": "page-asks",
+      "from": "copilot",
+      "to": "askApi",
+      "label": "brief on screen",
+      "variant": "dashed",
+      "labelDy": 36
+    },
+    {
+      "id": "ask-calls-claude",
+      "from": "askApi",
+      "to": "opus",
+      "label": "question"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Request",
+      "items": [
+        "The page streams lane results over SSE",
+        "The action plan arrives before the final verification pass"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Evidence",
+      "items": [
+        "Tavily retrieves public pages",
+        "Claude cites only those pages"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Deploy",
+      "items": [
+        "Keys live in Vercel project settings",
+        "A follow-up question carries the brief already on screen"
+      ]
+    }
+  ]
+}
