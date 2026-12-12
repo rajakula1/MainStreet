@@ -1,0 +1,30 @@
+{
+  "savedAt": "2026-12-12T19:26:59.862Z",
+  "profileKey": "f2148f934141184072a5",
+  "lane": "compliance",
+  "status": "ok",
+  "data": [
+    {
+      "order": 1,
+      "agency": "Texas DSHS",
+      "requirement": "Medical device manufacturer license, only if the software is a finished medical device; applicability to AI scribing software not confirmed",
+      "fee": "$495 for each place of business ($0–$499,999.99 gross annual device sales)",
+      "timing": "Valid for two years",
+      "status": "not_confirmed",
+      "sourceIds": [
+        "s24"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dshs.texas.gov/medical-device-manufacturers-distributors/licensing-requirements-medical-device-manufacturers-distributors",
+      "title": "Licensing Requirements - Medical Device Manufacturers and Distributors | Texas DSHS",
+      "host": "dshs.texas.gov",
+      "domainType": "official",
+      "retrievedAt": "2026-12-12T19:26:53.571Z",
+      "text": "## Device Manufacturers\n\nMedical device manufacturers may apply for a license online, or by completing and returning a license application form. Licenses are valid for two years unless amended, suspended or revoked. For assistance in completing applications, call 512-834-6727.\n\n“Manufacturer” means a person who manufactures, fabricates, assembles or processes a finished device. The term includes a person who repackages or relabels a finished device. The term does not include a person who only distributes a finished device. “Finished Device” means a device, or any accessory to a device, which is suitable for use, whether or not packaged or labeled for commercial distribution.\n\n### Fee Schedule For Device Manufacturers [...] ### Fee Schedule For Device Manufacturers\n\nLicense fees are based on gross annual sales of ALL devices sales at each licensed place of business.\n\n| Fees for Device Manufacturers - Initial/Renewal License or Change of Ownership |  |\n---|\n| Gross Annual Device Sales | Licensing Fees |\n| $0 – $499,999.99 | $495 for each place of business |\n| $500,000 – $9,999,999.99 | $2,225 for each place of business |\n| $10,000,000 or more | $3,708 for each place of business |\n\n| Fees for Device Manufacturers - Minor Amendments (Name, Address) |  |\n---|\n| Gross Annual Device Sales | Licensing Fees |\n| $0 – $499,999.99 | $240 for each place of business |\n| $500,000 – $9,999,999.99 | $1,080 for each place of business |\n| $10,000,000 or more | $1,800 for each place of business |\n\n## Device Distributors [...] # Licensing Requirements - Medical Device Manufacturers and Distributors\n\n## Table of Contents\n\n## Licensing Options\n\nMedical device manufacturers and distributors may use the Regulatory Services Online Licensing System to apply for new (initial) licenses or to renew existing licenses. A additional fee may be charged for online licenses.\n\nLicenses may be renewed online during the eligibility period beginning 60 days prior to the license expiration date and ending on the license expiration date.\n\nAt this time, we are unable to process applications online for minor amendment changes to a license, such as name or address changes. Multiple product licenses may not be obtained or renewed using the online licensing system.\n\n## Device Manufacturers",
+      "id": "s24"
+    }
+  ]
+}

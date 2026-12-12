@@ -167,8 +167,13 @@ export const briefRequestSchema = z.object({
 });
 export type BriefRequest = z.infer<typeof briefRequestSchema>;
 
-export const askRequestSchema = z.object({
-  briefId: z.string().trim().min(1).max(80),
-  question: z.string().trim().min(1).max(300),
-  lang: z.string().trim().max(20).optional(),
-});
+export const askRequestSchema = z
+  .object({
+    briefId: z.string().trim().min(1).max(80).optional(),
+    brief: briefSchema.optional(),
+    question: z.string().trim().min(1).max(300),
+    lang: z.string().trim().max(20).optional(),
+  })
+  .refine((value) => Boolean(value.brief || value.briefId), {
+    message: "A brief is required.",
+  });

@@ -1,0 +1,565 @@
+{
+  "savedAt": "2026-12-12T19:27:11.371Z",
+  "requestKey": "6dde06ecb4bb975cc680",
+  "brief": {
+    "id": "f1ef4b1c-b40d-45f5-9b2d-9ca4c2d0e190",
+    "generatedAt": "2026-12-12T19:27:02.536Z",
+    "fromCache": false,
+    "profile": {
+      "businessCategory": "Healthcare technology startup",
+      "businessDescription": "Mediscribe AI, an early-stage startup that appears to be building AI-powered medical scribing and clinical documentation software.",
+      "neighborhood": "",
+      "city": "Leander",
+      "county": "Williamson County",
+      "state": "TX",
+      "stage": "opening",
+      "confidence": "high"
+    },
+    "compliance": [
+      {
+        "order": 1,
+        "agency": "Texas DSHS",
+        "requirement": "Medical device manufacturer license, only if the software is a finished medical device; applicability to AI scribing software not confirmed",
+        "fee": "$495 for each place of business ($0–$499,999.99 gross annual device sales)",
+        "timing": "Valid for two years",
+        "status": "not_confirmed",
+        "sourceIds": [
+          "s24"
+        ]
+      }
+    ],
+    "competitors": [],
+    "observedGaps": [
+      {
+        "text": "No Leander-area AI medical scribing or clinical documentation competitors appear in sources; sources cover events, real estate, transportation, and a Danish furniture maker.",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s6",
+          "s7",
+          "s13",
+          "s16"
+        ]
+      }
+    ],
+    "competitorMessage": "Limited public data for this neighborhood. Showing businesses with their own sites.",
+    "demand": [
+      {
+        "item": "Weslynn 700-home master-planned community in west Leander; sales expected late 2027 — positive: population growth may expand local clinic customer base",
+        "date": "late 2027",
+        "effect": "unknown",
+        "sourceIds": [
+          "s13"
+        ]
+      },
+      {
+        "item": "Leander Road widening to four lanes (Southwest Bypass to Norwood Dr, Georgetown); TxDOT construction to begin next October — unknown: in Georgetown, minor impact on software startup",
+        "date": "October 2027",
+        "effect": "unknown",
+        "sourceIds": [
+          "s7"
+        ]
+      }
+    ],
+    "gap": {
+      "text": "No Leander-area AI medical scribing competitors found; sources cover events, real estate, transportation, and an unrelated Danish furniture maker.",
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s6",
+        "s7",
+        "s13",
+        "s16"
+      ]
+    },
+    "actions": [
+      {
+        "action": "Ask Texas DSHS whether AI scribing software counts as a finished medical device",
+        "because": "DSHS licenses manufacturers of finished devices; applicability to scribing software not confirmed",
+        "sourceIds": [
+          "s24"
+        ]
+      },
+      {
+        "action": "Partially supported: If DSHS says a license is required, budget for the manufacturer license fee and two-year renewal",
+        "because": "Lane lists $495 per place of business at lowest sales tier; license valid two years",
+        "sourceIds": [
+          "s24"
+        ]
+      },
+      {
+        "action": "Run your own competitor scan beyond local sources",
+        "because": "Sources returned no relevant scribing or clinical documentation competitors",
+        "sourceIds": [
+          "s2",
+          "s6",
+          "s16"
+        ]
+      },
+      {
+        "action": "Track Weslynn growth as a possible future clinic-customer signal",
+        "because": "700-home west Leander community with sales expected late 2027",
+        "sourceIds": [
+          "s13"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.facebook.com/groups/leandersmallbusiness/posts/3408121529360579",
+        "title": "Events in Leander and surrounding areas this week",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Sun, 06 Dec 2026 19:00:00 GMT",
+        "text": "Lots of activities this weekend! On Saturday, join Leander Pride for their monthly coffee meetup at Black Sugar Caffe in Cedar Park, and then check out The",
+        "id": "s1"
+      },
+      {
+        "url": "https://buzzforus.com/events/tx/leander/entertainment",
+        "title": "Entertainment Events in Leander, Texas | BuzzForUs",
+        "host": "buzzforus.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Tue, 17 Nov 2026 00:00:00 GMT",
+        "text": "![BuzzForUs](/static/img/Website_Logo_BG_Center.png)\n![BuzzForUs](/static/img/Website_Logo_BG_Center_Dark.png)\n\n# Entertainment Events in Leander, Texas\n\nBrowse upcoming entertainment events in Leander, Texas from local venues, organizers, and community calendars.\n\n[Read more...](/blog)\n\n![Get the app: App Store](/static/img/apple-appstore-dark.svg)\n![Get the app: Google Play](/static/img/google-play-badge-logo.svg)\n\nExplore nearby\n\n## More events in this city\n\n## Event search filters\n\nChoose from the states currently available on BuzzForUs. Changing state reloads the page with that state's cities and ZIP codes.\n\nJavaScript is disabled, so use this button after changing a filter.\n\n## Events\n\n## No events found\n\nTry a different location, date, distance, or category. For event submissions and issue reports, use the BuzzForUs mobile app.\n\nData source: bfu-api.\n\n![](/static/favicon.ico)\n\nFind Your Buzz.\n\nYou're Leaving BuzzForUs. Be safe!",
+        "id": "s2"
+      },
+      {
+        "url": "https://www.parkactivity.com/texas/leander/events",
+        "title": "Leander Library Events | ParkActivity",
+        "host": "parkactivity.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Fri, 04 Dec 2026 19:00:00 GMT",
+        "text": "### Jingle and Mingle (ages 11-17)\n\nLeander Public LibraryTweens–Teens\n\nJingle and Mingle is a two-hour holiday event held from 1:00 to 3:00 PM on December 18, 2026, at the Leander Public Library, for ages 11 to 17. The description provided does not list specific activities.\n\n## Saturday, Dec 19\n\n### Morning Puzzle Swap\n\nLeander Public Library\n\nAt the Leander Public Library on December 19, 2026, people can take part in a 30-minute Morning Puzzle Swap from 10:00 to 10:30 AM. No age group is specified for the event.\n\n### Books and Brews (Ages 18+)\n\n11894 Hero Way W A Leander TX 78641Adults [...] Leander Public LibraryTweens–Teens\n\nDungeons and Dragons is a four-hour session held at the Leander Public Library on December 12, 2026, from 1:00 to 5:00 PM, where participants play the tabletop role-playing game. It is open to ages 11 to 17.\n\n## Tuesday, Dec 15\n\n### Gaming For Grown-Ups (Ages 18+)\n\nLeander Public LibraryAdults\n\nAt the Leander Public Library on December 15, 2026, from 6:00 to 9:00 PM, adults aged 18 and older can take part in a three-hour gaming session. The event description does not list specific activities beyond gaming.\n\n## Wednesday, Dec 16\n\n### Tails & Tales Storytime (Ages 1+)\n\nLeander Public LibraryToddlers–Adults [...] Leander Public LibraryToddlers–Adults\n\nTails & Tales Storytime is a one-hour session from 10:30 to 11:30 AM on December 16, 2026, at Leander Public Library, where attendees take part in a storytime. It is for children ages 1 and up.\n\n### Writing Club (Ages 18+)\n\nLeander Public LibraryAdults\n\nThe Writing Club at Leander Public Library meets on December 16, 2026, from 6:00 PM to 7:30 PM, and is open to adults ages 18 and older. The event description is empty, so no details about the activities are available.\n\n## Friday, Dec 18\n\n### Brick Builders (Ages 3-10)\n\nLeander Public LibraryPreschoolers–Kids\n\nAt Brick Builders, held at the Leander Public Library on December 18, 2026 from 12:00 PM to 5:00 PM, participants can build with bricks. The event is for children ages 3 to 10.",
+        "id": "s3"
+      },
+      {
+        "url": "https://www.eventhound.com/leander-tx/best/saturday-events",
+        "title": "Best Saturday Events in Leander, TX | EventHound",
+        "host": "eventhound.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "text": "Businesses: Get your first month for $1\n\n# Best Saturday Events in Leander, TX\n\nDiscover the top-ranked places for saturday events in Leander. Compare venues, specials, events, reviews, and what's happening nearby.\n\nSearch deals, events, & more\n\nLeander, TX\n\nVERIFIED\n\nPromotions checked by our team\n\nFRESH\n\nUpdated daily with live data\n\nQUALITY\n\nRanked by value & experience\n\nLOCAL\n\nPersonalized for your area\n\n### Search distance\n\n5\n\nRanked Promotions  \nin your area\n\nVerified Promotions\n\nChecked for  \naccuracy\n\nLive Rankings\n\nContinuously  \nupdated\n\nUnbiased Rankings\n\nNo pay-to-play  \nrankings\n\nAbout Our Rankings\n\nLearn how we rank promotions →\n\n### Brunch\n\n### Dancing\n\n### Deals\n\n### Date Night\n\n### Entertainment\n\n### Events\n\n### Family Fun\n\n### Free Things to Do\n\n### Happy Hour [...] ### Family Fun\n\n### Free Things to Do\n\n### Happy Hour\n\n### Kids Activities\n\n### Live Music\n\n### Lunch\n\n### Market\n\n### Sports Bar Promotions\n\n### Taco Tuesday\n\n### Things to Do\n\n### Trivia\n\n### Karaoke\n\n### Virtual Events\n\n### Wine Wednesday\n\n## Saturday Events Rankings\n\n5 top-ranked saturday events in Leander\n\nTrail of Cheer\n\n### Trail Of Cheer\n\nNorth Buttercup Creek [...] ### Holiday Bazaar At The Bar - Dec 12\n\nLeander\n\nStep into the Trail of Cheer at The Fieldhouse! This FREE holiday walk-through is filled with twinkling lights, festive decorations, and plenty of Christmas photo ops. On Saturday, December 12, from 12 PM to 6 PM, enjoy the Holiday Bazaar at the Bar where you can shop local vendors, meet Santa, and enjoy live music while sipping on festive drinks. The atmosphere is perfect for making Christmas memories with the whole family. Plus, stick around for Live Band Karaoke starting at 6 PM! Admission is free for all ages, so come join the fun and celebrate the holiday season!\n\nWhy it ranks\n\n### Know something awesome happening?\n\nHelp your community discover the best events, deals, restaurants, and activities.",
+        "id": "s4"
+      },
+      {
+        "url": "https://indulgelocal.com/LeanderTX?page=calendar",
+        "title": "Leander | InDulgeLocal",
+        "host": "indulgelocal.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Fri, 04 Dec 2026 19:00:00 GMT",
+        "text": "## What's Happening.\n\nNo published events for this selection.\n\n## Find your local.\n\nOne region. Many communities.\n\nEverything Local.\n\n### Stay local.\n\nGet local stories and events in your inbox.",
+        "id": "s5"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/Jiz2Ih8ml7Le",
+        "title": "Leander ApS",
+        "host": "tavily.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "text": "# Leander ApS\nID: Jiz2Ih8ml7Le\nWebsite: www.leander.com\nHeadquarters: Silkeborg, Denmark\nLinkedIn: www.linkedin.com/company/leander-a-p-s · 1,835 followers\nIndustry: Furniture and Home Furnishings Manufacturing\nIndustry codes: SIC 50, 502, NAICS 42, 423\nCompany type: Privately Held\nParent company: Bare Collective (barecollective.com/)\nFounded: 1998\nBusiness model: B2C\nSaaS: no [...] \nSocial profiles: www.facebook.com/leander.furniture, www.facebook.com/leanderfurniture, www.crunchbase.com/organization/leander-4db6, www.instagram.com/leander.furniture, www.youtube.com/channel/ucyy_smf2-qacbgydkgsipya\nPhone: 45-86-86-90-88\nDescription: Leander is a Danish furniture manufacturer designing high-quality furniture for children that unites functionality and aesthetics. It all started in 1998 by Stig Leander and the idea of the cradle. [...] Stig Leander’s ability to see and unite shape and function has created a unique range of furniture for children. A range that is strong enough to stand alone - and a range that is much more than merely furniture. Today Leander is an international furniture manufacturer designing furniture for children. We believe in shape, function and honest materials. And that the best ideas emerge from a need; a problem that needs to be solved. We still keep to the same design philosophy it all began with.",
+        "id": "s6"
+      },
+      {
+        "url": "https://communityimpact.com/northwest-austin/transportation/road-extensions-tolls-and-bridges-6-austin-metro-transportation-updates",
+        "title": "6 Austin metro transportation updates to know | Northwest Austin | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Mon, 07 Dec 2026 20:05:00 GMT",
+        "text": "Check out the latest transportation project updates across the Austin metro.\n\n## Upcoming projects\n\nProject: The project will expand Leander Road, from Southwest Bypass to Norwood Drive in Georgetown, to four lanes.\n\nUpdate: As of September, all right of way has been acquired and utilities are continuing to be relocated. The Texas Department of Transportation will begin construction next October.",
+        "id": "s7"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgvouXCl1In",
+        "title": "leander city hall",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "text": "A construction site with partially completed buildings, surrounded by a parking area and roadways. ... Please fix the road in front of the Adventist please!!",
+        "id": "s8"
+      },
+      {
+        "url": "https://georgetowntexas.gov/transportation/street_closures.php",
+        "title": "Street and Lane Closures",
+        "host": "georgetowntexas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "List of Traffic Conditions, Road & Lane Closures. Updated Dec. 10, 2026. Church Street lane closures with flaggers for milling and paving work from 18th",
+        "id": "s9"
+      },
+      {
+        "url": "https://www.facebook.com/lagovistapd/posts/traffic-update-the-roadway-has-reopened-to-trafficwe-appreciate-everyones-patien/1650660787089236",
+        "title": "Lago Vista Police Department on Facebook: \"TRAFFIC UPDATE 🚧 The roadway has reopened to traffic. We appreciate everyone’s patience and understa…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Mon, 07 Dec 2026 17:31:14 GMT",
+        "text": "# Lago Vista Police Department on Facebook: \"TRAFFIC UPDATE 🚧 The roadway has reopened to traffic. We appreciate everyone’s patience and understa…\"\n\nTRAFFIC UPDATE 🚧\n\nThe roadway has reopened to traffic.\n\nWe appreciate everyone’s patience and understanding during this morning’s road closure.\n\nAs always, please drive safely!\n- Author: Lago Vista Police Department\n- Posted: 2026-12-07T17:31:14+00:00\n- Reactions: 2\n- Comment count: 0\n- Shares: 0\n- Privacy: Public",
+        "id": "s10"
+      },
+      {
+        "url": "https://www.facebook.com/kaaltv/posts/austins-three-year-i-90-bridge-project-reached-a-milestone-with-the-opening-of-i/1489216753325692",
+        "title": "ABC 6 News - KAAL TV on Facebook: \"Austin’s three-year I-90 bridge project reached a milestone with the opening of its eighth and final…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Fri, 11 Dec 2026 18:12:03 GMT",
+        "text": "- Author: ABC 6 News - KAAL TV\n- Posted: 2026-12-11T18:12:03+00:00\n- Shared link: \n- Links: \n- Reactions: 128\n- Comment count: 16\n- Shares: 8\n- Privacy: Public [...] \n\n# Comments\n- ABC 6 News - KAAL TV: \n- Brian Schulz: Glad we made it\n- Madelyn Dolch: 🙌\n- Judy Dugan: Thank you🥰 Great job\n- Becky Hines: Yay!!\n- Suzanne Wiseman Stowell: Now to fix the I90 roads that were torn to shreds during this project… they are a mess\n- Kalle Akkerman: I cried today..\n- Christina Stephens: Yea\n- Lorraine Schewe: Great [...] \n- Jeffrey Hovland: It looks awesome 😎\n  - Mary Fleming Kruger: Suzanne Wiseman Stowell Just where are they \"torn to shreds\"? I have not encountered any problems on I-90 from the east end to the west end of Austin.\n  - Erica Oleson: Suzanne Wiseman Stowell 💯\n  - Holly Jeannétte: Suzanne Wiseman Stowell Where are you seeing these shredded roads? They’ve covered over every bit of damage that was done. Granted, the concrete sections look silly, but they’re smooth.",
+        "id": "s11"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DgvGt-Dh0uB",
+        "title": "City of Anna, Texas on Instagram: \"🚦 It’s been a busy week for roadway updates, Anna! We’ve got more good news to share! TxDOT began co…\"",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Wed, 09 Dec 2026 17:22:58 GMT",
+        "text": "# City of Anna, Texas on Instagram: \"🚦 It’s been a busy week for roadway updates, Anna! We’ve got more good news to share! TxDOT began co…\"\n\n🚦 It’s been a busy week for roadway updates, Anna!\n\nWe’ve got more good news to share! TxDOT began construction this week on a new traffic signal at Rosamond Parkway and US 75, near Kroger.\n\nThe signal is expected to be completed by summer 2027 and will help improve safety and traffic flow for everyone traveling through the area. [...] We’re excited to see work underway and will keep our neighbors updated as the project moves forward!\n\n[Image: Video by City of Anna, Texas on December 09, 2026. May be an image of lighting, road and text.]\n- Author: @cityofanna (City of Anna, Texas) (verified)\n- Posted: 2026-12-09T17:22:58+00:00\n- Type: clips\n- Audio: cityofanna\n- Likes: 72\n- Comments: 2",
+        "id": "s12"
+      },
+      {
+        "url": "https://www.statesman.com/business/real-estate/article/leander-homes-for-sale-weslynn-giddens-ranch-22535724.php",
+        "title": "New 700-home Leander neighborhood is being built around old oak trees",
+        "host": "statesman.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+        "text": "# The Giddens family ranch is becoming Weslynn, a 584-acre community planned around existing hills and live oaks.\nAdd Us\n\n%26utm_source%3Dfacebook.com%26utm_medium%3Dreferral)%26utm_source%3Dt.co%26utm_medium%3Dreferral&text=100-year-old%20Leander%20ranch%20becomes%20a%20700-home%20neighborhood%20%E2%80%94%20with%20one%20request%20from%20grandma&via=statesman)%26utm_source%3Dbsky.app%26utm_medium%3Dreferral)\n\nImage 1: Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027. [...] Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027.\n\nRandolph Texas Development\n\nWhen the Giddens family was clearing land for crops in what is now west Leander, the family’s grandmother drew a line at the trees around her house.\n\nImage 2\n\nVideo 1\n\nKeep Watching\n\n“Don’t touch my trees,” developer Randy Rollo said, recalling the story he was told about the ranch.\n\nAdvertisement [...] Today, Weslynn’s entrance at 15000 Hero Way West is about five miles from the 183-A tollway and Northline, the 116-acre development intended to give Leander a new downtown. Retail and restaurant space is in the works there, and the city says construction on a Rooms To Go showroom along the toll road is expected to start in January.",
+        "id": "s13"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgX69ZaDYFp",
+        "title": "Leander continues to grow, and its latest development is bringing ...",
+        "host": "instagram.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "text": "Leander is getting a new downtown… and there's a lot to talk about. Meet Northline, a 116-acre development bringing new restaurants, shops, gathering spaces,",
+        "id": "s14"
+      },
+      {
+        "url": "https://www.facebook.com/communityimpactatx/posts/leanders-northline-development-is-getting-its-first-phase-of-retail-with-shops-a/1777048121096786",
+        "title": "Leander's Northline development is getting its first phase of retail ...",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "text": "When complete, this 115-acre mixed-use project will include shopping, dining, housing, and a town center near Leander's Transit-Oriented Development area,",
+        "id": "s15"
+      },
+      {
+        "url": "https://theninoteam.com/blog/crystal-village-filled-up-first-leander-union-is-holding-its-patios-for-local-chefs",
+        "title": "Leander Union and Crystal Village: Crystal Falls Pkwy & 183A",
+        "host": "theninoteam.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Wed, 02 Dec 2026 05:00:00 GMT",
+        "text": "Last June, Topo Development Group architect Eileen Wright told the Austin American-Statesman that Leander Union's courtyards would have furniture under the oak trees so \"anyone can grab a coffee and sit there.\" The buildings are finished. City officials and business leaders held the completion ribbon-cutting on Oct. 21 at the 13-acre project just east of Crystal Falls Parkway and 183A Toll. The coffee is still coming. [...] \n# The Southeast Corner Leased to Names Leander Already Knew\nCrystal Village sits at the southeast corner of the 183A Tollway and East Crystal Falls Parkway. The Statesman identifies its developer as Alaska-based Koniag Inc. Its tenants have opened one at a time over almost three years: [...] \n# Across the Parkway, the Buildings Came Before the Menus\nLeander Union is a different kind of project, and its numbers show it. Topo Development Group's 155,000-square-foot development at 10860 E. Crystal Falls Parkway spreads 10 buildings across 13.8 acres, with trails between them under oak trees, the Statesman reported. Its project registration with the Texas Department of Licensing and Regulation lists an initial construction cost of $21.4 million. Topo is the Austin firm behind Springdale General in East Austin.",
+        "id": "s16"
+      },
+      {
+        "url": "https://www.facebook.com/CityofLeander/posts/city-hall-groundbreakingthe-city-of-leander-plans-to-lease-approximately-40000-s/1473661471613341",
+        "title": "The City of Leander, Texas on Facebook: \"City Hall Groundbreaking The City of Leander plans to lease approximately 40,000 square feet in a 95…\"",
+        "host": "facebook.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.588Z",
+        "publishedDate": "Wed, 09 Dec 2026 22:19:27 GMT",
+        "text": "# The City of Leander, Texas on Facebook: \"City Hall Groundbreaking The City of Leander plans to lease approximately 40,000 square feet in a 95…\"\n\nCity Hall Groundbreaking\nThe City of Leander plans to lease approximately 40,000 square feet in a 95,000-square-foot commercial office building in the Northline development for 10 years. The space will accommodate city offices, City Council chambers, and a temporary City Hall.\nCompletion is anticipated in 2028.\n\n[Image: May be an image of text] [...] \n- Author: The City of Leander, Texas\n- Posted: 2026-12-09T22:19:27+00:00\n- Shared link: \n- Links: \n- Reactions: 55\n- Comment count: 16\n- Shares: 7\n- Privacy: Public [...] \n# Comments\n- Christine J H Glover: So happy you'll finally have the space you need to run our growing city's needs and prepare for the future!!\n- Keshia Contreras: Exciting news for Leander!! 🥳\n- Live Dane: Well deserved!\n- Merry Motley: Where’s the entertainment ?\n- Alona Robinson: We don’t need any more commercial buildings until the ones that we do have get filled. Stop taking up land for empty strip malls.\n- Shanan Shepherd: The City outgrew its existing facilities years ago. This will be a good thing!",
+        "id": "s17"
+      },
+      {
+        "url": "https://www.businesslicenses.com/Licenses/TX/Travis/Leander-4845342016",
+        "title": "Business Licenses and Permits in Leander, TX",
+        "host": "businesslicenses.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# How Can I Apply for a Leander, Texas Business License?\nApplying for a Leander, Texas Business License usually requires completing a large list of forms and confusing documentation. It will also involve different steps along the way, depending on the specifics of your business. [...] \n# How to Get a Leander, Texas Business License\nBelow are details on the required paperwork and processes you are legally mandated to go through to obtain a Leander, Texas Business License. As you can see, to obtain a business license in Leander, Texas, you have to reach out to multiple agencies at various levels of government, including federal, state, county and local level offices. [...] \n# Business Licenses Required at All Levels of Government for Businesses in Leander, Texas\nPlease note that the results below are for illustration purposes only and may contain licenses that are not currently imposed by the jurisdiction shown. If you need any assistance please contact us at 1-800-870-0285.\n\nLevels\n\nNumber of License Types\n\n## Federal Level\n\nExpand to view results. Please register to view in full.\n\n# 36 RESULTS\n\nVisit LicenseSuite for all  \nBusiness License Needs",
+        "id": "s18"
+      },
+      {
+        "url": "https://englishoverview.com/licensing-challenges-facing-new-healthcare-businesses-in-texas",
+        "title": "Licensing Challenges Facing New Healthcare Businesses In Texas",
+        "host": "englishoverview.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# Licensing Challenges Facing New Healthcare Businesses In Texas\nEach license has its own standards, inspections, and renewal dates. Every choice carries risk. You must protect patients, follow the law, and keep your doors open. That pressure can feel crushing. This blog explains the most common licensing hurdles for Texas healthcare startups. It also shows how planning, record keeping, and clear policies can protect your new business. You should not face this maze alone. [...] Resources like dklawg.com and state guidance can help you move forward with more control and less fear.\n\n## Know which license you need before you spend money\n\nYour business model must match a specific license. If you guess, you lose time and cash. Some common examples in Texas include: [...] \n## Common licensing hurdles for Texas healthcare startups\nMost new owners hit the same set of problems. You can prepare for them.\n\nEach problem creates delay. Every delay increases rent, payroll, and stress while you have no revenue. Careful planning cuts those risks.\n\n## Key Texas agencies and what they control\n\nTexas spreads oversight across several offices. You must send the right form to the right place. This table gives a simple comparison.",
+        "id": "s19"
+      },
+      {
+        "url": "https://smallbiztrends.com/llc-license-requirements",
+        "title": "Essential LLC License Requirements You Need to Know",
+        "host": "smallbiztrends.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# Essential LLC License Requirements You Need to Know\n## Understanding LLC License Requirements in Texas\n---\n\nWhen you’re starting an LLC in Texas, it’s vital to understand the specific license requirements that may apply to your business.\n\nTexas doesn’t require a general business license at the state level, but depending on your industry, you may need specific occupational licenses. For instance, professions like healthcare and law mandate professional licenses, and failing to obtain these can lead to legal penalties.",
+        "id": "s20"
+      },
+      {
+        "url": "https://stripe.com/resources/more/how-to-get-a-business-license-in-texas",
+        "title": "How to Get a Business License in Texas | Stripe",
+        "host": "stripe.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# Key takeaways\n- Texas has no general state business license. Requirements will depend on your business structure, industry, and location.\n- Businesses typically need a sales and use tax permit, plus any required local permits or licenses.\n- Renewal timelines and penalties for failing to renew on time vary by license. Occupational licenses from the Texas Department of Licensing and Regulation (TDLR) carry the biggest penalties for lapsing. [...] \n# What types of business licenses and permits does Texas require?\nTexas splits licensing into four separate categories. Here’s what each one entails:\n- Professional and occupational licenses: If your business employs cosmetologists, real estate agents, healthcare providers, or other regulated professions, then you will need a license from the Texas Department of Licensing and Regulation (TDLR) or the board that oversees your industry, such as the Texas Medical Board or the Texas Real Estate Commission. [...] \n- Local permits: Cities and counties don’t issue general business licenses, but you might need a certificate of occupancy before you open a physical location. They might also require a health permit, signage permit, or fire inspection, depending on your industry and address.",
+        "id": "s21"
+      },
+      {
+        "url": "https://www.texasunfold.com/texas-business-license-requirements",
+        "title": "Texas Business License Requirements Explained (2026) - Texas Unfold",
+        "host": "texasunfold.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# Texas Business License Requirements Explained (2026)\n## Who Needs a Business License in Texas?\n- Restaurants\n- Food trucks\n- Retail stores\n- Construction companies\n- Childcare businesses\n- Healthcare practices\n- Real estate businesses\n- Auto repair shops\n- Beauty salons\n- Electrical businesses\n- Plumbing companies\n- Alcohol-related businesses\n- Home-based businesses\n- Professional consulting firms\n- Online businesses selling taxable products [...] \n## Steps to Obtain Business Licenses in Texas\nAlways check with the local authorities where your business will operate.\n\nStep 5: Apply for Required Tax Permits\n\nBusinesses selling taxable goods or services typically need to register for the appropriate tax permits before beginning operations.\n\nStep 6: Complete Inspections\n\nSome businesses require inspections before opening.\n\nExamples include:\n- Restaurants\n- Daycare centers\n- Manufacturing facilities\n- Healthcare clinics",
+        "id": "s22"
+      },
+      {
+        "url": "https://www.avalara.com/us/en/learn/licenses/texas/leander.html",
+        "title": "Leander, TX, Business Licenses and Permits.",
+        "host": "avalara.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "Leander, Texas business licenses\n\nIdentify the licenses, permits, and how many you need to start or grow your business in Leander.\n\nFind my licenses\n\nTo view video, please enable cookies\n\nMake finding and applying for business licenses less complicated\n\nGetting the right business license is crucial to starting your company on the right foot. But identifying and applying for licenses can be confusing and complicated. Business Licenses by Avalara helps make it easier.\n\nwhat we do: [...] Avalara License Guidance $99\n\nLearn license requirements, find applications, and get help submitting them.\n\nAvalara License Filing, starting at $499 per location\n\nLet our business license experts prepare your applications for you.\n\nFind my licenses\n\nKnow why you need licenses and permits in Leander [...] On top of your business license, you may need a food service license for your restaurant in Leander. These licenses are often issued by the health department in your area. After you’ve gotten your food service license in Leander, the health department will start making inspections of your business.\n\nBeverage alcohol licenses",
+        "id": "s23"
+      },
+      {
+        "url": "https://www.dshs.texas.gov/medical-device-manufacturers-distributors/licensing-requirements-medical-device-manufacturers-distributors",
+        "title": "Licensing Requirements - Medical Device Manufacturers and Distributors | Texas DSHS",
+        "host": "dshs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "## Device Manufacturers\n\nMedical device manufacturers may apply for a license online, or by completing and returning a license application form. Licenses are valid for two years unless amended, suspended or revoked. For assistance in completing applications, call 512-834-6727.\n\n“Manufacturer” means a person who manufactures, fabricates, assembles or processes a finished device. The term includes a person who repackages or relabels a finished device. The term does not include a person who only distributes a finished device. “Finished Device” means a device, or any accessory to a device, which is suitable for use, whether or not packaged or labeled for commercial distribution.\n\n### Fee Schedule For Device Manufacturers [...] ### Fee Schedule For Device Manufacturers\n\nLicense fees are based on gross annual sales of ALL devices sales at each licensed place of business.\n\n| Fees for Device Manufacturers - Initial/Renewal License or Change of Ownership |  |\n---|\n| Gross Annual Device Sales | Licensing Fees |\n| $0 – $499,999.99 | $495 for each place of business |\n| $500,000 – $9,999,999.99 | $2,225 for each place of business |\n| $10,000,000 or more | $3,708 for each place of business |\n\n| Fees for Device Manufacturers - Minor Amendments (Name, Address) |  |\n---|\n| Gross Annual Device Sales | Licensing Fees |\n| $0 – $499,999.99 | $240 for each place of business |\n| $500,000 – $9,999,999.99 | $1,080 for each place of business |\n| $10,000,000 or more | $1,800 for each place of business |\n\n## Device Distributors [...] # Licensing Requirements - Medical Device Manufacturers and Distributors\n\n## Table of Contents\n\n## Licensing Options\n\nMedical device manufacturers and distributors may use the Regulatory Services Online Licensing System to apply for new (initial) licenses or to renew existing licenses. A additional fee may be charged for online licenses.\n\nLicenses may be renewed online during the eligibility period beginning 60 days prior to the license expiration date and ending on the license expiration date.\n\nAt this time, we are unable to process applications online for minor amendment changes to a license, such as name or address changes. Multiple product licenses may not be obtained or renewed using the online licensing system.\n\n## Device Manufacturers",
+        "id": "s24"
+      },
+      {
+        "url": "https://www.hhs.texas.gov/providers/child-care-regulation/become-a-provider/become-a-child-care-home-provider",
+        "title": "Become a Child Care Home Provider | Texas Health and Human Services",
+        "host": "hhs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "When your eApplication has been successfully submitted, you will receive a confirmation number. You will also receive instructions for submitting your fee payment and other supplemental documents. You can begin gathering supplemental information, but do not submit fee payments until CCR contacts you with your operation number and sends you an invoice.\n\nWithin a few business days you should receive a call from a CCR representative in your area to discuss the status of your application, provide you with an operation number (this will later become your permit number if you are granted a permit), and to help answer any outstanding questions that you may have.\n\nYou can also periodically check the status of your application by logging into your account. [...] ### Technical Assistance\n\nCCR will assist you every time you need it. We will support you at your pre-application class, at every inspection, over the phone, and on-line. We encourage you to use the forms and documents created for you. Visit the on-line Technical Assistance Library.\n\n### Fees\n\nCCR is required to charge fees for processing applications, issuing permits, and conducting background checks. CCR also collects an annual fee that is due each year on the anniversary date of the issuance of your permit. The money from fees is deposited in the state's general revenue fund.\n\n### Compliance History\n\nInformation about your home and its compliance history will be available on our public Search Texas Child Care website.\n\n### Zoning, Building Codes and other Legal Requirements [...] If you do not receive the confirmation email (subject line “Complete Registration”) within 24-hours, please check your spam folders. If you still have not received the email, attempt to register again and watch for any errors when you submit your registration. If you continue to have difficulty registering, please contact your local Child Care Regulation office.\n\n## Step 5 – Submit an Online Application and Fees\n\nAfter you have successfully registered and activated your account, you will need to log in to your account. Once you are logged in, you will be able to complete and submit an online application (eApplication) from within your account.",
+        "id": "s25"
+      },
+      {
+        "url": "https://www.hhs.texas.gov/providers/child-care-regulation/become-a-provider/become-a-child-care-center-based-provider",
+        "title": "Become a Child Care Center-Based Provider | Texas Health and Human Services",
+        "host": "hhs.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "### Liability Insurance\n\nInsurance coverage is an important protection for your business. CCR requires applicants for a licensed child care center, before or after-school program, or school-age program to obtain proof of coverage before CCR issues a permit. Learn more in the Texas Administrative Code.\n\n### Application Materials\n\nYour complete application packet includes the application form, application fee, and other supplemental forms and documents. For example, a Plan of Operation, including policies and procedures, is a document that is an important part of the application for some licensed operations. It requires your time and attention. It is your written plan showing how you intend to comply with minimum standards.\n\n### Application Inspection [...] ### Application Inspection\n\nAfter you submit a completed application, CCR staff will conduct an inspection to ensure you and your operation comply with the applicable statutes, administrative rules and minimum standards. After your operation demonstrates compliance with minimum standards, CCR staff will issue an initial license to you.\n\n### Technical Assistance\n\nCCR staff will assist you every time you need it. We also encourage you to use the forms and documents created for you. Visit the online Technical Assistance Library.\n\n### Fees [...] ### Fees\n\nCCR is required to charge fees for processing applications, issuing permits, and conducting background checks. CCR also collects an annual fee that is due each year on the anniversary date of the issuance of your license. The money from fees is deposited in the state's general revenue fund.\n\n### Compliance History\n\nInformation about your child care center and its compliance history will be available to anyone on our public Search Texas Child Care webpage.\n\n### Zoning, Building Codes and other Legal Requirements",
+        "id": "s26"
+      },
+      {
+        "url": "https://www.tdlr.texas.gov/ihb/ihbfees.htm",
+        "title": "Fee Schedule",
+        "host": "tdlr.texas.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.571Z",
+        "text": "# Fee Schedule\nRegistration fees are paid annually to maintain registration under the Texas IHB program.\n| Registration Type | \\Registration Fee | Registration fee if expired less than 90 days | \\\\Registration fee if expired less than 1 year but over 90 days |\n|---|---|---|---|\n| Manufacturer – for each manufacturing location | $750.00 | $1,125.00 | $1,500.00 |\n| REF Builder – for main business location | $750.00 | $1,125.00 | $1,500.00 | [...] \n| Design Review Agency (DRA) – for each agency | $300.00 | $450.00 | $600.00 |\n| Third Party Inspection Agency (TPIA) – for each agency | $150.00 | $225.00 | $300.00 | [...] \n\\ If renewed by date of expiration – renewal application and fee must be received by Department by expiration date or late registration fees apply\n\n\\ If registration has been expired for more than 1 year, then applicant must apply as new registrant and comply with the requirements for new applications.",
+        "id": "s27"
+      },
+      {
+        "url": "https://openregulatory.com/videos/leander-markisch-building-ai-for-radiology-at-floy-healthcare-startup-meetup-1",
+        "title": "Leander Märkisch: Building AI For Radiology at Floy (Healthcare Startup Meetup #1) - OpenRegulatory",
+        "host": "openregulatory.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Leander Märkisch: Building AI For Radiology at Floy (Healthcare Startup Meetup #1)\nWatch Leander Märkisch, Co-Founder and \"Chief Plumber\" of Floy, talk about Building AI For Radiology and moving fast in highly-regulated environments.  \n  \nFor our first meetup, my thoughts were like \"let's choose an average speaker to try things out\". Shortly later, I was like \"screw it\" and messaged Leander whether he'd be willing to do a talk!  \n  \nSo, to be clear, Leander is no average speaker, and the company he co-founded, Floy, is certainly no average company. [...] It's probably one of the hottest Radiology AI companies in Europe right now, and rightly so! They've recently raised their series A at 5.4 million Euros after their pre-seed rounds of 3.4 million. They've gained a lot of attention for growing fast, too - they state that they've captured 14% of the German Radiology market. [...] \n## You might also like\n### B2B Sales And Generating Revenue: Tatyana Eliseeva, Healthcare Startup Meetup #3\n79 views · about 2 years ago Matthew Fenech: DiGA For Glucose Control at Una Health (Healthcare Startup Meetup #2)  47:35\n\n### Matthew Fenech: DiGA For Glucose Control at Una Health (Healthcare Startup Meetup #2)\n\nDr. Oliver Eidel\n\n264 views · over 2 years ago Case Studies\n\n### Exakt Health: MDD Class I Compliant in 3 Months\n\nUpdated about 2 years ago\n\nDr. Oliver Eidel\n\nDr. Oliver Eidel",
+        "id": "s28"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=bZVivAZUNNw",
+        "title": "Leander Märkisch: Building AI For Radiology at Floy (Healthcare Startup Meetup #1)",
+        "host": "youtube.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Leander Märkisch: Building AI For Radiology at Floy (Healthcare Startup Meetup #1)\nIt's probably one of the hottest Radiology AI companies in Europe right now, and rightly so! They've recently raised their series A at 5.4 million Euros after their pre-seed rounds of 3.4 million. They've gained a lot of attention for growing fast, too - they state that they've captured 14% of the German Radiology market. [...] \n## Transcript\nto use once you've actually found the menu entry all right so with that out of the way the next point is leander's talk um that was that was actually kind of funny because I thought for the first the first episode of this Meetup do I kind of like ask theand because because leanda is such an interesting person and actually one of the like best speakers I could think of but I thought okay screw it let's ask the best one I can think of right now and just hope that enough people show up so I was [...] we started with Floy because um there have been a lot of lot of radiology I companies out there before us and they did some really good job I mean Aller work for one withar and they did some really good technology and went also through the regory approval process I think the hard part is is is monetized in a way that allows you to have a sustainable business and what we do differently at Flo is that we didn't start out by selling to doctors but rather partner with Radiologists to offer patients",
+        "id": "s29"
+      },
+      {
+        "url": "https://leanderhealthcare.com",
+        "title": "Home - Leander Healthcare",
+        "host": "leanderhealthcare.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Smart innovations lead to major improvements in healthcare\n## Founded in 2009\nLeander Healthcare was founded in Vleuten in 2009 by Edwin Leander. With knowledge and experience gained at international pharmaceutical and medical device companies, he started as an independent entrepreneur with the exclusive distribution of medical devices in the Benelux.\n\nThe portfolio mainly consists of niche products that make a difference for the patient: Bonalive, NBF Gingival Gel and our ductoscopy solution. [...] \n\n## bonalive\n## Our products\n\n#### Bonalive S53P4 bioactive glass is a technology that can be used for disturbed bone growth\n\nBonalive has been on the market for quite some time and is used in various ways within the ENT, Ortho, Trauma, Spine and Diabetic foot. The main benefits of Bonalive are its antibacterial effect and the promotion of bone growth.\n\nView Bonalive [...] \n\n## Ductoscopy\n\n#### Rapid diagnosis and prevention in mammalogy\n\nThe new procedure of micro endoscopic dusctoscopy is a practical diagnostic method for visual inspection of the ducts in the chest with a camera.\n\nView Ductoscopy",
+        "id": "s30"
+      },
+      {
+        "url": "https://nl.linkedin.com/company/leander-healthcare",
+        "title": "Leander Healthcare | LinkedIn",
+        "host": "nl.linkedin.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Leander Healthcare\nDescription: Leander Healthcare is a Dutch company and delivers highly innovative and technologically advanced medical products to hospitals in Belgium, Luxemburg and the Netherlands. By introducing smart innovative medical products, treatments protocols are raised to a higher level. This leads to huge improvements in health care. BonAlive® bioactief glass S53P4 is one of our most impressive innovations which we bring to market. [...] It is able inhibit bacterial growth and regenerate new bone in chronic osteomyelitis without the need of local antibiotics. This new treatment protocol decreases antibiotics usage, decreases a minimum of two surgeries to one, increases quality of life of the patient and altogether decreases costs. Leander Healthcare was founded in 2009 and is located in Vleuten nearby the city of Utrecht in the Netherlands.\nLinkedIn:  · 127 followers\nIndustry: Medical Equipment Manufacturing [...] Type: Privately Held\nHeadquarters: Vleuten, Utrecht, Netherlands",
+        "id": "s31"
+      },
+      {
+        "url": "https://www.medbelle.com/blog/medbelle-news/technology-leadership-leander-de-laportes-vision-in-2022",
+        "title": "Technology & Leadership: Leander de Laporte's Vision in 2022",
+        "host": "medbelle.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "Medbelle\n\nRefer a PatientContact\n\n# Technology & Leadership: Leander de Laporte's Vision in 2022\n\nAs co-founder of Medbelle, Leander's vision for the company has gone from strength to strength, but its core values have remained the same. Learn more about Leander's goals for the coming year and what's next for the digital hospital.\n\nTechnology & Leadership: Leander de Laporte's Vision in 2022 [...] \n#### What new projects are you excited about working on?\n\nI have always been passionate about technology and we have a bigger technological project coming up. In 2022, we will build out our Medbelle Operating System to become a best-in-class care management tool for secondary care. It will enable consultant surgeons to streamline their admin, manage quality in a more transparent way, and augment their team with Medbelle’s patient care advisers in an instant. [...] \n#### We call ourselves a digital hospital, how does the technology we’ve built support our mission? How has it developed?\n\nOn a high level, we're not so different from a traditional hospital, just without the constraints of bricks and mortar. I think there are two main things that make Medbelle a digital hospital:\n1. A curated network of consultants and facilities based on metrics that take us nearer our mission of raising the standard of healthcare for all.",
+        "id": "s32"
+      },
+      {
+        "url": "https://honestmed.com/collections/leander-health-technologies-inc",
+        "title": "Leander Health Technologies Inc. – Honest Medical",
+        "host": "honestmed.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Leander Health Technologies Inc.\nNo products found\n\nHonest Medical is proud to carry products from Leander Health Technologies Inc., a manufacturer focused on developing medical and health technology solutions for clinical and home care settings. This collection brings together the Leander product line in one place, making it straightforward for facilities, practitioners, and individual buyers to source the equipment and supplies they rely on. [...] Buyers who search for a specific manufacturer are usually looking for consistency — the same construction, the same specifications, and the same performance they've come to trust across repeat orders. Whether you're restocking for a clinic, outfitting a home care environment, or standardizing on a brand you already know, shopping by manufacturer helps ensure the products you receive match what your protocols and workflows are built around. [...] If you're comparing manufacturers or building out a broader purchasing list, it can help to review adjacent health technology and supply brands side by side. Explore related collections such as Action Health, Agilent Technologies, and AMD Technologies to see how offerings and price points align with your needs. For questions about product compatibility, bulk ordering, or availability of a specific Leander item, our team is available to help you find the right fit.",
+        "id": "s33"
+      },
+      {
+        "url": "https://siliconangle.com/2025/06/19/healthcare-technology-startup-commure-raises-200m-ahead-ipo",
+        "title": "Healthcare technology startup Commure raises $200M ahead of IPO - SiliconANGLE",
+        "host": "siliconangle.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "AI  AI  AI\n\n### Healthcare technology startup Commure raises $200M ahead of IPO\n\nCommure Inc., a startup that develops software for healthcare organizations, has raised $200 million in funding from General Catalyst.\n\nThe company announced the investment today. The capital was provided by General Catalyst’s Customer Value Fund, which helps startups finance sales and marketing programs. Commure earlier raised $500 million in funding from Nvidia Corp., Y Combinator and other prominent investors. [...] Several of the company’s applications use artificial intelligence to automate manual work for users. One service, Ambient AI, can record a physician’s patient conversations and automatically generate medical notes. It’s also capable of syncing those notes to each patient’s electronic health record. [...] Commure’s other software products span a range of use cases. Healthcare organizations can use them to manage billing tasks, process patient referrals and create a self-service web portal for booking doctor’s appointments. Furthermore, Commure sells a line of medical devices that physicians can use to remotely monitor a patient’s condition.",
+        "id": "s34"
+      },
+      {
+        "url": "https://www.vccircle.com/villgro-innovations-invests-healthcare-technology-startup-windmill",
+        "title": "Villgro Innovations invests in healthcare technology startup Windmill Health",
+        "host": "vccircle.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "- Home\n- Healthcare\n- Villgro Innovations invests in healthcare technology startup Windmill Health [...] \n# Villgro Innovations invests in healthcare technology startup Windmill Health\n“Every single baby should have access to a safety net of resuscitation at birth. Till now, the emphasis has been on training health workers while the device has stayed the same for three decades. Our solution is to make the device itself intuitive and more effective,” said Bansal and Ayesha.",
+        "id": "s35"
+      },
+      {
+        "url": "https://www.ubereats.com/store/leander-quick-stop-%3A-indian-and-nepali-fast-food/BzBq_BckUjqJlFQP3p8vbg",
+        "title": "Order Leander Quick Stop : Indian and Nepali Fast food - Menu & Prices - Leander Delivery | Uber Eats",
+        "host": "ubereats.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# 4.1\n• annadrennan • 05/03/25\n\n\"Great quality, taste and proportions. You wouldn't go wrong with their Momos and Biryanis\"\n\n• Surya R. • 11/28/24\n\nx $0 delivery fee (new users)\n\nOther fees x\n\nEnter address\n\nto see delivery time\n\nEvery Day\n\n10:00 AM-9:40 PM\n* ### Featured items\n  - #1 most liked\nChicken Biryani Delight\n\n    $9.59 $11.99 •  65% (67)\n\n    20% off\n  - #2 most liked\nNoodles\n\n    $9.19 $11.49 •  60% (33)\n\n    20% off\n  - #3 most liked\nChicken Curry\n\n    $9.19 $11.49 •  87% (8)\n\n    20% off [...] - Goat Curry Classic\n$11.99 $14.99 •  86% (15)\n\n    20% off\n  - Butter Chicken Supreme\n$10.39 $12.99 •  79% (54)\n\n    20% off\n  - Classic Tikka Masala\n$12.49 •  81% (32)\n  - Naan\n$2.99 •  86% (61)\n  - Mattar Paneer Masala\n$9.99 $12.49 •  85% (14)\n\n    20% off\n  - Lamb Biryani\n$13.99\n  - Paneer Butter Masala\n$9.99 $12.49 •  88% (9)\n\n    20% off\n  - Korma Curry Supreme\n$11.99 •  66% (6)\n  - Chicken 65 Biryani Delight\n$12.99 •  66% (18)\n  - Goat Biryani\n$14.99\n  - Veggie Samosa\n$3.99 •  95% (24) [...] - [Panner Saag /Paneer Spinach Delight\n$11.99 •  80% (5)](/store/leander-quick-stop-%3A-indian-and-nepali-fast-",
+        "id": "s36"
+      },
+      {
+        "url": "https://app.gigasheet.com/price-transparency/TX/LEANDER",
+        "title": "Healthcare Price Transparency — Leander, Texas",
+        "host": "app.gigasheet.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "Preview negotiated rates and market benchmarks for providers in Leander, sourced from payer Transparency in Coverage machine-readable files. Select a provider to see how its rates compare to the market.\n\nGigasheet combines every published negotiated rate with proprietary rate scoring and analytics built for healthcare. Payers, providers, and benefits teams get answers, not raw files.",
+        "id": "s37"
+      },
+      {
+        "url": "https://restaurantguru.com/Wayback-Burgers-Leander",
+        "title": "Wayback Burgers, Leander - Restaurant menu, prices and reviews",
+        "host": "restaurantguru.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "# Wayback Burgers\n## Visitors' reviews on Wayback Burgers\nThis is a complaint about the unprofessional behavior of the manager(in front of customers moreso) and the audacity/hypocrisy towards the employee. They were doing what they could. Be better manager. Food: 3 Service: 3 Atmosphere: 1 Order type: Takeaway Meal type: Dinner Price per person: $40–50\n\nW\n\nResponse from the owner 7 days ago [...] stars\n\n1st Time at Wayback Burgers. Will definately be back. Great food, Great Service. Took my family of 6, and everybodies orders, came out perfect, no mistakes on anyone's burger. I figured with this place being new and it was very crowded that our orders would be screwed up. The crew working were all very busy the entire time that we were there. Very clean burger joint. Food: 5 Service: 5 Atmosphere: 5 Order type: Dine in Meal type: Lunch Price per person: $10–20\n\nW [...] \n\nResponse from the owner a year ago\n\nAwesome, Steve! It's always great to hear from a new fan. Take care & see you next time!\n\nShow replies (1)arrow\n\nAll reviews\n\n+1 512-456-7463\n\nOrder\n\nDoorDash Grubhub Seamless favordelivery.com grubhub order.online trycaviar.com waybackburgers.com\n\nFast food\n\n$$$$ Price range per person $10-$20\n\nWayback Burgers on map\n\n© OpenStreetMaps contributors\n\n3651 N US Hwy 183 Ste 195\n\nLeander, Texas, USA\n\nAddress\n\n3651 N US Hwy 183 Ste 195, Leander, Texas, USA",
+        "id": "s38"
+      },
+      {
+        "url": "https://www.doordash.com/en-AU/store/randalls-pharmacy-44220226",
+        "title": "Order Randalls Pharmacy - Leander, TX Menu Delivery [Menu & Prices] | Leander - DoorDash",
+        "host": "doordash.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "Skip to main content LeftSideNavigationBar Home Grocery Retail Convenience Browse All Sign up or Log in DoorDash Your Address 0 0 items in cart Home / Leander / Randalls Pharmacy Randalls Pharmacy Store Info Checking if the site connection is secured...",
+        "id": "s39"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g56146-d23381872-Reviews-Blue_Corn_Harvest-Leander_Texas.html",
+        "title": "BLUE CORN HARVEST, Leander - Menu, Prices & Restaurant Reviews - Tripadvisor",
+        "host": "tripadvisor.com",
+        "domainType": "other",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "text": "Skip to main content\n\nImage 1: Tripadvisor\n\nPlan with AI\n\nRewards\n\nDiscover\n\nReview\n\nUSD\n\nSign in\n\nLeanderThings to DoHotelsRestaurantsCruisesForums\n\nUnited States\n\nTexas (TX)\n\nLeander\n\nLeander Restaurants\n\nBlue Corn Harvest\n\n# Blue Corn Harvest\n\nClaimed\n\nSomeone from this business manages this listing.\n\nLearn More\n\nSave\n\nReview\n\n4.3\n\n(7 reviews)\n\n#16 of 106 Restaurants in LeanderMexican, American, $$ - $$$\n\nImage 2: Dining Room\n\nImage 3\n\nImage 4\n\n9\n\nWhat is Travelers’ Choice? [...] Tripadvisor gives a Travelers’ Choice award to accommodations, attractions and restaurants that consistently earn great reviews from travelers and are ranked within the top 10% of properties on Tripadvisor.\n\nImage 5: Interior\n\nInterior\n\n2\n\nImage 6: Food\n\nFood\n\n4\n\nBlue Corn Harvest\n\nPhotos Overview Hours Location Reviews\n\nOverview Hours Location Reviews\n\nAt a glance\n\nOpen until 10:00 PM\n\n See all hours\n\n11840 Hero Way W, Leander, TX 78641\n\nWebsiteMenu+1 512-337-7633EmailImprove this listing [...] \n## Reviews\nAll reviews (7)\n\nWrite a review\n\nReviews are the subjective opinion of Tripadvisor members and not of Tripadvisor LLC. Tripadvisor performs checks on reviews as part of our industry-leading trust & safety standards. Read our transparency report to learn more.\n\nFilters (1)\n\nSort by: Most recent\n\nMost recent\n\nReviews ordered by most recent publish date in descending order.\n\nDetailed reviews",
+        "id": "s40"
+      },
+      {
+        "url": "https://www.gruenden.nrw/en/founder-stories/interview-with-leander-peters-of-sizeless",
+        "title": "Interview with Leander Peters of Sizeless",
+        "host": "gruenden.nrw",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Tue, 08 Dec 2026 19:00:00 GMT",
+        "text": "Leander Peters: NRW is the birthplace of Sizeless. We are deeply connected in the start-up ecosystem here: Alex and I both studied in Cologne and, right after",
+        "id": "s41"
+      },
+      {
+        "url": "https://www.lhindependent.com/news/first-three-businesses-announced-for-leander-tech-park/article_fe0c8f8d-5a51-495d-9772-6265f7fbfacc.html",
+        "title": "First three businesses announced for Leander Tech Park | News",
+        "host": "lhindependent.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Wed, 18 Nov 2026 00:00:00 GMT",
+        "text": "Advance Auto Parts, SafeSplash Swim School and Bahama Buck's are the first tenants announced for Leander Tech Park, according to a Nov. 10 announcement from",
+        "id": "s42"
+      },
+      {
+        "url": "https://communityimpact.com/leander-liberty-hill/business/leander-tech-park-announces-first-3-tenants",
+        "title": "Leander Tech Park announces first 3 tenants | Leander - Liberty Hill | Community Impact",
+        "host": "communityimpact.com",
+        "domainType": "news",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Tue, 17 Nov 2026 12:00:00 GMT",
+        "text": "Advance Auto Parts, Bahama Buck’s and SafeSplash Swim are coming to the Leander Tech Park near the borders of Leander, Liberty Hill and Georgetown.\n\nThe businesses will open in 2027 and are the first three tenants at the 50-acre business community, according to a news release from real estate firm St. John Properties. [...] \n\n# Advance Auto Parts\nThe company signed a lease with St. John Properties to develop a 7,000-square-foot building at Leander Tech Park. The business offers automotive aftermarket parts for professionals and nonprofessionals. This will be the business’s ninth store in Williamson County, the release states.\n- Opening in 2027\n- South side of Kauffman Loop and Hwy. 29, Leander\n- www.advanceautoparts.com [...] \n\n# SafeSplash Swim School\nThe franchise is entering the Williamson County market under franchise owner Sukesh Bodavula. The business offers swim lessons for children and adults, as well as swim camps, clinics and more.",
+        "id": "s43"
+      },
+      {
+        "url": "https://www.leandertx.gov/161/Community",
+        "title": "Community",
+        "host": "leandertx.gov",
+        "domainType": "official",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "text": "The hospitals in Leander offer a wide range of services, including emergency care, inpatient and outpatient surgery, cancer care, and women's health",
+        "id": "s44"
+      },
+      {
+        "url": "https://whatnow.com/austin/retail/another-nine-plans-indoor-golf-simulator-facility-in-leander",
+        "title": "Another Nine Plans Indoor Golf Simulator Facility in Leander | Whatnow",
+        "host": "whatnow.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Thu, 26 Nov 2026 14:43:08 GMT",
+        "text": "The project, listed as Another Nine Leander Tenant Finish-Out, is planned for 1060 Hero Way, Suite 230, Leander, TX 78641. According to records filed with the Texas Department of Licensing and Regulation, the development will involve the first-time tenant finish-out of approximately 3,000 square feet of commercial shell space. [...] While the construction filing provides details about the facility’s planned layout and development timeline, information about Another Nine’s ownership, membership options, pricing, operating hours, and specific simulator technology has not yet been confirmed.\n\nWith construction scheduled to run through March 2027, the project marks a planned addition to Leander’s entertainment and recreation offerings. [...] WhatNow will update this article as more information about Another Nine, its planned golf simulator experience, and anticipated opening date becomes available.",
+        "id": "s45"
+      },
+      {
+        "url": "https://www.mirzahealthlaw.com/physician-preneurs-business-models",
+        "title": "Healthcare Business Models for Physicians & Dentists | Mirza Health Law",
+        "host": "mirzahealthlaw.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Thu, 19 Nov 2026 00:00:00 GMT",
+        "text": "# The Ten Models\nAllied Health & Ancillary Services\n\nMSO & DSO setup (L601–L603)\n\nA health-software company, or a medical billing and collections company\n\nHealth Tech & Medical Billing Companies\n\nBusiness model setup (L951–L953)\n\nA concierge or direct-pay practice\n\nConcierge practice guide\n\nConcierge setup (L551–L553)\n\n## What Every Model Has In Common\n\nEach model answers the same seven questions, because every healthcare business in Florida has to answer them whether it knows it or not: [...] \n# What To Expect: The Road Map, In Plain Language\n| Phase | What happens | What you cannot know yet |\n|---|---|---|\n| 5. Launch and the first year | Opening, first claims, first survey or audit, first dispute, first renewal. The structure gets its first real test. | How it is turning out. Honestly, two or three years. That is not a flaw in the plan; it is the nature of these businesses. | [...] \n# Two Ways In\n## Starting a business\nBring the idea, the people and the money you have. In a Quick Check we tell you which model is closest, what Florida law will and will not let you do, and which of the five phases will be hardest for your plan. If you go forward, the work is priced in stages — strategy and road map, then entities and documents, then launch (Items L951–L953) — and you decide at each gate whether to keep going.",
+        "id": "s46"
+      },
+      {
+        "url": "https://careers.labcorp.com/phlebotomist/job/2638433",
+        "title": "Phlebotomist in Leander",
+        "host": "careers.labcorp.com",
+        "domainType": "business",
+        "retrievedAt": "2026-12-12T19:26:53.587Z",
+        "publishedDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+        "text": "Looking for a Phlebotomist role in Leander? We are hiring now. View compensation, job qualifications, and daily responsibilities. Apply online today!",
+        "id": "s47"
+      }
+    ],
+    "laneStatus": {
+      "compliance": "ok",
+      "competitor": "partial",
+      "demand": "ok"
+    },
+    "verification": {
+      "confirmed": 0,
+      "unconfirmed": 4,
+      "removed": 1,
+      "conflicts": []
+    },
+    "headline": "Mediscribe AI: confirm whether Texas DSHS device licensing applies before launch; local sources show no direct competitors"
+  }
+}

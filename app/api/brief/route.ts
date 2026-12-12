@@ -3,7 +3,7 @@ import { loadBrief } from "@/lib/cache";
 import { briefRequestSchema } from "@/lib/schemas";
 import { defaultDeps, orchestrate } from "@/lib/pipeline/orchestrator";
 
-export const maxDuration = 60;
+export const maxDuration = 120;
 
 export async function GET(request: Request) {
   await connection();

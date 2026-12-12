@@ -5,6 +5,8 @@ import { ASK_SYSTEM } from "@/lib/prompts/synth";
 import { askOutputSchema, askRequestSchema } from "@/lib/schemas";
 import { evidenceText, fitSpokenText } from "@/lib/text";
 
+export const maxDuration = 60;
+
 export async function POST(request: Request) {
   await connection();
   let body: unknown;
@@ -17,7 +19,7 @@ export async function POST(request: Request) {
   if (!parsed.success) {
     return Response.json({ message: "Ask a question about a finished brief." }, { status: 400 });
   }
-  const brief = await loadBrief(parsed.data.briefId);
+  const brief = parsed.data.brief ?? (parsed.data.briefId ? await loadBrief(parsed.data.briefId) : null);
   if (!brief) return Response.json({ message: "Brief not found" }, { status: 404 });
 
   const lang = parsed.data.lang || "en-US";

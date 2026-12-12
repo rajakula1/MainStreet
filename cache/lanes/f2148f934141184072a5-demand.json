@@ -1,0 +1,53 @@
+{
+  "savedAt": "2026-12-12T19:26:57.329Z",
+  "profileKey": "f2148f934141184072a5",
+  "lane": "demand",
+  "status": "ok",
+  "data": [
+    {
+      "item": "Weslynn 700-home master-planned community in west Leander; sales expected late 2027 — positive: population growth may expand local clinic customer base",
+      "date": "late 2027",
+      "effect": "positive",
+      "sourceIds": [
+        "s13"
+      ]
+    },
+    {
+      "item": "Northline 116-acre new downtown development with retail/restaurant space in the works — unknown: indirect relevance to B2B health software",
+      "effect": "unknown",
+      "sourceIds": [
+        "s13"
+      ]
+    },
+    {
+      "item": "Leander Road widening to four lanes (Southwest Bypass to Norwood Dr, Georgetown); TxDOT construction to begin next October — unknown: in Georgetown, minor impact on software startup",
+      "date": "October 2027",
+      "effect": "unknown",
+      "sourceIds": [
+        "s7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://communityimpact.com/northwest-austin/transportation/road-extensions-tolls-and-bridges-6-austin-metro-transportation-updates",
+      "title": "6 Austin metro transportation updates to know | Northwest Austin | Community Impact",
+      "host": "communityimpact.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:26:53.588Z",
+      "publishedDate": "Mon, 07 Dec 2026 20:05:00 GMT",
+      "text": "Check out the latest transportation project updates across the Austin metro.\n\n## Upcoming projects\n\nProject: The project will expand Leander Road, from Southwest Bypass to Norwood Drive in Georgetown, to four lanes.\n\nUpdate: As of September, all right of way has been acquired and utilities are continuing to be relocated. The Texas Department of Transportation will begin construction next October.",
+      "id": "s7"
+    },
+    {
+      "url": "https://www.statesman.com/business/real-estate/article/leander-homes-for-sale-weslynn-giddens-ranch-22535724.php",
+      "title": "New 700-home Leander neighborhood is being built around old oak trees",
+      "host": "statesman.com",
+      "domainType": "news",
+      "retrievedAt": "2026-12-12T19:26:53.588Z",
+      "publishedDate": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "text": "# The Giddens family ranch is becoming Weslynn, a 584-acre community planned around existing hills and live oaks.\nAdd Us\n\n%26utm_source%3Dfacebook.com%26utm_medium%3Dreferral)%26utm_source%3Dt.co%26utm_medium%3Dreferral&text=100-year-old%20Leander%20ranch%20becomes%20a%20700-home%20neighborhood%20%E2%80%94%20with%20one%20request%20from%20grandma&via=statesman)%26utm_source%3Dbsky.app%26utm_medium%3Dreferral)\n\nImage 1: Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027. [...] Weslynn, a 584-acre master-planned community in west Leander, will include about 700 homes on a former Giddens family ranch. Sales are expected to begin in late 2027.\n\nRandolph Texas Development\n\nWhen the Giddens family was clearing land for crops in what is now west Leander, the family’s grandmother drew a line at the trees around her house.\n\nImage 2\n\nVideo 1\n\nKeep Watching\n\n“Don’t touch my trees,” developer Randy Rollo said, recalling the story he was told about the ranch.\n\nAdvertisement [...] Today, Weslynn’s entrance at 15000 Hero Way West is about five miles from the 183-A tollway and Northline, the 116-acre development intended to give Leander a new downtown. Retail and restaurant space is in the works there, and the city says construction on a Rooms To Go showroom along the toll road is expected to start in January.",
+      "id": "s13"
+    }
+  ]
+}

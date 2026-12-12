@@ -175,7 +175,7 @@ export function CopilotApp() {
     const response = await fetch("/api/ask", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ briefId: brief.id, question: text, lang }),
+        body: JSON.stringify({ brief, question: text, lang }),
     });
     const body = (await response.json()) as {
       answer?: string;
